@@ -1,37 +1,35 @@
-# 진매트릭스 아침 소식 (2026-11-28 08:20)
+# 진매트릭스 아침 소식 (2026-11-29 08:20)
 
 **주가:** 11/27 종가 1,274원 ▲48 (3.92%)  
 [네이버 증권에서 보기](https://m.stock.naver.com/domestic/stock/109820/total)
 
 ## 진매트릭스 소식 (1건)
-- [겨울 감염병 공포가 깨운 바이오 투심…케어젠·펩트론 이어 SK바사·유바이오로직스도 '꿈틀'](https://news.google.com/rss/articles/CBMid0FVX3lxTE4wS1FWQWZHQ053SjVBRGswcWplVXpocWNzR3hlZWVscVJCQlZOYXZQTzY0Y1VtWFFCR0tfb0dSNHBNUTBXcmRMbl9wNURpUTFVc3RkTWVBRldGSjVHenEzVGhYYXdSWDFWUkF6N05FVGhtZmduZklR0gF3QVVfeXFMTjBLUVZBZkdDTndKNUFEazBxamVVemhxY3NHeGVlZWxxUkJCVk5hdlBPNjRjVW1YUUJHS19vR1I0cE1RMFdyZExuX3A1RGlRMVVzdGRNZUFGV0ZKNUd6cTNUaFhhd1JYMVZSQXo3TkVUaG1mZ25mSVE?oc=5) — 핀포인트뉴스 · 11/27 09:17
+- [펩트론·디앤디파마텍까지 '기세등등'…신약 개발주에 저가 매수 유입 뚜렷](https://news.google.com/rss/articles/CBMid0FVX3lxTE1IU3I1TVNBTVZhZWwtbmhjZS1ELUdRMzFKVUNwUlNoRlVTSzVDT0liRXVOczFGVTJLalZWbmVNOGRDZldCQ0tiWUxjVUtiRmVNQVFOS0t3RzdVTVFQeWt0N3ZkdlVNdXBtMlJjd01wSmk1QWFxS1FJ0gF3QVVfeXFMTUhTcjVNU0FNVmFlbC1uaGNlLUQtR1EzMUpVQ3BSU2hGVVNLNUNPSWJFdU5zMUZVMktqVlZuZU04ZENmV0JDS2JZTGNVS2JGZU1BUU5LS3dHN1VNUVB5a3Q3dmR2VU11cG0yUmN3TXBKaTVBYXFLUUk?oc=5) — 핀포인트뉴스 · 11/28 17:30
 
 ## 바이러스 확산 (3건)
-- [농진청, 겨울철 시설 수박, 해충 예방·생육 관리 철저 당부](https://news.google.com/rss/articles/CBMiZkFVX3lxTE80bi1TSUNDZ3hRcGYzd3g1d1lneVM4LXE2bktEcGJaQVZkeHNvbmVNdGs5d01Ma0tpX1RlWlhneHdidV9MTVRDSzVfOHhCalhhVWJTQ1dYTExSTG1VeXJ3UUJFRGhLdw?oc=5) — 자유방송 · 11/28 02:25
-- [[특파원 보고] 프랑스, AI 위험 최고 단계로 격상…방역 강화 방침](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkT1MxazJ5WnhYUEw5eE1oTS1JSnFSdGQwQUtmY2UtLWFFaThPX0poc0FHdFJOTmtzZTF4aG9LYy1XWFo5WVZrSmIyTWRuN3VuX05DRDBnNFoxQQ?oc=5) — 농민신문 · 11/27 19:13
-- [美 캘리포니아 웨스트나일 바이러스 확산…감염 환자 전년 대비 6배 급증](https://news.google.com/rss/articles/CBMibEFVX3lxTE9kc0pvRXdESWRZazBtVlNtaW5LbXJJVEZtcFhSN0RYeWhoVFBZUk1zX0tBaDNrLUdIWGRSa21XWkJhYWUtQ3M5T3JPT2xROGhJblFia1hJQ1dXenlMYi1WRFlBUURidk5tRS1nMw?oc=5) — 메디컬투데이 · 11/27 08:25
+- [우간다서 mRNA 에볼라 백신 임상 착수…"아프리카 최초"](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxdUZJY242SEE4RWpRaHBzVURZVE42UEc5VmFvQ0xvMFhUS3c2eVZrWUx5VXQzLTUwR1RrZU9NVU9ZeTJCQUlLeTRkb2EzQS1pMnhGdVU2SG9GYzV2eVpPTEtJN09VMms?oc=5) — 연합뉴스TV · 11/28 13:45
+- [5700명 사망 에볼라…아프리카 최초 우간다서 백신 임상 착수](https://news.google.com/rss/articles/CBMiakFVX3lxTFBObllGNTVYY05PZTlUSTlXazQ0ZzdnNXNKWVdqbkNKSUhHbFJtY3dVcWQ2elAxNWFsTkVURG9mdFdSeVM3c09xNnh0RzJHMUt6Wlk2cEh3UlZxRXAxZkQwZVhHdkdyQmdxQWc?oc=5) — SBS 뉴스 · 11/28 11:05
+- [아프리카 첫 mRNA 에볼라 백신 임상시험…민주콩고 확산 막을까](https://news.google.com/rss/articles/CBMib0FVX3lxTE5WVU5FYmlkamdLazF5QjN6Ymk3SmREUEc0dFp2TmozUmpneUNNd1lPWGZtUW1PN0EwdmQxRUh5ZU96M0JQTENsczBXNVVuc3pYTFJjLWtxczJpYUp2U09YZXpITi1JY1E2RjRtanFPTQ?oc=5) — 진일보 | 전남일보 · 11/28 10:00
 
 ## 코로나 (3건)
-- [엄중식 가천대 길병원 교수, 감염병 예방·관리 공로 녹조근정훈장 수훈](https://news.google.com/rss/articles/CBMicEFVX3lxTE9DODBveHZVdFJnSHYySXdLX2xGNE9BOGFfTE9pU3NKOWNZMmU0eW0zSHE2M3JRS3lnc0RfX3JGMXdReUlnZVZEcENTMnFvdl9Ea1R1eVpvbHd1QTRuVVZYSmpRZEVtdWF5bzZtQjZvemI?oc=5) — 팍스메디컬뉴스 · 11/27 17:05
-- [길병원 엄중식 교수, 감염병 예방·관리 공로로 녹조근정훈장](https://news.google.com/rss/articles/CBMic0FVX3lxTE9jdERuV1l3OW83bi1abjBtSk5OMEw4ZnVDd3N0ZFV2MERKWVE0SS0xWXlYZEZfdUY5N18xS0ZTSzV0a2ZUaTRha2g1aldKeXNCSXhfVUlVTVBJMWlZUHFvaGRzd3ZoVkpRVDltaGhiaUN4aUnSAXNBVV95cUxPY3REbldZdzlvN24tWm4wbUpOTjBMOGZ1Q3dzdGRVdjBESllRNEktMVl5WGRGX3VGOTdfMUtGU0s1dGtmVGk0YWtoNWpXSnlzQkl4X1VJVU1QSTFpWVBxb2hkc3d2aFZKUVQ5bWhoYmlDeGlJ?oc=5) — 청년의사 · 11/27 16:34
-- [가천대 길병원 엄중식 교수, '녹조근정훈장' 수훈](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mU28yal96TVR3dmZpZVg4a3NNeWlVQ0hHWldfNHpNb1RxUUQtWEtyaVB4Z1huMjNjZkRVT2ZoN0c1Z2VrNjdobVpVVGpWRVlVcHNjaXBHSGxYVkhoRU04Tk1ReUY?oc=5) — 보건신문 · 11/27 16:02
+- [이란서 "규격외 알코올" 마신 865명 입원, 32명 사망-- 보건부](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uUmhncEh4Q2wxODNfN1FvUkVVTXNSVGIxcFNiVkxpWTRkamdnb09nbnRHWkZORU05cnNuQXZRWmd4VElfV01DcXFxUGdOZ2hFbkZhMUdhbGs4V1draXd1cXNtdHVuZFI0OG02VzdpTlhpQkRObmp5SNIBeEFVX3lxTE5uUmhncEh4Q2wxODNfN1FvUkVVTXNSVGIxcFNiVkxpWTRkamdnb09nbnRHWkZORU05cnNuQXZRWmd4VElfV01DcXFxUGdOZ2hFbkZhMUdhbGs4V1draXd1cXNtdHVuZFI0OG02VzdpTlhpQkRObmp5SA?oc=5) — 뉴시스 · 11/29 08:42
+- [작년 출생 반등 절반은 '혼인 효과'…30대 결혼 인식은 제자리](https://news.google.com/rss/articles/CBMiYEFVX3lxTE55Z2NxYkhSU1NXVDJHVzNtYUJjTV9DSmVJSWluOTJrSUtCQXFzTmdqcVpNZFZVbU5VVnhwU1ZBeW9jYXhiaW9aaW0zUG1VZ2tYM2FQa0FsTWFJQXk4bndOU9IBeEFVX3lxTE5aOTA5dG00X19mdm9BVUh1VXRnX0xsT3RHVnZSczMyNE9qbEJBNllGRi10SlV2cDFCMGNPNG81NFBTRl9tRzRBMDdDcUZpNk5WNHBlZE1JU1c0SzRQTmFSVUtwZW5kejU2WTUteS1GRzQ1eDZsbG5oSw?oc=5) — 뉴시스 · 11/29 06:02
+- [스위스, 하수 감시 확대해 더 광범위한 바이러스 위협 탐지](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOHVZckxQcUN6S1VGaktEX1lXazlsc2FjaU91NVpaQ1JFaVI1ekNJQTRLei1zRDZZVGtiMFBPa1JuaDZOZzVLVHhRR3g3Q0hOd25WV2p5eUl6WUFXcExwSGV3R1FIbmd3T1A1d2JsTC1PSHJSMC1jcnc0M3o5b0s0dm5BZHJRMEwxYy1OZTRHYzk2bFhtNmRzY212ZVc4Nk9WbHFvRVEwV3dQYzZjYXJiejVSUQ?oc=5) — IndexBox · 11/28 19:10
 
 ## 진단키트 (3건)
-- [침투 탐상 검사 키트 시장 2035년 전망: 항공우주 검사 수요가 성장 견인](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3hkdExUeWlyZXNKaXJPbWVaWXYyUEhfQ1NMRF9yVXJKMkptX2s3QVhVdWI0OUx1MUkzLTZfZ2kyNF9Ta1pXcGljekVqeDNuT3hzUlM1dmc4T0hldlc5M09iTUNhR0FRZjZVU3l2LTMyTnJ3b3FIdXMxVlpRbFlEdmxkMlRSVWdEWmhXTTlhNTNudkc2MWRuUmFMS182c0R2WG53MllVOGM2M0lEbU5rX2JfRVBKdVZNcFhkUzgxTQ?oc=5) — IndexBox · 11/27 22:51
-- [김포시보건소, 말라리아 환자 49% 줄였다...질병관리청장 기관상 수상](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jM2FVbFBPc0dYdUNEZnBSY0RFX2E1RkpqMTFZZ3FoN2NwM1d2bkdHTjBGcnhGUU9QNjFwOXVydFIzYmZEZ3VsYllHVm93cDJXR2ItVTdSYXJXbU1BZjdIcS1xam1LLTQ?oc=5) — 경인신문 · 11/27 22:45
-- [김포시보건소, ‘2026년 말라리아 퇴치사업’ 질병관리청장 기관상 수상 : 네이버 블로그](https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXNhTUVlMDhZMmgtLUxDYTNKUzlaUE1kS0NRb09nWHFKa3FReTcya1l6YktNWDBNbXRJa0lGd0RKSlFVQlVsc3FNalhIYmxnVjNOemlpMzRNRW50QXM3WTRKczVfMjZNd08ycWNmOHFKRG9uRWgydWExQ25RNmdoNFRuOUdmbzM0ajdxS1IzZHM2QQ?oc=5) — Naver Blog · 11/27 22:06
+- [2035년 자가 진단 키트 시장 전망: 능동적 웰니스와 직접 소비자 판매 채널이 성장 견인](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ0JpNl9mTGRHaDFuTF9jSFpoMjV2Z0hsMm5ueWg2SnVNd0Y0bG9UeW5LLTliVi1ySVdsdXJxNnVHUmY2RW9GRjZyY1NXMmpJS1IyQ3doYkI1UlVpYTZSQkplcE14TTlvbEx5Z1p6OXJsSVZNVFpFdmIzWjEtY0FsX3d0bWVWN25HblRSRVg4T0NiMUExLVE4RUNscXR4VmlHMHBjekR6STRnemJEX1k2MHpvczJNa3o4cXlXZA?oc=5) — IndexBox · 11/29 09:01
+- [담수 수질 테스트 키트 시장 2035년 전망: 스마트 수족관 도입과 수질 인식이 성장 견인](https://news.google.com/rss/articles/CBMi4wFBVV95cUxONlA3RFlnQ0Z3STdpZTJONkRPYTdoYWdnZ0lLTlljMHR0NmVEeGdlRTYxckhnRGxNdFZDdVRzM29FZ2xTcWZtOEszRWFnV0NEMWFZMnV1VFZ4Q0ZaRkhQVndMRE1lMGJnaE0tM3ZjZ0NUMnM2SmVJQ3RTZFdPSnpYWTFwUDAwN2hPejQ0VVpXZjFDQ2hnU1FtS0MyQVBFSHJyUVM1NmdPU2NyTUEwUVhzX1laSjdhSUF3WFkyd1d4MXhwYllfc0dqd1FQaExHWTgwVEMtTDh0cmRtNmZEY3ZYTTQtcw?oc=5) — IndexBox · 11/29 06:31
+- [혈전 전구 단백질 시장 2035년 전망: 패널 진단과 고령화가 성장 견인](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZVY0RlZJZ2xVRWk2bWZOUXBRMVVZVUt3UHVjbFpxRjJqR0VkVmRLVWhfM0w3TTZ6dTB3UEJ0VDFaVGF1TTV6MGVJU0lKam9FMC1POVpTbEpEaWZWZ1Q4MDdHUFVBY3YzUHBLNTUwZHpXTkNoM3FKUmQ2RzBjUnJ5cS1kR0x2N0Zzdlptblg4SjBKWFJ4X3Q1MllIeG1MVDlJbkplZU5TWGExMGoyUWpna3FxMTZHZ3ZmMGJNVml3MjBESnd5M2R4cmVabXhhUQ?oc=5) — IndexBox · 11/29 04:06
 
 ## 지카바이러스 (0건)
 - 최근 기사 없음
 
-## 엠폭스 (3건)
+## 엠폭스 (1건)
 - [[표지로 읽는 과학] 사람 장에서 천연두·엠폭스 바이러스 진화 단서 발견](https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyTG4wTmFJY2Z2Z3hmUDZXOXZNVUlaX0I2cHlHWHBJdWJYejFKQjFzc2pvNzJYcE5SOGdsckpyN3BpWUZ0R1Qyd3liaWF5LWliSmFyYw?oc=5) — DongA Science · 11/28 08:00
-- [닮은 피부 병변, 원인은 다르다…미 FDA, 15분 현장검사 긴급사용 허가](https://news.google.com/rss/articles/CBMia0FVX3lxTE93OGNQWjZpVVN4V2NvRXgyaE5aRGZLNV9SOEJidS1UMHNQcnYwRVNJSmVfQmowZmUzSGpEZk1FZ3lCRTV3bklJMVRxdkFqRG5zYURIMTN3VE1mNTlEX2FpZGJDaDdYMjFLdjlN?oc=5) — 뉴스인스페이스 · 11/28 06:44
-- [확산하는 ‘원숭이두창’…정부 "천연두백신 3500만명분 비축"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZOWgycnFWLUNxZEFVWkpIdUpNeXd5V2MxUDlPVW9aYXB5Tjc2bm5fejQxVEdHM200X0ZqSVJvUnl2MUFvY01kNkFYUjJRSlYwZXRZeg?oc=5) — JTBC · 11/27 09:01
 
 ## 감염병 (3건)
-- [지자체 감염병 예방․관리 정책 제안 공모전 대전보건환경연구원 동상 수상](https://news.google.com/rss/articles/CBMibEFVX3lxTE5kYUhhZ19qWk5NYUZfU0VmY0lOaGpQTG0xVFhmQlRIX1JBLUEwaHlxR3pIUFlHS01qSVZ4WHpuVWgwSHVBWUpxdHZwRmxCa3R4MmU2M2NvdDlZTVY4aFhKNm9qNHJTNFp3Z1M1WA?oc=5) — 메가충청뉴스 · 11/28 06:05
-- [인천 미추홀구, 2026년 지자체 감염병 예방·관리 평가 우수기관 선정…질병관리청장 표창](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10TXllVEFsdjczYjNsU0NqeEU2RzRZOXZvUU9mZnZzXzdOc1hBbkE5RzdTYlNZV0ZfVnpGdzI1MUZqdTl2LVRIOUg4SmplN0Fna2c?oc=5) — 한국정경신문 · 11/27 23:33
-- [지역사회 기반 감염병 감시 체계의 현대화.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQODZHWlRjdXVDbHVJRmkxOXktNkZtQWdvLWhWa01hOU00UXZ4ZEhtUFNMOHUyYW1oMTlYTHJIOWVnQXpFcGRiR29hdzEzeFhoeXJUX3J1aThOY29DdU5PbEVJWW01dlp1MVNEM2hGYkhacHJnN1hnRlIxUW4wa25yd2hCYnVkaTZ6T1Aw?oc=5) — Vietnam.vn · 11/27 21:27
+- [평택시, 콜레라 등 수인성 감염병 예방 수칙 준수 당부 > 뉴스](https://news.google.com/rss/articles/CBMiREFVX3lxTFBqck9Jakl4elhHMkE0bFl1ajhtaVA0Szd4eXg1d0p0Nm9QN2x4aHlDOXpFdGxQQkFuX1BBVFEyNThyYjc2?oc=5) — 더코리아 · 11/29 12:42
+- [논산시 ‘어르신 감염병 예방 코디네이터’ 은상](https://news.google.com/rss/articles/CBMiakFVX3lxTFBTTF9zV0NKZ0NKd0NkRVROcVdYMXllRkwxZ0hiNm1BUjB2b0RDSWVRdjFDdGNHWHlZeUY0VnAzS1M0WmoyOFRISzN6b25RRi1OYUZsbmpNMWljV3RkU195UGRoNnVGTzNvdHc?oc=5) — 금강일보 · 11/29 11:41
+- [전남보환연, 하수 기반 감염병 검사 분야 우수기관](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9JbkdSb3NaMng5Zl9NejlnX1R6MTNxalpzdEk0Tzdhb283Q2pSejFqaFBzcU92R0JlaUdGek9nUUd0UQ?oc=5) — 곡성투데이 · 11/29 11:18
 
 최근 30시간 구글 뉴스 검색 결과입니다. 투자 권유가 아닙니다.
