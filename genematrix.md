@@ -1,35 +1,37 @@
-# 진매트릭스 아침 소식 (2026-11-30 08:20)
+# 진매트릭스 아침 소식 (2026-12-01 08:20)
 
-**주가:** 11/30 종가 1,285원 ▲6 (0.47%)  
+**주가:** 12/01 종가 1,278원 0 (0.00%)  
 [네이버 증권에서 보기](https://m.stock.naver.com/domestic/stock/109820/total)
 
 ## 진매트릭스 소식 (0건)
 - 최근 기사 없음
 
 ## 바이러스 확산 (3건)
-- [민주콩고, 에볼라 사망자 6개월여 만에 6천명 돌파](https://news.google.com/rss/articles/CBMibkFVX3lxTE92cnJtZzdMby1ibEdMX0JSdElGX0FLTWtOYkVTeEhlby15d1F4NnliaWc5S0NOZ09pcG43T284eU9OX01zZjdWMTE0bDd4azZoMHVLd2xmc2lBbFdVZEo4WDltbUdKdXBVRTBNX0dn?oc=5) — 국제뉴스 · 11/30 10:02
-- [콩고민주공화국 에볼라 사망자 6천명 넘어](https://news.google.com/rss/articles/CBMib0FVX3lxTE94VGZDckExWW9ldHVjQmhsdFdQY1BwTjZXWnJlaU95OVVBRFRoVm5SRTlVaWV5T1dhdDJZQXpaQ2VnOGRhb0htaHZrejFEMWVDRkk2Q3lHWnNxamtYUC1wYXdOUnNOT0VnQkp5S01Faw?oc=5) — 진일보 | 전남일보 · 11/30 06:11
-- [KNN 모닝와이드](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mOWxHVkJzUFdpRXJWOV8wUVE1ampOdFlSa2I1MlNyMmE4M3hQRVRsQTVNT1ZMWWwyemNZcjdIQklFNEc1MklfQThvNUZiNXM?oc=5) — 부산경남대표방송 KNN 뉴스 · 11/30 03:18
+- [아산시, 겨울철 감염병 예방 당부…인플루엔자·코로나19 접종 권고](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jTVY2VUZOU2hod2UxRDNEZVIxQ1AyZmgtUGtDVFpYbEdLemV1Ri12UmZnRUpRX2VZczkwYmNKNXVyMnRjWVFtSkRFV0ZDM1d6bnh3?oc=5) — 아산데일리 · 12/01 06:49
+- [[뉴스 깊이보기] 통제 불능으로 치닫는 에볼라···민주콩고가 치르는 트럼프주의의 대가](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90eDg4SVRVcUlJanQ0VndLSzRXd0NFQy1DemYzdU5sd1ZEV3A1V21udk01bmdYNHk3Tm9OYTVYTTY2Wnc3RTJFb1BqNHpNSlFPZWI4cVZwT0RyYlVwLXdz0gFfQVVfeXFMT3R4ODhJVFVxSUlqdDRWd0tLNFd3Q0VDLUN6ZjN1Tmx3VkRXcDVXbW52TTVuZ1g0eTdOb05hNVhNNjZadzdFMkVvUGo0ek1KUU9lYjhxVnBPRHJiVXAtd3M?oc=5) — 경향신문 · 12/01 06:00
+- [“부장님, 배가 아파 출근 못하겠습니다”…제철 맞은 ‘바다의 우유’ 먹었다가 그만](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kdV9ZNVhMVUVvVzhId19lYjBqM3hHQUF4ZVJrVDR3eFVDWVNiS1Y5TGNyckxWSDJFejRNYXVnS1pndU1ybWVDSjJ2eTRsSnd3cVHSAVNBVV95cUxQMTlBU3hrbUJEV2NaaGRHbmRCNVlNRXE0aUctdnJrZVZ1bmtTX3pPTmhpai1qRUQ1bGpfdUdRdzltMlZRN2EwZTFKYlBPc3FSbFBnSQ?oc=5) — 서울경제 · 11/30 17:01
 
 ## 코로나 (3건)
-- [팍스로비드 유통 GC녹십자→HK이노엔…주문·반품 혼선 우려](https://news.google.com/rss/articles/CBMiVkFVX3lxTE95Y3oweWJIQm9wUHprWXUxc1FIMEVfNlNQQjdhTTN6V3hMeUg1eFdtUkdOVHR4RjFmbWNIcFdmYy1Gd0I4X1AyUmdTQ0JKckt4ZS12MDF3?oc=5) — 데일리팜 · 11/30 12:00
-- [`서핀 USA` 비치보이스 보컬 마이크 러브 사망, " 코로나 감염 후 1년간 사투"[해외이슈](종합)](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TdXJodHd4dDZtWHdsWXFXNFB2OE55cGp0ZExtQ1c0WEo3YS1QR3VxZHdiYXp5a25sS0VFdkVXUXhOVUgyaDBjRzdOUU5IRTl1cnU1QmFEWU9YbTV6d2haXw?oc=5) — 마이데일리 · 11/30 09:06
-- [엄중식 가천의대 교수, ‘녹조근정훈장’ 수훈](https://news.google.com/rss/articles/CBMickFVX3lxTE5NUU8zMWNSUWVmN19sT09VRmU1emZYbGpmRHgyYV8tWHUtWFFHMWQtYkpwVUpTZUswNWgzSnRvVWVIb0RxU1VXWjI2eHdNdVRBWXppdHgzRlFVMTlSWGw3Y1JXZ2Uyd1FQb3RmZ0RKV2JkUQ?oc=5) — 의협신문 · 11/30 08:45
+- [집값 상승세 이어졌지만 물가 반영하니 2018년 수준](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sZU5oWXp1ckl3NUZ2ZzhrNlRRaG8xOERwNFlCcFVvV3VZajdENFhhUzNZbXlCYnhNRUVOTGxoQ2FhMGpKbDdNX3ZoeWZPWW5QWC1Z?oc=5) — شبكة تواصل الإخبارية · 12/01 06:25
+- [팍스로비드 유통 GC녹십자→HK이노엔…주문·반품 혼선 우려](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UZXphV3AwN0djUDdtOHRNNXlNUzlVYWlKR2Zib3JuWF9vblQ2bmM4ZWxTaDNqVHIxd3JJM0huRVBFTjg3cGFZYWJXUlZsbFJU?oc=5) — 데일리팜 · 12/01 06:15
+- [이재갑 “고령층 RSV 이제야 드러나…백신 지원은 시설 거주자부터”](https://news.google.com/rss/articles/CBMib0FVX3lxTE5keFFCN21oN3ljcC1lV2hUXzNzczVTblNuQUFlRF9QWjlGdUNNcXlLZGFfZnJCaDlWZ0pqMUJ5N1YybVNjNWlta3NONkUzOUt1UEV4NmNfNGZlWTc0TFFPWUw5WTNnNkpSa2sxQ1FSUQ?oc=5) — 뉴스더보이스헬스케어 · 12/01 06:10
 
 ## 진단키트 (3건)
-- [[단독]990억 배상 판결 받은 SD바이오센서…프리시젼도 생산·수출 금지 가처분 신청](https://news.google.com/rss/articles/CBMigAFBVV95cUxPN0llMkY5b0FNTjkycXdIcHdaTll1RC1jcUFraG1mMTNpbzNCeWxubmh4YlpEZXB3TXJxX1p3QjdfcXFLUFZwMU43UzNNZmZrYVZPQktSMGp4bGdDSHFzZkIxeWdJekVnNHUxdkttdHNWZ095Q21Cb1lHQWF6NklOYg?oc=5) — 이데일리 · 11/30 13:01
-- [롯데웰푸드, ‘자일리톨’ 모델에 김소현·손준호 부부](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uUjdKc2hqMW9EdjlCc2VYLW1mWWptdHd6U3AwT3VsVXlEem1GdXRid0tjZ1M0b1dMVkdEeEUtWlRpcXRvRC1VME56b0FQRFRrMENRMVZ3?oc=5) — 헤럴드경제 · 11/30 11:23
-- [휴먼데이타, 출자전환으로 타임X AI 최대주주 등극](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xQXh3SXdveEg5d2ZpRFdSTjNMbFN3QzVQVEVsdHNTdGVWYjRYM201aGRHZWFrX0NyandwZ2V5ZGtwTWdRWW9BaWpzN3diMjRlallOeXdWWE9zdnhNRG9vWk9sb9IBZ0FVX3lxTE5oaEVUY1N5ZWE4bjRUeWxSMURHQWk4T1RONFdyaTNhb3pIRHh2VXZpeVkzX3VSS3dTakQ3dTlUSk1ERFQzVk1CNVFEUE1rNDN6S1lUNm11NTlGelZKekhjOWI0NmNxTXc?oc=5) — 리버티코리아포스트 · 11/30 10:45
+- [26억→227억→59억…녹십자 진단사업 계열사의 독특한 매출 변화](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rNC01RDhDLW8tc25Ncmx3bDFzT0s0akNyRExXQTFRT0VuMlZ3MEViYlc1LUhEeDF5Y2FoTlhScnZjR3VzVHNlTk1ZcGFoaWtoNlZSOWNwekRKOGRPY3ZqcEpVd0E2cVJI?oc=5) — 메디팜스투데이 · 12/01 05:50
+- [겨울철 가축전염병 다시 기승… 축산농가 방역 비상](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CQ1JuODZobTUyMk1jby1Qbk1pZ09qcGVMQTc0M0lGSW56ZjlyeThjMlBXems3RThLUDNwd3o1bHE4eExjRm15dzVoYWs4ZGFwYmNSYnVubnVsWFlBTFJEaHlpR2g2UDVw0gFsQVVfeXFMT011Yzhzc0F1b2hPMEk1QXh0b1N0OUZJVGFrTHJ3V2VSUDd2YmczWm5Mc3pMNjdtcVNsemZid2g1OWYycVZZTDY5ZFV5WXlhbGFZeHNUSXNPNEZkcGpER2l2YlRlU2hqUlFDSF9i?oc=5) — 한돈뉴스 · 12/01 05:44
+- [2035년 식품 알레르겐 검사 시장 전망: 표시 규제 강화와 프리프롬 수요가 성장 견인](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUzZwUW43RGJndTdKb3puQm5pekM1Uks2c21QV2VPN2FmY21vWW9IZ3ZiaU1RN0NJN0tuSXBkZWpld0l5Mjd6eFV3anpOdktWRGJ4YUxpamI0UWk2VzR5VktfcS0temItd3d5aVZiVDVSRDVxY1hFUzFOc2otNDBDMkd6SWdkT010SkltWU5KV1FZZWRUaHgxWWNNY0NXVWdheWlHRnhNRlJPUENZcTF0bEZHLWQwQjlQeXdsZHN3NzlCc2tFNjU1Ry1qTEhqbU93V0JWS3VkVjg?oc=5) — IndexBox · 12/01 05:11
 
 ## 지카바이러스 (0건)
 - 최근 기사 없음
 
-## 엠폭스 (0건)
-- 최근 기사 없음
+## 엠폭스 (3건)
+- [하노이에서 원숭이두창 환자 3명이 발생했는데, 그중에는 같은 집에 사는 형제 두 명도 포함되어 있다.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUlpsanpReXdxUTJHNGp0XzRZT0NrM1NTUFBHUzJ5SW5HUFZPWkJ0cHVqWGpIWGcydDQwdmlCbGtlRy01NkdnbzNYWnpZa2NTWS1vc3VzUGlFQXE5WW15OS10QklsMERRYk96VlFDczNiWXJlUFFHRFM2b3U3Z2dBaUVWTFZEdVk2dU9xZWVsZjd1QlF3a0E?oc=5) — Vietnam.vn · 11/30 18:12
+- [심상찮은 원숭이두창 확산세…"확진 땐 격리 치료"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE05RktWWEFVcTRicTN1c2VfbjJ2ZUVPakk0dENPX2VWbEZaY2lKVl82cWVDTXJtb2xHNUdfZmlsejB6MFp5NkZSY01zSF82ZXcwaXZZbQ?oc=5) — JTBC · 11/30 15:56
+- [금값 3배 뛰니까 결핵·에볼라 전세계 확산…왜?](https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0EwTEhrdDNvR2gwRzUzZGpma2NiQkh5Zm1oQmlTS0VDUENBUHllbE5GRnkwUUlpcWdJR3RnNlc2THo5MFNET3lDYzhpc1dWWF9Qa3IxNE5HT2x4b1Y3VEx6Z1VTN1dtZ0hmd0FGMmVxMDJyYjA1U1JYTThfcUFvTQ?oc=5) — 이데일리 · 11/30 15:46
 
 ## 감염병 (3건)
-- [전국 지자체가 주목한 논산표 시니어 일자리… 논산시,'어르신 감염병 예방 코디네이터' 은상](https://news.google.com/rss/articles/CBMic0FVX3lxTFBvWmxBdC1WLWdTVXhZZmpyTUtKa1dPRndJVVRYTDlZSzVRLS15cEtIWVFMX25SeHhNQVRpMWNEckRHYW5iSWZVWmNNRVRVcUM3dENDMWkxRzJncFdZUHBWYnhMNE5WeUJUaGQxcXg5T2lybk3SAXNBVV95cUxQb1psQXQtVi1nU1V4WWZqck1LSmtXT0Z3SVVUWEw5WUs1US0teXBLSFlRTF9uUnh4TUFUaTFjRHJER2FuYklmVVpjTUVUVXFDN3RDQzFpMUcyZ3BXWVBwVmJ4TDROVnlCVGhkMXF4OU9pcm5N?oc=5) — 대전일보 · 11/30 12:16
-- [수성구보건소, 장애인 맞춤 감염병 정보 전달 정책으로 전국 공모전 동상](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pd0lOdEF5YmppYWRLaFh5LTNVQ3lrTzVjTld2dGE4ZXlkQXJuSnMtMVNrYWJXMk12LTdIdE11THpJd3BOVjNwSWRVeHA2Y0tONHM3V0tZcVYxdm9PRmpaOTEyWmU?oc=5) — 정안뉴스 · 11/30 12:11
-- [인천 옹진군, 세계 에이즈의 날 맞아 겨울철 감염병 예방 캠페인](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRVljVTAwYjBfWUxVVy1yck5MY0tCSXRxZ0lYcjIxVW5QbHZ2VGM0TkhhaF9Ibk1xcDNLakg3MjFfWTN1aVNRcmZQei1NNVlGN3FCZ0x3cW4zVjQ?oc=5) — 경기일보 · 11/30 12:05
+- [감염병관리지원단 예산 6년째 동결…해외 유입많은 인천 예방사업 위축 우려](https://news.google.com/rss/articles/CBMib0FVX3lxTE5MSlRwWUd5UHAyekcxVGRzYk5RSU5uY3V4aTg3Q1JlXzhDdm5RcEdaT2YwbFBQTG9IUjA1NXZJUTU3aVRCemFzM25zSVd3UVZJYlNxOXYxX0xmVFBkRlptdFU4dl9OZThoRjdXQUE3RQ?oc=5) — 기호일보 · 12/01 06:30
+- [가천대 길병원 엄중식 교수 국가 감염병 관리 녹조훈장](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YVENjQXVvTTRVMEJMYU9TakFneHRBUlhpenFBWU4wdjl1bnMxOTdVaERBYl8ydzA1aVZWUUdMa0VHUWh1b1ZVZm5jRi1sSkVzSFlaang1emVIM3VFZXlncnJqeUl3UVdPbmtzZ21iaw?oc=5) — 기호일보 · 12/01 06:28
+- [대전보건환경연구원, 에이즈 예방·관리 유공기관 선정…질병관리청장 표창](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NcW90S3RnWVlrbmtXaTdfSGNrWHJPb2Nja0lqUGZqZzBpTF9ORkpkbWZvYnZybVVPQ1ZBQkZDYnVDLUp2VmtoRnJLVThIekdGZWhOZVlqYk9ET3E5aFE?oc=5) — 충청뉴스큐 · 12/01 06:06
 
 최근 30시간 구글 뉴스 검색 결과입니다. 투자 권유가 아닙니다.
