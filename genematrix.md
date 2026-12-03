@@ -1,37 +1,36 @@
-# 진매트릭스 아침 소식 (2026-12-03 08:20)
+# 진매트릭스 아침 소식 (2026-12-04 08:20)
 
-**주가:** 12/02 종가 1,344원 ▲38 (2.91%)  
+**주가:** 12/03 종가 1,329원 ▼13 (-0.97%)  
 [네이버 증권에서 보기](https://m.stock.naver.com/domestic/stock/109820/total)
 
-## 진매트릭스 소식 (1건)
-- [겨울철 호흡기 감염 우려에 진단키트주 '함박웃음'…씨젠·진매트릭스 노려라](https://news.google.com/rss/articles/CBMid0FVX3lxTE56dnR2dlJJV1Z2V2M4SVJTY1l5TktrX3ZhMFNqbm5WQWxIMlREYm4tNW9hUXpiZ3pnYzQzbVJ6ZS1zNXljVE55S3lXOHV6ZjVDRmxUZkhYa19rMV9LWjNXeVhqSUV1SDZpNHpBMUFSeUZkdnE5OFZz0gF3QVVfeXFMTnp2dHZ2UklXVnZXYzhJUlNjWXlOS2tfdmEwU2publZBbEgyVERibi01b2FRemJnemdjNDNtUnplLXM1eWNUTnlLeVc4dXpmNUNGbFRmSFhrX2sxX0taM1d5WGpJRXVINmk0ekExQVJ5RmR2cTk4VnM?oc=5) — 핀포인트뉴스 · 12/02 16:00
+## 진매트릭스 소식 (0건)
+- 최근 기사 없음
 
-## 바이러스 확산 (3건)
-- [미국 홍역 사망자 12명·확진 6천명 돌파…26년 만에 청정국 지위 상실](https://news.google.com/rss/articles/CBMia0FVX3lxTFBhOU40TDQ4OWRYQUcyNTVDRl96bXY1SGhIMllydjMyaUNEYzZmY0MtclVtbHRMSTRtNjR1dUIzUWNTc2Foc196TzJsSTJYVHljS3VtbE5vdGNaUUYySGhtZGxzbkwwOFBkUXRR?oc=5) — Dosya Haber · 12/02 22:13
-- [6000명 목숨 앗아간 에볼라...민주콩고서 첫 전용 백신 시험](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SWVV4dEd3UFZQTjR1SmRnRk0tT3RDRlJkNHFWTDRkMEthblF2YjRXU2lKZk5CQ3lnd1hZZVMzbnRWU1lBdjZNUUJRNW1TM2hxMXVOcXVsMlZjNC1QUTM5d01UTWg?oc=5) — https://www.ppss.kr/ · 12/02 14:30
-- [홍성군, 겨울철 수두 유행 주의 당부](https://news.google.com/rss/articles/CBMicEFVX3lxTE9XR3c3cHlYa3E1VHZUOUZ0dU83Z0Fwa0JTV1NTTk0xenZka1VBOWZ6S1VXRnBSNnF4dnJvUGFWOGdBdENVMVVVSzJ3MC1SdWhZNmhaMVVuM0ZxYjNicEk0eEtSa2RnOVY3TVJjaVZrckc?oc=5) — 신아일보 · 12/02 12:52
+## 바이러스 확산 (2건)
+- [새로운 코로나19 변이 바이러스가 미국에서 확진자 증가를 초래하고 있다.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWVSY2ktWlJPWlhRZDZmdy1JeDFLNDZhSDN6RWp5OTJqc1VHNUt2ZTFIYl80M0wxQV8xbFBIazVnSGNtczlyNUFvbTY4X0JiaDh2a1BrZTJQWmdReGJUUlRuWjVUMk9lV0hFdGtMc2NvY1JVNENEc2hpMWIzQjFIRkkwbUdOcXp3eWtJYQ?oc=5) — Vietnam.vn · 12/03 17:47
+- [구제역 백신 국산화 어디까지 왔나… 상용화 속도 낸다](https://news.google.com/rss/articles/CBMibEFVX3lxTE9YclBOUXY3c0o4d0VpaFlDa0FNM19VRXRyNlVUSEZzQ1Z2MEU0aE9HOWM4aHNDc1hRb252OFNxS1BKQk5GRmJkTkpPN3N4QnBhc2toRTdVMDdHWTlRMWVfSUkzSUliWVFJZ1lsNtIBbEFVX3lxTE9YclBOUXY3c0o4d0VpaFlDa0FNM19VRXRyNlVUSEZzQ1Z2MEU0aE9HOWM4aHNDc1hRb252OFNxS1BKQk5GRmJkTkpPN3N4QnBhc2toRTdVMDdHWTlRMWVfSUkzSUliWVFJZ1lsNg?oc=5) — 한돈뉴스 · 12/03 06:39
 
 ## 코로나 (3건)
-- [새 코로나 변이 PJ.2.1 확산세, 미국 확진자 수는 봄철 기준치 웃돌아](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSHpuWDNRTHl2Z25zNnRITTBMZFFseWxENGpVRmZBQWcyNzJGNm9WZTJjcGg3OEtVbFNCZVlncXJNT2tNWDhvTW1oM1hQV0dJMFQwZ0pSRHVydEg4UGhFYjloX3lNdUh2MkRKRm5pZ0pyV0lqNllkOHBPaHlwMy1kdng5cUlEY1pIRFE?oc=5) — Mezha.net · 12/02 13:00
-- [[11.26.보도설명자료] 「코로나19 추가접종 '6%대' 과학방역 정부의 대책은?」 보도 관련](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQTBRbnd1b0ZXdDZnb0otT3VrdnVoS0ZHM2NDem9kS1pqVWJqeFNWUEJLYVJ3RGp4NzYyNWpsRENDZlYxMm5CVm9QbkFvY1k4MjlEQ2oteU9neEVoaXBia2tfOFJxb1JNWkFQbFRPbDlLNnk5Uk1NdEs5RU41VENrcVo2bkI?oc=5) — 서울Pn · 12/02 10:17
-- [의료취약지 전국 547곳...“이동형 병원 활용 위한 법·제도 정비 시급”](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DQlVJOFV0eWJOYUJ6aXRqYmI3bUZVTnlKcUoxOTBJVW1oZ3RoUkx6c09mWjhfNjhSVmFJYy1tSThhYk5JeV9FSzQzLWRHeGN2UlpuaS04TlNRZ1lzR0gxOHR1X3plREE?oc=5) — M이코노미뉴스 · 12/02 08:12
+- [조지아서 코로나19 다시 확산세](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Bc0J2dndWYUwxeDFUMlBMVVRPcWpzdFIyNmpadHN0Q2NWMVVOZjVQaG9zYy1fcXBFSVJqdVBWNXE5Rl9PN3YzcUFfRF9rWFE?oc=5) — 애틀랜타 중앙일보 · 12/04 06:40
+- [곡성군, 감염병 대응에서 예방까지…군민 건강 지키는 보건행정](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Zc3BaOThVRjdUTkw1UzBwbkwta3pnenRVak9fUmZ5LUV5ZXBuMXoyV3pnOGxWNFI0VHFOS3h2bUNDcUJOUHRkUlFrcy1PTnk1XzNjV3Vnek1QOWZ3Rm1qZjJ2eTU?oc=5) — 지이코노미 · 12/03 21:16
+- [임신부 코로나19 입원 위험 약 4배…출산 뒤에도 피로·집중력 저하](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EeFdEZmZSUUNhV0FiSG95ZjNnVENFSjBsNTk5d0UtM1gySkt1cXdud253aFZnTFRtbnJyaFQ3MS1WUU9ZdjRsOGlQU19ORDhBc25vZFVXdkpoT3VFQ2M1ekVudHNPQjNRaUJrZA?oc=5) — 메디컬투데이 · 12/03 17:07
 
 ## 진단키트 (3건)
-- [FDA, Illumina TruSight Oncology Comprehensive의 갑상선암 진단 승인 확대](https://news.google.com/rss/articles/CBMicEFVX3lxTE41aE1udW9hTHdhLVZxQ3p4RjZaUWk2RngzZlV6djNIRUNGdEpiR1dLUnI0VzJ0cXlpYUVySXVtUDh5UWpBcHF4NUVfT211UU9sQXNJMUMtR0w0cmZfekxOTGtFU1c2SFhGV0FyY3dnajI?oc=5) — Investing.com 한국어 · 12/02 23:21
-- [광주시, 에이즈 예방 및 감염인 인식 개선 캠페인 실시](https://news.google.com/rss/articles/CBMickFVX3lxTFBwTmNaazVtNG94SzNxdHc1NU5VdW8tS1dEOEt6UHlQVFoxcGdmcUJEVUZGa2U4R1pBSWxxbGtOYlBqSExRQTdWQ3pDbUlWNVNNNzJndUQzSWdibkJZbDRmNE9JV3RTd2gxb1Q3QTFERVUtQQ?oc=5) — 웹이코노미 · 12/02 21:38
-- [[현장] ‘K뷰티 산실’ 찾은 오유경 식약처장…한국콜마 “해외 인증 지원 필요”](https://news.google.com/rss/articles/CBMidEFVX3lxTE9Oc1dJdTY1eEpJX0dHUGJIRk5kU3F1WjRhOWVzd2tJcTlER0pYOHpFVUpXZ0pjMVIwVzN1N1lQRDliUndoVDhQaGp6b0o4U3YyVktpTVdnY2tjQmxFN2RtUTZCUm1XblBxRjNLbExPelh3QWVZ?oc=5) — 이투데이 · 12/02 17:39
+- [가정용 식품 민감성 검사 키트 시장 2035년 전망: 맞춤형 영양과 DTC 건강 데이터 서비스가 성장 견인](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbUg2OHUxV0M2dHhHcFM3amNKMldydHF4NnotU281bHNfdDByOU5lRFdhTDFQMVJuXzhwSFZ3YWp1UmhWQUMyRkxsaTMwMXFKUjRVeVM2emxKY3BBSnBGZGVVaHB1cHQzNE9vSHNkR0RIcG0wY1FaVGNQcWR6dld0T0tnbzhha2VkSHRXLXl0cGFOTjQ3ZFl6S3V4anN4Qy1EdEh1LUU3MTd5OVZxM1FMSjdvWXowcFBvTkZWay1ONTlQWmxUaFhBa1hWQTRMQlkySFNqX2hVaXpWZHpyX3BQazF0Y3lYV3h3OVA3ektENkhKNElXdURJRV93?oc=5) — IndexBox · 12/03 23:31
+- [전세계 5천명 사망 ‘뎅기열’ Q&A…"여행 후 무료 검사 받으세요"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aUDE3ZFB4eDRQSGdNNFNaZ3lraGZvZnZycXdfVGVYWXlmc29lVGFiOUNuX1hIUTVseVloRzFBOXJnOEJNUWdGQko4WTZaRWROR1VXeQ?oc=5) — JTBC · 12/03 20:16
+- [랩지노믹스, 유럽 첫 기술이전…규제장벽 넘을 실리 택했다](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtSnlzZm9uc05XalkyVVE2ZjNxcDloTXNpcTdmbFJrV0pfb3ZZSnZ0d3dIVVk0UDlGc3dRZDduWk5sWWk2M0RQQi0tbWdSNHhBenZZUWdn?oc=5) — 바이오북미디어 · 12/03 15:34
 
 ## 지카바이러스 (0건)
 - 최근 기사 없음
 
 ## 엠폭스 (3건)
-- [원숭이두창 발병 사례가 증가함에 따라 보건부는 5가지 예방 조치를 발표했습니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDlZM3dmWVVxLXJoemdRSmlsZmpyZUVPcHVhNXBvdzUwS2RhWnRYMFdJSjMyUV9HQjctRkFFRl9oeG5OeFAtR3VLLTZhbXg1Y2tVcTBrX1owelhDSFFxREtDOW13c2stSldXaEVQRjR4S0k1N0NpNmExNEtKTkV6WnNpUkgxMTB4RVh0SFVGank?oc=5) — Vietnam.vn · 12/03 02:45
-- [베트남에서는 원숭이두창 사례가 산발적으로 보고되었습니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNFpuQ0lFaVJUelBfMEdFbEMzcUY3alBSNzJVdkNLR19ST3gxYUZFaHFfRUxQX2JlQXVrc1YyVDRLTUZSSllKcllvOFdlV3pmY0Voa1ZLeXlYcEdBMXNhcWNwZnhQajdoLWhTalZCQXh5VU91WUJ5dVMyX1ExMXk4UjJPQXB2TXowTkhtVnBVSVc?oc=5) — Vietnam.vn · 12/03 01:43
-- [북부 및 중부 지역에서 MPOX 추가 확진 사례가 발생함에 따라 보건부는 질병 예방 조치를 권고합니다.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQmF0U2ltdFY3dmdsYjg1Z2U2T3czLVYwZ2szbWI4bVV3SDVtYTNFS1RBZUdOY1MxbHZtLUtaVVlHMGxfRjB2cHdtMmVvanJKbGJSV0RIT1U3bXRldUlLei1uSWJYWUIyakF0cE5kemtmR1dabkxhYWo2ZC1WTFhPNHlHcEU2QXRVZ2RfVEV2ekJ1cmtxV2xlcTg2b095UE5xd25TOWdqbHltUXV1?oc=5) — Vietnam.vn · 12/03 01:35
+- [하이퐁에서는 아직 원숭이두창 발병 사례가 보고되지 않았지만, 주민들은 예방 조치를 적극적으로 취할 것을 권고합니다.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFZDN09tcnUzdUE5NVBLMERmSThOamV1RTBHdmRNOUJUZVdFdXFjUFhWdmlpakpYZ0JrVDdyVVRtV2hfR2FZRmdXWnZqZHY2LWNnVEZURTdFeWFfZi1wd3A2dHNKbERoal9id2laN2pBQzJYSlg4eUZNUy1Fd0JUZ0plZEhhSFVtM3l0SmswaE8xQWFtRFhObVhuaGlGN2Nra1prQ0VyTEVWMW85eHc?oc=5) — Vietnam.vn · 12/04 02:11
+- [원숭이두창을 선제적으로 예방 및 통제하여 군인들의 건강을 보호한다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxORDB0Vk9kOVV2MGkyU3dYRHhHcjF5dnJENXdJTHpJR2poUlhOanZrdjRFUEFCLUd1Y0ZpaFpwX1RxZ0Z6TnhGdmZmTnJySXRlazdsc3diM2tHRUd4N2lTUmlXUGFKLTUtNE9PdkFxV2EtelRpZ0U3MnFnUm1ZMll5MGJ6ZF9sVmRLRzZMZTZJQQ?oc=5) — Vietnam.vn · 12/03 18:52
+- [원숭이두창은 열을 동반하지 않을 수 있습니다. 평소와 다른 발진이 나타나면 무시하지 마세요.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQjkxRFVfX3RvdFBuUEg1LVdyS2V1SklvelFjYUlKNmk3aGNSMk1lV1diZDJYbXVWcG1NQ093b0NWanJPYUkxZmV4T2lwOEJiZUJqX2V0WjNYU3gzd0xIVG5kbjJaN3NNV1puSlNoWVlESWdiWDBmc1JuOFExbkpMaHExVHZWem9UR2k1ay1JRUJibDZpOWN1TlRnM20?oc=5) — Vietnam.vn · 12/03 17:47
 
 ## 감염병 (3건)
-- [공주시, 질병관리청 ‘2026년 감염병 매개체 방제사업’ 우수기관 표창](https://news.google.com/rss/articles/CBMibEFVX3lxTFBsMUM3VlhnUHF6T0oxa2NWWHJXLWhCZzZYUDZZUzlwUnBiT1RpcVZqaEx1a0VLN1pqWFJMbGx6bTRfYmZnbGFtbElOWU01MmY2Z01fcmdJaTBNUGthb19Bd0JPSFlpX1BFVS1yYdIBbEFVX3lxTFBsMUM3VlhnUHF6T0oxa2NWWHJXLWhCZzZYUDZZUzlwUnBiT1RpcVZqaEx1a0VLN1pqWFJMbGx6bTRfYmZnbGFtbElOWU01MmY2Z01fcmdJaTBNUGthb19Bd0JPSFlpX1BFVS1yYQ?oc=5) — 글로컬타임스 · 12/02 23:03
-- [옥천군보건소 박수영 주무관, 2026년 감염병 관리 콘퍼런스 2관왕 쾌거](https://news.google.com/rss/articles/CBMibEFVX3lxTE1uVjRPQzFLWkVwVjRvaHVWQVdQTTg2ZVM3RDJnLWFsa3lKU0pJUkljMGdGMXZpX0JNNDFFY01xQ01OVlBqOHdPLWFseF9jSjRjTFVOVldaTTRlT3AwdWFpb2NlMFIyemhrRVRkSNIBbEFVX3lxTE1uVjRPQzFLWkVwVjRvaHVWQVdQTTg2ZVM3RDJnLWFsa3lKU0pJUkljMGdGMXZpX0JNNDFFY01xQ01OVlBqOHdPLWFseF9jSjRjTFVOVldaTTRlT3AwdWFpb2NlMFIyemhrRVRkSA?oc=5) — 글로컬타임스 · 12/02 23:03
-- [공주시, 감염병 매개체 방제사업 우수기관 표창…방문 방역 사례 선정](https://news.google.com/rss/articles/CBMibkFVX3lxTE84RzhsZXBBM1dITlhRWTJ3c0pwRUFCbmhIQW1QeXp6YnI4cmd6a1RPTENja2tDQ2FLQlpDUHY3N1J5Z25QSjVCTXBDNW5kX21FWm44aU81UFJEamZKR1REVC14aC1Sc1BKSFNCTml3?oc=5) — www.sejongmedia.com · 12/02 22:34
+- [에이즈·성매개감염병, 보건소에서 무료·익명 검사 받으세요](https://news.google.com/rss/articles/CBMib0FVX3lxTFBoaXFpU2RCOURpaDhtR3hCeHQ3UTI0R09CRFdEMFlSekRWZF92RUtzR0NEcEIzUjh1dU5IUDlobHB4dmRmQ29DVy1yVHZkZVFSWmNsU1d0Uks3dGdyNE5nbW5neTczLTdjQ1lVUHo5dw?oc=5) — 채널제주 · 12/04 06:56
+- [호남권 감염병 신고 환자 9.4% 감소…감염병·만성질환 공동 대응 강화](https://news.google.com/rss/articles/CBMiakFVX3lxTFBIaThiWTNKeUNPeE1aTjE2LUlWSzZmc21IV3lKVVVMQmxHaWpYSC1rOUdLdEpDdHhySDVKanBKSVlucGI1ZGp2YUF3cGVwRGhjOWc4ZlhMLWVkdUVhOUVyVjk5aFROaGhPWXc?oc=5) — 투데이안 · 12/04 05:38
+- [질병관리청 2027년 예산 1조 4,808억원 확정](https://news.google.com/rss/articles/CBMiakFVX3lxTE9CemgtcjVROGlmRloxWWYyeDAyaTdHaGJFamZkZFVZc1BNTHRRUUhNWkpnZFZoQ0xmM1ZSZ2xvVXNYckxsUmdXOFhQZTl2NXhjWTVrTWpDai0tS29ubGdmUnNRYjl3bjd1a0E?oc=5) — 병원신문 · 12/03 22:34
 
 최근 30시간 구글 뉴스 검색 결과입니다. 투자 권유가 아닙니다.
