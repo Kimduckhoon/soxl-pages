@@ -28,6 +28,12 @@
   button.ok { background:var(--ok); border-color:var(--ok); color:#fff; font-weight:700; padding:11px; font-size:15px; }
   .row2 { display:grid; grid-template-columns:1fr auto; gap:8px; }
   .kpi { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+  .trade { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .trade button { color:#fff; font-weight:700; font-size:17px; padding:12px 8px; display:grid; gap:1px; }
+  .trade button span { font-size:12px; font-weight:400; opacity:.9; }
+  .trade .buy { background:var(--up); border-color:var(--up); } .trade .sell { background:var(--dn); border-color:var(--dn); }
+  .trade button:disabled { opacity:.4; cursor:default; }
+  select { font:inherit; font-size:16px; border:1px solid var(--line); border-radius:8px; padding:7px 8px; background:var(--bg); color:var(--ink); width:100%; }
   .kpi div { background:var(--bg); border-radius:10px; padding:8px; display:grid; } .kpi span { font-size:12px; color:var(--sub); } .kpi b { font-size:16px; }
   label.cash { display:flex; align-items:center; gap:8px; font-weight:700; white-space:nowrap; }
   input { font:inherit; font-size:16px; border:1px solid var(--line); border-radius:8px; padding:7px 8px; background:var(--bg); color:var(--ink); min-width:0; width:100%; }
@@ -77,6 +83,11 @@
   <section class="card">
     <h2>내 계좌</h2>
     <div class="kpi num" id="kpi"></div>
+    <div class="trade" id="tradeBtns" hidden>
+      <button type="button" class="buy" id="buyBtn">＋ 샀어요<span>매수 입력</span></button>
+      <button type="button" class="sell" id="sellBtn">－ 팔았어요<span>매도 입력</span></button>
+    </div>
+    <p class="small" id="tradeNote">증권사 앱에서 체결된 것을 그대로 적으세요. 현금과 포트가 자동으로 바뀌고, 오늘 밤 주문도 다시 계산돼요.</p>
     <div class="tw"><table id="ports"></table></div>
   </section>
 
@@ -86,7 +97,7 @@
       <div class="prow head"><span></span><span>매수일 (미국)</span><span>매수가 ($)</span><span>수량</span></div>
       <div id="pinputs" class="grid"></div>
     </div>
-    <p class="small">빈칸 = 빈 포트. 여기서 고친 내용은 바로 저장되고, 위 주문이 다시 계산돼요. 팔린 포트는 위 표의 <b>팔았음</b>을 누르면 기록과 함께 비워져요.</p>
+    <p class="small">빈칸 = 빈 포트. 여기서 고친 내용은 바로 저장되고, 위 주문이 다시 계산돼요. 사고판 것은 위의 <b>샀어요 · 팔았어요</b> 단추로 적는 게 쉬워요.</p>
   </div></details>
 
   <details><summary>매도 기록</summary><div>
@@ -109,10 +120,20 @@
 
   <dialog id="sd"><form method="dialog">
     <b id="sdt"></b>
+    <label>어느 포트를 팔았나요<select id="s_port"></select></label>
     <label>매도일 (미국)<input type="date" id="s_d"></label>
     <label>매도가 ($)<input type="number" inputmode="decimal" step="0.01" id="s_p"></label>
     <label>수량<input type="number" inputmode="numeric" id="s_q"></label>
     <div class="btns"><button value="cancel">취소</button><button value="ok" class="go" style="padding:8px 12px">기록하고 비우기</button></div>
+  </form></dialog>
+
+  <dialog id="bd"><form method="dialog">
+    <b id="bdt"></b>
+    <label>매수일 (미국)<input type="date" id="b_d"></label>
+    <label>매수가 ($)<input type="number" inputmode="decimal" step="0.01" id="b_p"></label>
+    <label>수량<input type="number" inputmode="numeric" id="b_q"></label>
+    <p class="small" id="b_sum" style="margin-top:8px"></p>
+    <div class="btns"><button value="cancel">취소</button><button value="ok" class="go" style="padding:8px 12px">포트에 넣기</button></div>
   </form></dialog>
 </main>
 <script>
@@ -221,6 +242,8 @@ const D = {"date": "2026-12-04", "close": 38.2, "next": "2026-12-07", "holidays"
       : `<p class="sub">오늘 밤은 넣을 주문이 없어요.</p>`;
     const val = ports.reduce((a, p) => a + p.qty * D.close, 0);
     $("kpi").innerHTML = `<div><span>총자산</span><b>${usd(money + val)}</b></div><div><span>현금</span><b>${usd(money)}</b></div><div><span>보유</span><b>${ports.length}/7 · ${ports.reduce((a, p) => a + p.qty, 0)}주</b></div>`;
+    $("tradeBtns").hidden = $("tradeNote").hidden = !started();
+    $("buyBtn").disabled = ports.length >= 7; $("sellBtn").disabled = !ports.length;
     $("ports").innerHTML = "<tr><th>포트</th><th>매수</th><th>목표가</th><th>손절일</th><th>손익</th><th></th></tr>" + (ports.length ? ports.map(p => {
       const pl = D.close / p.price - 1, stop = addBiz(p.d, V5.stop), tgt = r2(p.price * 1.1);
       return `<tr><td><b>P${p.i + 1}</b></td><td class="num">${md(p.d)}<br>$${p.price.toFixed(2)}×${p.qty}</td><td class="num">$${tgt.toFixed(2)}</td><td>${md(stop)}</td><td class="num ${pl >= 0 ? "up" : "dn"}">${pl >= 0 ? "+" : ""}${(pl * 100).toFixed(1)}%</td><td><button type="button" data-sell="${p.i}" style="padding:3px 7px;font-size:12px">팔았음</button></td></tr>`;
@@ -251,9 +274,37 @@ const D = {"date": "2026-12-04", "close": 38.2, "next": "2026-12-07", "holidays"
     save(); renderAll();
   });
   let selling = null;
+  function openSell(i) {
+    const hs = held(); if (!hs.length) return;
+    if (i === undefined) i = hs.slice().sort((a, b) => a.d < b.d ? -1 : 1)[0].i;      // 기본: 가장 먼저 산 포트
+    $("s_port").innerHTML = hs.map(p => `<option value="${p.i}">P${p.i + 1} · ${md(p.d)} $${p.price.toFixed(2)} × ${p.qty}주</option>`).join("");
+    $("s_port").value = String(i); selling = i;
+    $("sdt").textContent = "팔았어요 (매도 입력)"; $("s_d").value = D.date; $("s_p").value = D.close.toFixed(2); $("s_q").value = S.ports[i].q || ""; $("sd").returnValue = ""; $("sd").showModal();
+  }
+  $("s_port").onchange = () => { selling = +$("s_port").value; $("s_q").value = S.ports[selling].q || ""; };
+  $("sellBtn").onclick = () => openSell();
+  const freeIdx = () => S.ports.findIndex(p => !(p.d && parseFloat(p.p) > 0));
+  function buySum() {
+    const pr = parseFloat($("b_p").value), q = parseInt($("b_q").value) || 0, cost = pr > 0 ? pr * q * (1 + FEE) : 0;
+    $("b_sum").innerHTML = `금액 <b class="num">${usd(cost)}</b> (수수료 포함 어림) · 현금 ${usd(cash())}` + (cost > cash() ? ` <b class="up">현금보다 커요. 숫자를 확인하세요.</b>` : "");
+  }
+  $("buyBtn").onclick = () => {
+    const i = freeIdx(); if (i < 0) return;
+    const free = 7 - held().length, price = D.close, q = Math.floor(cash() / free * (D.sox_above ? 1 : 0.25) / price);
+    $("bdt").textContent = `샀어요 (매수 입력) → P${i + 1}`; $("b_d").value = D.date; $("b_p").value = price.toFixed(2); $("b_q").value = q > 0 ? q : "";
+    buySum(); $("bd").returnValue = ""; $("bd").showModal();
+  };
+  $("b_p").oninput = $("b_q").oninput = buySum;
+  $("bd").addEventListener("close", () => {
+    if ($("bd").returnValue !== "ok") return;
+    const i = freeIdx(), pr = parseFloat($("b_p").value), q = parseInt($("b_q").value) || 0;
+    if (i < 0 || !(pr > 0) || !(q > 0)) return;
+    S.ports[i] = { d: $("b_d").value || D.date, p: pr.toFixed(2), q: String(q) };
+    S.cash = String(r2(cash() - pr * q * (1 + FEE))); if (!S.applied) S.applied = D.date; save(); renderAll();
+  });
   document.addEventListener("click", e => {
     const s = e.target.dataset && e.target.dataset.sell, del = e.target.dataset && e.target.dataset.del;
-    if (s !== undefined) { const p = S.ports[+s]; selling = +s; $("sdt").textContent = `P${selling + 1} 매도 기록`; $("s_d").value = D.date; $("s_p").value = D.close.toFixed(2); $("s_q").value = p.q || ""; $("sd").showModal(); }
+    if (s !== undefined) openSell(+s);
     if (del !== undefined) { S.hist.splice(+del, 1); save(); renderAll(); }
   });
   $("sd").addEventListener("close", () => {
