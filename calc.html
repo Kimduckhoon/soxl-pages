@@ -93,9 +93,9 @@
     <p id="histsum" class="sub"></p><div class="tw"><table id="hist"></table></div>
   </div></details>
 
-  <details><summary>다른 공식으로 보면 (참고)</summary><div>
+  <details><summary>기존 공식으로 보면 (참고)</summary><div>
     <div class="tw"><table id="others"></table></div>
-    <p class="small">같은 포트에 다른 규칙을 적용했을 때의 목표가·손절일이에요. 기존 = 손절 30일·산 값에 매도, v4 = 손절 5일·+10%, v6 = 손절 10일·+5%, v7 = 손절 10일·+10%.</p>
+    <p class="small">같은 포트에 기존 공식(손절 30일·산 값에 매도)을 적용했을 때의 목표가·손절일이에요.</p>
   </div></details>
 
   <details><summary>백업 · 처음부터</summary><div>
@@ -128,7 +128,7 @@ const D = {"date": "2026-12-04", "close": 38.2, "next": "2026-12-07", "holidays"
   const r2 = x => Math.floor(x * 100 + 0.5 + 1e-9) / 100, rd2 = x => Math.floor(x * 100 + 1e-9) / 100;
   const usd = (x, dg) => (x < 0 ? "−$" : "$") + Math.abs(x).toLocaleString("en-US", { minimumFractionDigits: dg || 0, maximumFractionDigits: dg || 0 });
   const V5 = { stop: 10, sell: 0.10 };
-  const OTHERS = [{ k: "기존", stop: 30, sell: 0 }, { k: "v4", stop: 5, sell: 0.10 }, { k: "v6", stop: 10, sell: 0.05 }, { k: "v7", stop: 10, sell: 0.10 }];
+  const OTHERS = [{ k: "기존", stop: 30, sell: 0 }];
 
   // ---- 저장 (예전 계산기 기록도 그대로 읽는다) ----
   let S;
@@ -237,7 +237,7 @@ const D = {"date": "2026-12-04", "close": 38.2, "next": "2026-12-07", "holidays"
     $("others").innerHTML = "<tr><th>포트</th>" + OTHERS.map(f => `<th>${f.k}</th>`).join("") + "</tr>" + (ports.length ? ports.map(p =>
       `<tr><td><b>P${p.i + 1}</b></td>` + OTHERS.map(f => { const st = addBiz(p.d, f.stop), tg = r2(p.price * (1 + f.sell));
         return st <= D.next ? `<td class="moc">손절</td>` : `<td class="num">$${tg.toFixed(2)}<br><span class="small">${md(st)}</span></td>`; }).join("") + "</tr>").join("")
-      : `<tr><td colspan="5" class="small">보유 포트가 있으면 보여요.</td></tr>`);
+      : `<tr><td colspan="2" class="small">보유 포트가 있으면 보여요.</td></tr>`);
   }
 
   // ---- 이벤트 ----

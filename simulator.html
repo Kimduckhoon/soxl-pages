@@ -81,14 +81,14 @@
 <div class="viz-root">
 <main>
   <h1>떨사오팔 과거 시뮬레이터 (SOXL)</h1>
-  <p class="lead">"그때 이 돈으로 시작했다면 지금 얼마일까"를 다섯 공식(기존·v4·v5·v6·v7)으로 나란히 계산합니다. 과거 종가에 공식을 그대로 적용한 결과입니다. 1994년 5월부터 고를 수 있습니다.</p>
+  <p class="lead">"그때 이 돈으로 시작했다면 지금 얼마일까"를 두 공식(기존·v5)으로 나란히 계산합니다. 과거 종가에 공식을 그대로 적용한 결과입니다. 1994년 5월부터 고를 수 있습니다.</p>
 
   <div class="card">
     <div class="controls">
       <label>시작일<input type="date" id="start"></label>
       <label>종료일<input type="date" id="end"></label>
       <label>투자금 (달러)<input type="number" id="capital" min="100" step="100"></label>
-      <label>분할 수 (다섯 공식 공통)<input type="number" id="splits" min="1" max="40" step="1"></label>
+      <label>분할 수 (두 공식 공통)<input type="number" id="splits" min="1" max="40" step="1"></label>
       <label>수수료율 (%)<input type="number" id="fee" min="0" max="2" step="0.01"></label>
       <label>기존 공식 손절 (거래일)<input type="number" id="stop" min="1" max="250" step="1"></label>
       <label>매수 목표율 (%, 공통)<input type="number" id="buy" step="0.1"></label>
@@ -103,14 +103,14 @@
     </div>
     <p class="hint" id="range" style="margin:10px 0 0"></p>
     <p class="hint" id="synthnote" style="margin:4px 0 0;color:var(--bad)" hidden></p>
-    <p class="hint" style="margin:4px 0 0">v4 = 손절 5일 · +10% 매도. v5 = 손절 10일 · +10% 매도 · 반도체지수(SOX)가 200일선 아래면 1회 매수금 1/4. v6 = 손절 10일 · +5% 매도 · 1회 매수금 1/4 (지수 약세면 다시 1/4, 계좌가 고점보다 15% 넘게 빠져 있으면 다시 1/2). v7 = 손절 10일 · +10% 매도 · 1회 매수금 1/4 (지수 약세면 다시 1/10). v4~v7 의 값은 고정입니다.</p>
+    <p class="hint" style="margin:4px 0 0">v5 = 손절 10일 · +10% 매도 · 반도체지수(SOX)가 200일선 아래면 1회 매수금 1/4. v5 의 값은 고정입니다.</p>
   </div>
 
   <div class="tiles" id="tiles"></div>
 
   <div class="card">
     <h2>자산 변화</h2>
-    <div class="legend"><span><i style="background:var(--series-1)"></i>기존</span><span><i style="background:var(--series-3)"></i>v4</span><span><i style="background:var(--series-4)"></i>v5</span><span><i style="background:var(--series-5)"></i>v6</span><span><i style="background:var(--series-6)"></i>v7</span><span><i style="background:var(--series-2)"></i><span class="holdName">SOXL</span> 단순 보유</span></div>
+    <div class="legend"><span><i style="background:var(--series-1)"></i>기존</span><span><i style="background:var(--series-4)"></i>v5</span><span><i style="background:var(--series-2)"></i><span class="holdName">SOXL</span> 단순 보유</span></div>
     <div class="chartwrap"><svg id="chart" role="img" aria-label="기간별 총자산 변화"></svg><div class="tip" id="tip"></div></div>
     <p class="hint" style="margin:8px 0 0">그래프 위에 마우스를 올리거나 손가락으로 밀면 그 날짜의 자산을 볼 수 있습니다.</p>
   </div>
@@ -291,10 +291,7 @@ var DATA = {"dates":["1994-05-04","1994-05-05","1994-05-06","1994-05-09","1994-0
     var scale = up.map(function (u) { return u ? 1 : 0.25; });
     return [
       { k: '기존', col: 'var(--series-1)', p: p, note: '손절 ' + p.stopDays + '일 · 목표 ' + (p.sellPct * 100).toFixed(1) + '%' },
-      { k: 'v4', col: 'var(--series-3)', p: Object.assign({}, p, { stopDays: 5, sellPct: 0.10 }), note: '손절 5일 · +10%' },
-      { k: 'v5', col: 'var(--series-4)', p: Object.assign({}, p, { stopDays: 10, sellPct: 0.10, scale: scale }), note: '손절 10일 · +10% · 지수 약세 1/4' },
-      { k: 'v6', col: 'var(--series-5)', p: Object.assign({}, p, { stopDays: 10, sellPct: 0.05, scale: scale, base: 0.25, brake: [-0.15, 0.5] }), note: '손절 10일 · +5% · 매수금 1/4 · 낙폭 브레이크' },
-      { k: 'v7', col: 'var(--series-6)', p: Object.assign({}, p, { stopDays: 10, sellPct: 0.10, scale: up.map(function (u) { return u ? 1 : 0.1; }), base: 0.25 }), note: '손절 10일 · +10% · 매수금 1/4 · 지수 약세 1/10' }
+      { k: 'v5', col: 'var(--series-4)', p: Object.assign({}, p, { stopDays: 10, sellPct: 0.10, scale: scale }), note: '손절 10일 · +10% · 지수 약세 1/4' }
     ];
   }
   function mddOf(arr) { var pk = -Infinity, m = 0; arr.forEach(function (v) { if (v > pk) pk = v; if (v / pk - 1 < m) m = v / pk - 1; }); return m; }
