@@ -39,6 +39,9 @@
   input { width:100%; margin-top:4px; padding:8px 10px; font:inherit; color:var(--text-primary);
     background:var(--page); border:1px solid var(--line); border-radius:7px; }
   input:focus-visible, button:focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
+  .taxrow { margin-top:12px; padding-top:12px; border-top:1px dashed var(--grid); }
+  .taxrow .chk { display:flex; align-items:center; gap:8px; font-weight:600; }
+  .taxrow .chk input { width:20px; height:20px; margin:0; }
   .presets { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; align-items:center; }
   button { font:inherit; font-size:13px; padding:6px 12px; border-radius:7px; cursor:pointer;
     background:var(--page); color:var(--text-primary); border:1px solid var(--line); }
@@ -94,16 +97,23 @@
       <label>기존 공식 매수 목표율 (%)<input type="number" id="buy" step="0.1"></label>
       <label>기존 공식 매도 목표율 (%)<input type="number" id="sell" step="0.1"></label>
     </div>
+    <div class="controls taxrow">
+      <label class="chk"><input type="checkbox" id="taxOn" checked> 양도세 내고 계산</label>
+      <label>세율 (%)<input type="number" id="taxRate" min="0" max="50" step="0.1"></label>
+      <label>기본 공제 (만 원/년)<input type="number" id="taxDed" min="0" step="10"></label>
+      <label>환율 (원/달러)<input type="number" id="fx" min="500" max="3000" step="10"></label>
+    </div>
+    <p class="hint" id="taxnote" style="margin:8px 0 0"></p>
     <div class="presets">
       <span class="hint">기간 바로 고르기</span>
       <button data-y="ytd">올해</button><button data-y="1">최근 1년</button><button data-y="3">최근 3년</button>
-      <button data-y="5">최근 5년</button><button data-y="2010">2010년부터 (실제 SOXL)</button><button data-y="all">1994년부터 전체</button>
+      <button data-y="5">최근 5년</button><button data-y="10">최근 10년</button><button data-y="15">최근 15년</button><button data-y="2010">2010년부터 (실제 SOXL)</button><button data-y="all">1994년부터 전체</button>
       <button data-r="2000-01-01,2003-12-31">닷컴 붕괴</button><button data-r="2007-01-01,2009-12-31">금융위기</button>
       <button id="reset">기본값으로 되돌리기</button>
     </div>
     <p class="hint" id="range" style="margin:10px 0 0"></p>
     <p class="hint" id="synthnote" style="margin:4px 0 0;color:var(--bad)" hidden></p>
-    <p class="hint" style="margin:4px 0 0">v8(주 공식) = 손절 8일 · 매수는 종가×0.99 이하 · +16% 매도 · 반도체지수(SOX)가 200일선 아래면 1회 매수금 1/4. v5 = 손절 10일 · 매수는 종가 이하 · +10% 매도 · 같은 1/4. v8·v5 의 값은 고정이고, 위 칸의 손절·목표율은 기존 공식에만 쓰입니다.</p>
+    <p class="hint" style="margin:4px 0 0">v8(주 공식) = 손절 8일 · 매수는 종가×0.99 이하 · +16% 매도 · 반도체지수(SOX)가 200일선 아래면 1회 매수금 1/4. v5 = 손절 10일 · 매수는 종가 이하 · +10% 매도 · 같은 1/4. v8·v5 의 값은 고정이고, 위 칸의 손절·목표율은 기존 공식에만 쓰입니다. 투자금·기간·수수료·세금은 세 공식 모두 똑같이 적용돼요.</p>
   </div>
 
   <div class="tiles" id="tiles"></div>
@@ -136,7 +146,8 @@
       <li>매수: 종가가 전일 종가보다 낮으면(매수 목표율 0% 기준) 그날 종가에 1포트 매수. 1회 매수금 = 남은 현금 ÷ 남은 포트 수 (v8·v5 는 반도체지수가 200일선 아래인 날 그 1/4). v8 은 전일 종가×0.99 이하로 마감해야 매수합니다.</li>
       <li>매도: 종가가 매도 목표가 이상이면 익절, 손절 거래일이 되면 종가에 무조건 매도.</li>
       <li>수수료율 기본값 0.20%는 말씀하신 값을 넣은 것입니다. 한국투자증권 앱의 실제 적용 수수료율을 확인해 바꿔 넣으세요. 시트 원본 설정은 0.10%입니다.</li>
-      <li>환율, 환전 수수료, 양도소득세, 미국 거래세는 포함하지 않았습니다. 모든 주문이 종가에 전량 체결된다고 가정합니다.</li>
+      <li>양도소득세: "양도세 내고 계산"을 켜면 한국 해외주식 규정(한 해 실현이익 − 기본 공제 250만 원, 22%, 다음 해 5월 납부, 손실 이월 없음)으로 어림합니다. 환율은 입력한 값 하나로 고정해 계산하므로 실제 원화 기준 세금과 다를 수 있습니다. 단순 보유는 끝날 때 한 번에 팔았다고 보고 세금을 뺍니다.</li>
+      <li>환율 변동, 환전 수수료, 미국 거래세(SEC fee)는 포함하지 않았습니다. 모든 주문이 종가에 전량 체결된다고 가정합니다.</li>
       <li>과거 결과이며 미래 수익을 보장하지 않습니다. 데이터: <span id="datanote"></span></li>
     </ul>
   </div>
@@ -159,9 +170,13 @@
   }
   // p: {capital, splits, stopDays, fee, buyPct, sellPct, scale?, base?, brake?}  (fee, buyPct, sellPct 는 소수: 0.002 = 0.2%)
   // scale: 날짜별 1회 매수금 비율 배열(선택, 기본 1). t 종가에 내는 다음 날 매수 주문에 적용
+  // tax(선택): {rate, ded, month} — 해외주식 양도세. 한 해 실현손익(수수료 뺀 값)에서 공제액 ded(달러)를 빼고 rate 를 곱해
+  //   다음 해 month 월 첫 거래일 종가 뒤 현금에서 낸다. 손실은 다음 해로 넘어가지 않는다(국내 규정). 끝날 때 안 낸 세금은 unpaidTax.
   function simulate(dates, closes, holidays, p) {
     var cash = p.capital, open = [], lots = [], rows = [];
     var prevI = null, prevJ = 0, prevHeld = 0, cumCost = 0, shares = 0, avg = 0, peak = -Infinity, fees = 0;
+    var yr = {}, paidYr = {}, taxes = 0, taxLog = [];
+    var taxOf = function (y) { return p.tax ? Math.max(0, (yr[y] || 0) - p.tax.ded) * p.tax.rate : 0; };
     for (var t = 0; t < dates.length; t++) {
       var d = dates[t], F = Math.round(closes[t] * 100) / 100, sold = [], proceeds = 0;
       for (var k = 0; k < open.length; k++) {
@@ -173,6 +188,7 @@
           lot.sellIdx = t; lot.sellDate = d; lot.sellPrice = F; lot.result = reason;
           lot.realized = sround(gross - sfee - (lot.amount + lot.fee));
           proceeds += gross - sfee; fees += sfee; sold.push(lot);
+          var y0 = d.slice(0, 4); yr[y0] = (yr[y0] || 0) + lot.realized;
         }
       }
       var bought = null;
@@ -188,10 +204,15 @@
       shares += (bought ? bought.qty : 0) - soldQty;
       avg = shares ? cumCost / shares : 0;
       cash = sround(cash - (bought ? bought.amount + bought.fee : 0) + proceeds);
+      var taxToday = 0;
+      if (p.tax && +d.slice(5, 7) >= p.tax.month) {
+        var py = String(+d.slice(0, 4) - 1);
+        if (!paidYr[py] && yr[py] !== undefined) { paidYr[py] = true; taxToday = taxOf(py); if (taxToday > 0) { cash = sround(cash - taxToday); taxes += taxToday; taxLog.push({ year: py, date: d, gain: yr[py], tax: taxToday }); } }
+      }
       if (sold.length) open = open.filter(function (l) { return l.sellIdx === null; });
       if (bought) { lots.push(bought); open.push(bought); }
       var held = open.length;
-      var H = held === p.splits ? null : cash / (p.splits - held);
+      var H = held === p.splits ? null : Math.max(0, cash) / (p.splits - held);   // 세금 낸 날 현금이 음수일 수 있음
       var I = rounddown2(F * (1 + p.buyPct) - 1e-9);
       var total = shares * F + cash;
       if (total > peak) peak = total;
@@ -199,10 +220,12 @@
       if (p.brake && total / peak - 1 < p.brake[0]) sc *= p.brake[1];         // brake: v6 계좌 낙폭 브레이크 [기준, 비율]
       var J = H === null ? 0 : Math.floor(H * sc / I);
       rows.push({ date: d, close: F, held: held, shares: shares, avg: avg, cash: cash, total: total,
-                  dd: total / peak - 1, bought: bought ? bought.qty : 0, sold: soldQty });
+                  dd: total / peak - 1, bought: bought ? bought.qty : 0, sold: soldQty, tax: taxToday });
       prevI = I; prevJ = J; prevHeld = held;
     }
-    return { rows: rows, lots: lots, fees: fees };
+    var unpaid = 0, unpaidYrs = [];
+    for (var y in yr) if (!paidYr[y]) { var tx = taxOf(y); unpaid += tx; unpaidYrs.push({ year: y, gain: yr[y], tax: tx }); }
+    return { rows: rows, lots: lots, fees: fees, taxes: taxes, taxLog: taxLog, unpaidTax: unpaid, unpaidYrs: unpaidYrs, yearGain: yr };
   }
   var api = { simulate: simulate, workday: workday };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Tteol = api;
@@ -218,6 +241,7 @@ var DATA = {"dates":["1994-05-04","1994-05-05","1994-05-06","1994-05-09","1994-0
   };
   var DEF = { capital: DATA.params.capital, splits: DATA.params.splits, fee: 0.20, stop: DATA.params.stop_days,
               buy: DATA.params.buy_pct * 100, sell: DATA.params.sell_pct * 100 };
+  var TAXDEF = { taxRate: 22, taxDed: 250, fx: 1400 };   // 해외주식 양도소득세 22%(지방세 포함), 연 250만 원 공제. 환율은 하나로 어림
   var usd = function (x) { return (x < 0 ? '-$' : '$') + Math.abs(x).toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 }); };
   var usd2 = function (x) { var a = Math.abs(x), dg = a > 0 && a < 1 ? 4 : 2; return (x < 0 ? '-$' : '$') + a.toLocaleString('en-US', { minimumFractionDigits: dg, maximumFractionDigits: dg }); };
   var pct = function (x) { return (x >= 0 ? '+' : '') + (x * 100).toFixed(1) + '%'; };
@@ -233,13 +257,13 @@ var DATA = {"dates":["1994-05-04","1994-05-05","1994-05-06","1994-05-09","1994-0
     var K = mn < 5 ? 5 / mn : 1, M = Math.max(1, 1000 * mx * K * p.splits / p.capital);
     if (dates[0] >= A.SE && !A.force) { K = 1; M = 1; }
     var cs = closes.map(function (c) { return c * K; });
-    var r = Tteol.simulate(dates, cs, hol, Object.assign({}, p, { capital: p.capital * M }));
+    var r = Tteol.simulate(dates, cs, hol, Object.assign({}, p, { capital: p.capital * M }, p.tax ? { tax: Object.assign({}, p.tax, { ded: p.tax.ded * M }) } : {}));
     if (K === 1 && M === 1) return r;
     var q = K / M;
     r.rows.forEach(function (x) { x.total /= M; x.cash /= M; x.close /= K; x.avg /= K; x.shares = Math.round(x.shares * q); });
     r.lots.forEach(function (l) { l.price /= K; l.target /= K; l.qty = Math.round(l.qty * q); l.amount /= M; l.fee /= M;
       if (l.sellPrice !== null) l.sellPrice /= K; if (l.realized !== null) l.realized /= M; });
-    r.fees /= M; r.scaled = true;
+    r.fees /= M; r.taxes /= M; r.unpaidTax /= M; r.scaled = true;
     return r;
   }
 
@@ -251,7 +275,8 @@ var DATA = {"dates":["1994-05-04","1994-05-05","1994-05-06","1994-05-09","1994-0
     $('start').value = DATA.params.start_date < D[1] ? D[1] : DATA.params.start_date; $('end').value = last;
     $('datanote').textContent = 'SOXL 종가 ' + SE + ' ~ ' + last + ' (시트 DB + Yahoo Finance), 그 이전은 SOX 3배 합성 · ' + D[0] + '부터, 생성 ' + DATA.built;
 
-    ['start', 'end', 'capital', 'splits', 'fee', 'stop', 'buy', 'sell'].forEach(function (id) { $(id).addEventListener('input', run); });
+    setInputs(TAXDEF);
+    ['start', 'end', 'capital', 'splits', 'fee', 'stop', 'buy', 'sell', 'taxOn', 'taxRate', 'taxDed', 'fx'].forEach(function (id) { $(id).addEventListener('input', run); });
     $('pick').addEventListener('input', showPick);
     document.querySelectorAll('button[data-y]').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -264,7 +289,7 @@ var DATA = {"dates":["1994-05-04","1994-05-05","1994-05-06","1994-05-09","1994-0
     document.querySelectorAll('button[data-r]').forEach(function (b) {
       b.addEventListener('click', function () { var r = b.dataset.r.split(','); $('start').value = r[0]; $('end').value = r[1]; run(); });
     });
-    $('reset').addEventListener('click', function () { setInputs(DEF); $('fee').value = (DATA.params.fee * 100).toFixed(2); run(); });
+    $('reset').addEventListener('click', function () { setInputs(DEF); setInputs(TAXDEF); $('taxOn').checked = true; run(); });
     window.addEventListener('resize', function () { if (state) draw(); });
     run();
   }
@@ -273,6 +298,10 @@ var DATA = {"dates":["1994-05-04","1994-05-05","1994-05-06","1994-05-09","1994-0
     var s = $('start').value, e = $('end').value;
     var p = { capital: +$('capital').value, splits: Math.round(+$('splits').value), stopDays: Math.round(+$('stop').value),
               fee: +$('fee').value / 100, buyPct: +$('buy').value / 100, sellPct: +$('sell').value / 100 };
+    var fx = +$('fx').value || 1400;
+    if ($('taxOn').checked) p.tax = { rate: (+$('taxRate').value || 0) / 100, ded: (+$('taxDed').value || 0) * 10000 / fx, month: 5 };
+    $('taxnote').innerHTML = p.tax ? '세금: 한 해에 판 포트들의 손익(수수료 뺀 값)을 모아 <b>' + usd(p.tax.ded) + '</b>(' + (+$('taxDed').value) + '만 원 ÷ ' + fx + '원)을 빼고 ' + (p.tax.rate * 100).toFixed(1) + '%를 <b>다음 해 5월</b> 계좌 현금에서 냅니다. 손실 난 해는 0원이고 다음 해로 넘기지 않습니다. 끝날 때 아직 안 낸 세금은 "세후" 금액에서 뺍니다.'
+      : '세금 없이 계산합니다 (수수료만 반영).';
     if (!s || !e || s >= e || !(p.capital > 0) || !(p.splits >= 1) || !(p.stopDays >= 1) || !(p.fee >= 0)) {
       $('range').textContent = '입력값을 확인해 주세요. 시작일은 종료일보다 앞서야 하고, 투자금과 분할 수는 0보다 커야 합니다.'; return;
     }
@@ -313,24 +342,29 @@ var DATA = {"dates":["1994-05-04","1994-05-05","1994-05-06","1994-05-09","1994-0
     var closed = r.lots.filter(function (l) { return l.realized !== null; });
     var wins = closed.filter(function (l) { return l.realized > 0; }).length;
     var cashAvg = rows.reduce(function (a, x) { return a + x.cash / x.total; }, 0) / rows.length;
-    return { L: L, ret: L.total / cap - 1, mdd: mdd, mddDate: mddDate, closed: closed.length, wins: wins, cashAvg: cashAvg };
+    var fin = L.total - (r.unpaidTax || 0), yrs = (new Date(rows[rows.length - 1].date) - new Date(rows[0].date)) / 3.15576e10;
+    return { L: L, fin: fin, ret: fin / cap - 1, cagr: yrs >= 1 ? Math.pow(fin / cap, 1 / yrs) - 1 : null, mdd: mdd, mddDate: mddDate, closed: closed.length, wins: wins, cashAvg: cashAvg,
+             fees: r.fees, taxes: r.taxes || 0, unpaid: r.unpaidTax || 0 };
   }
   function tiles() {
     var s = state, cap = s.p.capital;
     var hEnd = s.hold[s.hold.length - 1], hPeak = -Infinity, hMdd = 0;
     s.hold.forEach(function (v) { if (v > hPeak) hPeak = v; if (v / hPeak - 1 < hMdd) hMdd = v / hPeak - 1; });
     var S = s.FS.map(function (f) { return stats(f.r, cap); });
-    var best = S.reduce(function (b, x, i) { return x.L.total > S[b].L.total ? i : b; }, 0);
+    var best = S.reduce(function (b, x, i) { return x.fin > S[b].fin ? i : b; }, 0);
+    var hTax = s.p.tax ? Math.max(0, hEnd * (1 - s.p.fee) - cap - s.p.tax.ded) * s.p.tax.rate : 0, hFin = hEnd * (1 - (s.p.tax ? s.p.fee : 0)) - hTax;
+    var hYrs = (new Date(s.dates[s.dates.length - 1]) - new Date(s.dates[0])) / 3.15576e10, hCagr = hYrs >= 1 && hFin > 0 ? Math.pow(hFin / cap, 1 / hYrs) - 1 : null;
     var html = s.FS.map(function (f, i) {
       var x = S[i];
       return '<div class="tile' + (i === best ? ' best' : '') + '"><div class="k"><i style="background:' + f.col + '"></i>' + f.k + ' <span class="hint">' + f.note + '</span></div>' +
-        '<div class="v ' + cls(x.ret) + '">' + usd(x.L.total) + '</div><div class="s">' + pct(x.ret) + (i === best ? ' · 가장 많음' : '') + '</div>' +
+        '<div class="v ' + cls(x.ret) + '">' + usd(x.fin) + '</div><div class="s">' + (s.p.tax ? '세후 ' : '') + pct(x.ret) + (x.cagr !== null ? ' · 연 ' + pct(x.cagr) : '') + (i === best ? ' · 가장 많음' : '') + '</div>' +
         '<div class="rows"><span>최대 낙폭 <b class="neg">' + (x.mdd * 100).toFixed(1) + '%</b>' + (x.mddDate ? ' (' + x.mddDate + ')' : '') + '</span>' +
         '<span>승률 ' + (x.closed ? (x.wins / x.closed * 100).toFixed(0) + '%' : '-') + ' · 매도 ' + x.closed + '건</span>' +
-        '<span>평균 현금 ' + (x.cashAvg * 100).toFixed(0) + '% · 끝 ' + x.L.held + '/' + s.p.splits + '포트</span></div></div>';
+        '<span>평균 현금 ' + (x.cashAvg * 100).toFixed(0) + '% · 끝 ' + x.L.held + '/' + s.p.splits + '포트</span>' +
+        '<span>수수료 ' + usd(x.fees) + (s.p.tax ? ' · 세금 ' + usd(x.taxes + x.unpaid) + (x.unpaid > 0.5 ? ' (아직 안 낸 ' + usd(x.unpaid) + ' 포함)' : '') : '') + '</span></div></div>';
     }).join('');
-    html += '<div class="tile"><div class="k"><i style="background:var(--series-2)"></i>' + ASSET + ' 단순 보유</div><div class="v ' + cls(hEnd - cap) + '">' + usd(hEnd) + '</div>' +
-      '<div class="s">' + pct(hEnd / cap - 1) + '</div><div class="rows"><span>최대 낙폭 <b class="neg">' + (hMdd * 100).toFixed(1) + '%</b></span><span>첫 거래일에 전부 매수</span></div></div>';
+    html += '<div class="tile"><div class="k"><i style="background:var(--series-2)"></i>' + ASSET + ' 단순 보유</div><div class="v ' + cls(hFin - cap) + '">' + usd(hFin) + '</div>' +
+      '<div class="s">' + (s.p.tax ? '세후 ' : '') + pct(hFin / cap - 1) + (hCagr !== null ? ' · 연 ' + pct(hCagr) : '') + '</div><div class="rows"><span>최대 낙폭 <b class="neg">' + (hMdd * 100).toFixed(1) + '%</b></span><span>첫 거래일에 전부 매수' + (s.p.tax ? ', 끝날 때 팔고 세금 ' + usd(hTax) : '') + '</span></div></div>';
     $('tiles').innerHTML = html;
   }
 

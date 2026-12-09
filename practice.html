@@ -227,9 +227,13 @@ body.embedded .screen { grid-row:3 }
   }
   // p: {capital, splits, stopDays, fee, buyPct, sellPct, scale?, base?, brake?}  (fee, buyPct, sellPct 는 소수: 0.002 = 0.2%)
   // scale: 날짜별 1회 매수금 비율 배열(선택, 기본 1). t 종가에 내는 다음 날 매수 주문에 적용
+  // tax(선택): {rate, ded, month} — 해외주식 양도세. 한 해 실현손익(수수료 뺀 값)에서 공제액 ded(달러)를 빼고 rate 를 곱해
+  //   다음 해 month 월 첫 거래일 종가 뒤 현금에서 낸다. 손실은 다음 해로 넘어가지 않는다(국내 규정). 끝날 때 안 낸 세금은 unpaidTax.
   function simulate(dates, closes, holidays, p) {
     var cash = p.capital, open = [], lots = [], rows = [];
     var prevI = null, prevJ = 0, prevHeld = 0, cumCost = 0, shares = 0, avg = 0, peak = -Infinity, fees = 0;
+    var yr = {}, paidYr = {}, taxes = 0, taxLog = [];
+    var taxOf = function (y) { return p.tax ? Math.max(0, (yr[y] || 0) - p.tax.ded) * p.tax.rate : 0; };
     for (var t = 0; t < dates.length; t++) {
       var d = dates[t], F = Math.round(closes[t] * 100) / 100, sold = [], proceeds = 0;
       for (var k = 0; k < open.length; k++) {
@@ -241,6 +245,7 @@ body.embedded .screen { grid-row:3 }
           lot.sellIdx = t; lot.sellDate = d; lot.sellPrice = F; lot.result = reason;
           lot.realized = sround(gross - sfee - (lot.amount + lot.fee));
           proceeds += gross - sfee; fees += sfee; sold.push(lot);
+          var y0 = d.slice(0, 4); yr[y0] = (yr[y0] || 0) + lot.realized;
         }
       }
       var bought = null;
@@ -256,10 +261,15 @@ body.embedded .screen { grid-row:3 }
       shares += (bought ? bought.qty : 0) - soldQty;
       avg = shares ? cumCost / shares : 0;
       cash = sround(cash - (bought ? bought.amount + bought.fee : 0) + proceeds);
+      var taxToday = 0;
+      if (p.tax && +d.slice(5, 7) >= p.tax.month) {
+        var py = String(+d.slice(0, 4) - 1);
+        if (!paidYr[py] && yr[py] !== undefined) { paidYr[py] = true; taxToday = taxOf(py); if (taxToday > 0) { cash = sround(cash - taxToday); taxes += taxToday; taxLog.push({ year: py, date: d, gain: yr[py], tax: taxToday }); } }
+      }
       if (sold.length) open = open.filter(function (l) { return l.sellIdx === null; });
       if (bought) { lots.push(bought); open.push(bought); }
       var held = open.length;
-      var H = held === p.splits ? null : cash / (p.splits - held);
+      var H = held === p.splits ? null : Math.max(0, cash) / (p.splits - held);   // 세금 낸 날 현금이 음수일 수 있음
       var I = rounddown2(F * (1 + p.buyPct) - 1e-9);
       var total = shares * F + cash;
       if (total > peak) peak = total;
@@ -267,10 +277,12 @@ body.embedded .screen { grid-row:3 }
       if (p.brake && total / peak - 1 < p.brake[0]) sc *= p.brake[1];         // brake: v6 계좌 낙폭 브레이크 [기준, 비율]
       var J = H === null ? 0 : Math.floor(H * sc / I);
       rows.push({ date: d, close: F, held: held, shares: shares, avg: avg, cash: cash, total: total,
-                  dd: total / peak - 1, bought: bought ? bought.qty : 0, sold: soldQty });
+                  dd: total / peak - 1, bought: bought ? bought.qty : 0, sold: soldQty, tax: taxToday });
       prevI = I; prevJ = J; prevHeld = held;
     }
-    return { rows: rows, lots: lots, fees: fees };
+    var unpaid = 0, unpaidYrs = [];
+    for (var y in yr) if (!paidYr[y]) { var tx = taxOf(y); unpaid += tx; unpaidYrs.push({ year: y, gain: yr[y], tax: tx }); }
+    return { rows: rows, lots: lots, fees: fees, taxes: taxes, taxLog: taxLog, unpaidTax: unpaid, unpaidYrs: unpaidYrs, yearGain: yr };
   }
   var api = { simulate: simulate, workday: workday };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Tteol = api;
