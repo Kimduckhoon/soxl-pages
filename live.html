@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOXL v8 실전 가이드</title>
+<meta name="claude:search" content="SOXL v8 분할매수 공식으로 실전 매매를 할 때의 하루 순서 가이드입니다. 아침 카톡 알림에서 볼 줄, 계산기 반영과 오늘 밤 주문, 증권사 앱 LOC·MOC 주문 넣기, 매매일지 시트 기록 방법, 상황별 대처를 휴대폰으로 읽을 수 있게 정리했습니다. 매매 체크리스트, 운용 매뉴얼.">
+<style>
+/* VOICE: 옆에서 알려 주는 운용 매뉴얼. 짧은 문장, 할 일 먼저.
+   IDEA: 매일 쓰는 체크리스트 카드 — 아침 확인 · 저녁 주문 · 기록.
+   PICTURE: 실제 카톡·계산기 화면 모양의 목업에 "이 줄을 본다 / 무시한다" 표시.
+   COLOUR and TYPE: 앱과 같은 종이 바탕 + v8 자홍. 확인할 줄은 자홍 테두리, 무시할 줄은 흐리게. 맑은 고딕.
+   LAYOUT: 휴대폰 한 줄. 하루 일정 → 처음 한 번 → 알림 읽기 → 계산기 → 증권사 주문 → 기록 → 상황별 → 하지 말 것. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f4f2ee,#141312);--card:light-dark(#fff,#1d1c1a);--ink:light-dark(#1f1e1c,#ecebe7);--sub:light-dark(#6b6862,#aaa69e);
+ --line:light-dark(#dedad2,#34322e);--acc:light-dark(#b8327a,#ff7fb9);--acc-soft:light-dark(#f8e6f0,#3a1f2e);
+ --up:light-dark(#d2343c,#ff6b70);--dn:light-dark(#1d5fcf,#6ea4ff);--moc:light-dark(#1f1e1c,#ecebe7);
+ --kk:light-dark(#fee500,#3b3500);--kkink:light-dark(#191919,#f4ec9a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Malgun Gothic","Apple SD Gothic Neo",sans-serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:18px max(14px,env(safe-area-inset-left,0px)) 70px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+h1{font-size:clamp(26px,7vw,34px);line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:20px;margin:6px 0 0;scroll-margin-top:60px}h3{font-size:16px;margin:0}p{margin:0}
+.lead{color:var(--sub)}.small{color:var(--sub);font-size:13px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.card.hi{border:2px solid var(--acc)}
+.nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;position:sticky;top:0;background:var(--bg);padding-top:8px;z-index:3}
+.nav a{flex:none;font-size:14px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 12px}
+.day{display:grid;gap:8px}
+.slot{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:10px;align-items:start}
+.slot .t{font-weight:700;font-variant-numeric:tabular-nums;color:var(--acc);font-size:15px;line-height:1.3}
+.slot .t small{display:block;color:var(--sub);font-weight:400;font-size:12px}
+.slot .w{border-left:3px solid var(--acc);padding-left:10px}
+.slot.rest .t{color:var(--sub)}.slot.rest .w{border-color:var(--line)}
+ol.chk,ul.chk{margin:0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:n}
+ol.chk li{counter-increment:n;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}
+ol.chk li::before{content:counter(n);width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--card);font:700 13px/24px sans-serif;text-align:center}
+ul.chk li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px}
+ul.chk li::before{content:"";width:16px;height:16px;border:2px solid var(--acc);border-radius:4px;margin-top:4px}
+.kakao{background:var(--kk);color:var(--kkink);border-radius:14px;padding:12px 14px;display:grid;gap:4px;font-size:15px}
+.ln{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;border-radius:8px;padding:4px 8px}
+.ln.look{background:light-dark(#fff,#1d1c1a);color:var(--ink);outline:2px solid var(--acc)}
+.ln.skip{opacity:.55}
+.ln em{font-style:normal;font-size:12px;color:var(--acc);font-weight:700}
+.ln.skip em{color:inherit;font-weight:400}
+.mock{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:6px;background:var(--bg);font-size:14px}
+.tk{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:center}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:#fff;border-radius:6px;padding:2px 7px}
+.tag.b{background:var(--up)}.tag.s{background:var(--dn)}.tag.m{background:var(--moc);color:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--sub);font-weight:400}tr:last-child td{border-bottom:0}
+.scroll{overflow-x:auto}.wide{min-width:560px}
+.note{background:var(--acc-soft);border-radius:10px;padding:10px 12px;font-size:15px}
+.warn{border-left:4px solid var(--up);padding:8px 12px;background:var(--card);border-radius:0 10px 10px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+summary{cursor:pointer;font-weight:700;min-height:28px}
+details p{margin-top:8px}
+a{color:var(--acc)}
+.foot{font-size:12px;color:var(--sub)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--sub);font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+  <header style="display:grid;gap:8px">
+    <h1>v8 실전, 매일 이것만 하면 돼요</h1>
+    <p class="lead">주문 숫자는 <b>계산기</b>가 정하고, 카톡은 <b>알려 주는 역할</b>, 시트는 <b>공식 기록</b>이에요. 거래는 내가 증권사 앱에서 직접 해요.</p>
+  </header>
+
+  <nav class="nav" aria-label="목차"><a href="#day">하루 순서</a><a href="#first">처음 한 번</a><a href="#kakao">카톡 보기</a><a href="#calc">계산기</a><a href="#order">주문 넣기</a><a href="#record">기록</a><a href="#case">이럴 땐</a><a href="#dont">하지 말 것</a></nav>
+
+  <section class="card hi" id="day">
+    <h2 style="margin:0">하루 순서 (한국 시간)</h2>
+    <div class="day">
+      <div class="slot"><span class="t">07:30~<small>아침</small></span><div class="w"><b>카톡 알림 확인</b><br>1/4 적용 여부, 의견을 봐요. 주문 수량은 여기서 가져오지 않아요.</div></div>
+      <div class="slot"><span class="t">아침~낮<small>5분</small></span><div class="w"><b>① 어젯밤 결과 반영</b><br>증권사 앱 <b>체결 내역</b>을 보고 → 계산기에서 체크 확인 → <b>반영하기</b> → (시트를 쓰면) 체결 줄 기록.</div></div>
+      <div class="slot"><span class="t">저녁<small>미국장 전</small></span><div class="w"><b>② 오늘 밤 주문 넣기</b><br>계산기 ② 에 나온 가격·수량 그대로 증권사 앱에 LOC/MOC 주문.</div></div>
+      <div class="slot rest"><span class="t">다음날 06:00<small>여름 05:00</small></span><div class="w">미국 장 마감. 종가에 체결돼요. 다음 날 아침 다시 처음부터.</div></div>
+    </div>
+    <p class="small">미국장은 한국 시간 밤 11:30 (서머타임 10:30)에 열려 다음 날 아침 6:00 (5:00)에 닫혀요. 증권사 앱의 LOC·MOC 주문 마감 시각은 한 번 확인해 두고, 그 전에 넣으세요. 미국 휴장일에는 아무것도 안 해도 돼요(카톡이 휴장 안내를 보내요).</p>
+  </section>
+
+  <h2 id="first">처음 한 번만 하는 것</h2>
+  <section class="card">
+    <ul class="chk">
+      <li><div><b>달러 준비</b>: 증권사 앱에서 원화 → 달러 환전. 이 돈이 운용 달러예요.</div></li>
+      <li><div><b>매매일지 시트 설정 탭</b>: B4 = <b>8</b>, B5 = <b>-0.01</b>, B6 = <b>0.16</b>. 시트가 v8 로 계산하고, 카톡에 '내 계좌' 줄이 와요.</div></li>
+      <li><div><b>시트 입출금·환전 탭</b>: 날짜 · 구분(입금) · 원화 금액 · 적용 환율 · <b>받은 달러</b>를 한 줄 적어요.</div></li>
+      <li><div><b>계산기 시작</b>: 앱 → 계산기 → 증권사 앱의 <b>달러 예수금</b>을 적고 시작. 이미 가진 SOXL 이 있으면 '포트 직접 고치기'에 매수일·가격·수량.</div></li>
+      <li><div><b>기록 저장 연결</b>: 앱 위쪽 '기록 저장' → 내 코드 → 연결하기. 휴대폰을 바꿔도 기록이 돌아와요.</div></li>
+      <li><div><b>홈 화면에 추가</b>: <a href="app.html">SOXL v8 앱</a>을 열고 브라우저 메뉴 → 홈 화면에 추가.</div></li>
+    </ul>
+    <p class="note">처음엔 계획한 돈의 일부로 시작해서, 몇 주 동안 ①② 순서가 손에 익으면 늘리세요. 실수는 공식보다 실행에서 나요.</p>
+  </section>
+
+  <h2 id="kakao">카톡 알림: 볼 줄, 넘길 줄</h2>
+  <section class="card">
+    <div class="kakao">
+      <div class="ln look"><b>[SOXL] 12/9(수) v8: 매수 32.32×77 (1/4)</b><em>제목: 오늘 밤 v8 이 할 일과 (1/4) 여부</em></div>
+      <div class="ln look">v8 의견: 매수 (금액 1/4)<em>볼 줄: 오늘 밤 매수가 있는지</em></div>
+      <div class="ln look">매수 1/4 적용 중 (지수 200일선 -18.7%, 27일째)<em>볼 줄: 1/4 인지 전액인지. ★ 가 붙으면 오늘부터 바뀐 날</em></div>
+      <div class="ln skip">매수 32.32 이하 마감 시 77주<em>가격은 참고, 77주는 가상 계좌 수량 — 그대로 주문하지 않기</em></div>
+      <div class="ln skip">v8 계좌 $70,000 (+0.0%) · 0/7포트<em>가상 7만 달러 계좌 성적 (내 계좌 아님)</em></div>
+      <div class="ln look">AI: 일반 매수<em>참고 의견. 규칙을 바꾸는 근거로 쓰지 않기</em></div>
+      <div class="ln look">내 계좌: P3 매수 32.32×22<em>시트에 체결을 적었으면 나오는 줄 = 내 실제 계좌 기준</em></div>
+      <div class="ln skip">다른 공식 매수: 기존 142주 · v5 120주<em>비교용. 넘기기</em></div>
+    </div>
+    <p class="note"><b>주문 수량은 계산기 ② 또는 카톡 '내 계좌' 줄에서만</b> 가져와요. 둘이 다르면 계산기를 따르고, 시트 기록이 빠진 게 없는지 보세요.</p>
+    <p class="small">'내 계좌' 줄은 시트에 체결이 한 건이라도 있어야 나와요. 예시 숫자(22주)는 현금 $20,000 일 때 계산이에요.</p>
+  </section>
+
+  <h2 id="calc">계산기: ① 반영 → ② 주문</h2>
+  <section class="card">
+    <h3>① 어젯밤 결과 반영</h3>
+    <div class="mock">
+      <b>어젯밤(12/9) 결과 반영</b>
+      <div class="tk"><span class="tag b">매수</span><span>☑ P3 매수 체결 22주 × $32.30</span></div>
+      <div class="tk"><span class="tag s">매도</span><span>☑ P1 목표가 매도 100주 × $36.40</span></div>
+      <span class="small">[반영하기] [건너뛰기]</span>
+    </div>
+    <ol class="chk">
+      <li><div>증권사 앱 <b>체결 내역</b>(해외주식 → 체결)을 열어요.</div></li>
+      <li><div>계산기에 체크된 거래와 비교해요. <b>체결 안 된 것은 체크를 빼요.</b></div></li>
+      <li><div><b>반영하기</b>. 포트·현금·매도 기록이 자동으로 바뀌어요.</div></li>
+      <li><div>가격·수량이 조금 다르면(부분 체결 등) '포트 직접 고치기'에서 증권사 숫자로 맞춰요.</div></li>
+    </ol>
+    <h3>② 오늘 밤 넣을 주문 + 내 계좌</h3>
+    <div class="mock">
+      <div class="tk"><span class="tag s">매도</span><b class="num">SOXL 매도 LOC $37.47 × 22주</b></div>
+      <div class="tk"><span class="tag m">손절</span><b class="num">SOXL 손절 MOC × 40주</b></div>
+      <div class="tk"><span class="tag b">매수</span><b class="num">SOXL 매수 LOC $32.32 × 22주</b></div>
+      <span class="small">내 계좌: P1~P7 한 줄씩 — 산 값 × 수량 = 금액 · 팔 값 · 손절일</span>
+    </div>
+    <p>위 주문을 <b>한 줄씩 그대로</b> 증권사 앱에 넣으면 끝이에요. 1/4 은 이미 수량에 들어 있어요.</p>
+  </section>
+
+  <h2 id="order">증권사 앱에 주문 넣기</h2>
+  <section class="card">
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>계산기 줄</th><th>주문 종류</th><th>가격 칸</th><th>수량 칸</th><th>체결되는 때</th></tr></thead>
+      <tbody>
+      <tr><td><span class="tag b">매수</span> LOC $32.32 × 22주</td><td>매수 · LOC</td><td>32.32</td><td>22</td><td>종가가 32.32 이하면 종가에</td></tr>
+      <tr><td><span class="tag s">매도</span> LOC $37.47 × 22주</td><td>매도 · LOC</td><td>37.47</td><td>22</td><td>종가가 37.47 이상이면 종가에</td></tr>
+      <tr><td><span class="tag m">손절</span> MOC × 40주</td><td>매도 · MOC</td><td>(없음)</td><td>40</td><td>무조건 종가에</td></tr>
+      </tbody>
+    </table></div>
+    <ul>
+      <li>매도는 <b>포트마다 따로</b> 넣어요. 포트마다 목표가와 수량이 달라요.</li>
+      <li>주문은 <b>그날 하루만</b> 유효해요. 장이 열리는 날마다 다시 넣어요(계산기가 매일 새로 알려 줘요).</li>
+      <li>매수와 손절이 같은 날 나와도 정상이에요. 둘 다 넣어요.</li>
+      <li>주문 넣고 나면 앱의 <b>미체결 내역</b>에서 가격·수량·LOC/MOC 를 한 번 더 확인해요.</li>
+    </ul>
+  </section>
+
+  <h2 id="record">기록하기</h2>
+  <section class="card">
+    <h3>계산기 (필수)</h3>
+    <p>아침 ① 반영으로 끝. 중간에 따로 사고팔았다면 '＋ 샀어요 / － 팔았어요'로 적어요.</p>
+    <h3>매매일지 시트 (공식 기록 · 세금 대비)</h3>
+    <p class="small">체결된 것만, 체결 하나에 한 줄. 날짜는 <b>미국 날짜</b>(한국 아침에 보면 전날)예요.</p>
+    <div class="scroll"><table class="wide">
+      <tr><th>체결일 (미국)</th><th>포트</th><th>구분</th><th>체결가 ($)</th><th>수량</th><th>수수료 ($)</th><th>기타비용</th><th>근거</th></tr>
+      <tr><td class="num">2026-12-09</td><td>3</td><td>매수</td><td class="num">32.30</td><td>22</td><td class="num">1.42</td><td></td><td>v8</td></tr>
+      <tr><td class="num">2026-12-09</td><td>1</td><td>매도</td><td class="num">36.40</td><td>100</td><td class="num">7.28</td><td class="num">0.03</td><td>v8</td></tr>
+    </table></div>
+    <ul>
+      <li><b>포트 번호</b>는 계산기 P 번호와 같게. 매도할 땐 산 포트 번호 그대로.</li>
+      <li><b>체결가·수수료</b>는 증권사 체결 내역 숫자 그대로. 기타비용 = 미국 거래세(SEC fee) 같은 소액.</li>
+      <li>달러를 더 넣거나 뺐으면 <b>입출금·환전</b> 탭에 한 줄 + 계산기 '포트 직접 고치기'에서 현금 수정.</li>
+      <li>시트 '현황'의 다음 1회 매수금은 1/4 을 모르는 값이에요. <b>주문 금액은 계산기를 따르세요.</b></li>
+    </ul>
+    <h3>한 달에 한 번</h3>
+    <ul class="chk">
+      <li><div>증권사 앱 달러 예수금·보유 수량 = 계산기 현금·보유 = 시트 현황. 다르면 증권사 숫자로 맞춰요.</div></li>
+      <li><div>앱 '기록 저장'이 ☁ 저장됨인지.</div></li>
+      <li><div>매년 5월: 지난해 해외주식 양도세 신고(증권사 양도세 내역 + 시트 기록).</div></li>
+    </ul>
+  </section>
+
+  <h2 id="case">이럴 땐</h2>
+  <details><summary>저녁에 주문을 깜빡했어요</summary><p>매수·매도는 그냥 넘어가요(다음 날 새 주문). <b>손절을 놓쳤으면</b> 다음 날 계산기에 손절 MOC 가 계속 나와요. 그날 넣으세요. 아침 ① 에서는 체결 안 된 것의 체크를 빼고 반영해요.</p></details>
+  <details><summary>카톡에 ★ 오늘부터 1/4 적용(해제)이 왔어요</summary><p>할 일은 같아요. 계산기 ② 수량이 이미 바뀌어 있어요. 이미 산 포트는 그대로 두고, 새로 사는 포트 금액만 달라져요.</p></details>
+  <details><summary>며칠 동안 반영을 못 했어요</summary><p>계산기가 "며칠 동안 반영이 안 됐어요"라고 알려 줘요. 증권사 체결 내역을 보고 '포트 직접 고치기'로 현금·포트를 맞춘 뒤 건너뛰기. 시트에도 빠진 체결을 적어요.</p></details>
+  <details><summary>체결가가 계산기와 조금 달라요</summary><p>LOC 는 내가 적은 가격이 아니라 <b>종가</b>에 체결돼요. 증권사 숫자가 맞아요. 계산기는 종가로 반영하니 보통 같고, 다르면 직접 고치기로 맞춰요.</p></details>
+  <details><summary>7포트가 다 찼어요</summary><p>정상이에요. 계산기에 매수 주문이 안 나와요. 포트가 팔려 빈칸이 생기면 다시 나와요.</p></details>
+  <details><summary>계산기 현금과 증권사 예수금이 달라요</summary><p>수수료 어림(0.2%) 때문에 조금 달라요. 한 달에 한 번 '포트 직접 고치기'에서 현금을 증권사 숫자로 맞춰요.</p></details>
+  <details><summary>계좌가 많이 빠졌어요 (-30% 이상)</summary><p>과거에도 있었던 일이에요(최근 15년 최대 -37%, 1994년부터는 -80%). 규칙을 바꾸지 말고 그대로 따르는 게 계획이에요. 바꾸고 싶으면 혼자 정하지 말고 6개월 점검 때 v8 가상 계좌와 비교해서 정해요.</p></details>
+
+  <h2 id="dont">하지 말 것</h2>
+  <section class="card">
+    <p class="warn"><b>손절일을 하루라도 미루거나 당기지 않기.</b> 7일과 8일의 차이가 최근 10년 연 7%p 였어요.</p>
+    <p class="warn"><b>목표가(+16%)를 바꾸지 않기.</b> 오를 것 같아도 그 포트는 판다.</p>
+    <p class="warn"><b>카톡 'v8 계좌' 수량(가상 7만 달러)으로 주문하지 않기.</b></p>
+    <p class="warn"><b>한 포트를 나눠 사거나 나눠 팔지 않기.</b> 산 포트는 한 번에 사고 한 번에 판다.</p>
+    <p class="warn"><b>AI 의견만 보고 주문을 빼거나 늘리지 않기.</b> AI 는 참고, 주문은 규칙.</p>
+  </section>
+
+  <p class="foot">v8 = 7포트 · 어제 종가 × 0.99 이하 마감 시 매수(LOC) · +16% 매도(LOC) · 8거래일째 손절(MOC) · 반도체지수 200일선 아래면 1회 매수금 1/4. 자세한 근거는 <a href="v8.html">v8 규칙서</a>. 모의 운영에서 쓰던 도구를 실전에 쓰는 가이드이며 투자 권유가 아닙니다.</p>
+</main>
+</body>
+</html>
