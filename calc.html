@@ -101,7 +101,8 @@
       <button type="button" class="buy" id="buyBtn">＋ 샀어요<span>매수 입력</span></button>
       <button type="button" class="sell" id="sellBtn">－ 팔았어요<span>매도 입력</span></button>
     </div>
-    <p class="small" id="tradeNote">증권사 앱에서 체결된 것을 그대로 적으세요. 현금과 포트가 자동으로 바뀌고, 오늘 밤 주문도 다시 계산돼요.</p>
+    <button type="button" id="depBtn" hidden style="width:100%">＄ 달러 넣었어요 · 뺐어요<span class="small" style="display:block">환전·입금 기록 → 현금에 더하기</span></button>
+    <p class="small" id="tradeNote">증권사 앱에서 체결된 것을 그대로 적으세요. 현금과 포트가 자동으로 바뀌고, 오늘 밤 주문도 다시 계산돼요. 반영·매수·매도·입금은 모두 '전체 기록'에 남고, 기록 저장을 켜 두면 구글시트 매매일지에 자동으로 적혀요.</p>
   </section>
 
   <details id="editBox"><summary>포트 직접 고치기 (현금·산 포트)</summary><div>
@@ -111,6 +112,11 @@
       <div id="pinputs" class="grid"></div>
     </div>
     <p class="small">빈칸 = 빈 포트. 여기서 고친 내용은 바로 저장되고, 위 주문이 다시 계산돼요. 사고판 것은 위의 <b>샀어요 · 팔았어요</b> 단추로 적는 게 쉬워요.</p>
+  </div></details>
+
+  <details><summary>전체 기록 (매수·매도·입출금)</summary><div>
+    <p id="logsum" class="sub"></p><div class="tw"><table id="logt"></table></div>
+    <p class="small">기록 저장(앱 위쪽 ☁)을 켜 두면 이 기록이 구글시트 '매매일지'·'입출금'·'현황' 탭에 자동으로 적혀요. 수수료는 0.2% 어림이에요. 줄을 지워도 현금·포트는 그대로라, 숫자는 '포트 직접 고치기'로 맞추세요.</p>
   </div></details>
 
   <details><summary>매도 기록</summary><div>
@@ -138,6 +144,16 @@
     <label>매도가 ($)<input type="number" inputmode="decimal" step="0.01" id="s_p"></label>
     <label>수량<input type="number" inputmode="numeric" id="s_q"></label>
     <div class="btns"><button value="cancel">취소</button><button value="ok" class="go" style="padding:8px 12px">기록하고 비우기</button></div>
+  </form></dialog>
+
+  <dialog id="dd"><form method="dialog">
+    <b>달러 넣었어요 · 뺐어요</b>
+    <label>구분<select id="d_t"><option value="입금">입금 (현금 늘리기)</option><option value="출금">출금 (현금 줄이기)</option></select></label>
+    <label>날짜<input type="date" id="d_d"></label>
+    <label>원화 금액 (₩, 모르면 비워 두기)<input type="number" inputmode="numeric" id="d_k"></label>
+    <label>받은 달러 ($)<input type="number" inputmode="decimal" step="0.01" id="d_u"></label>
+    <p class="small" id="d_sum" style="margin-top:8px"></p>
+    <div class="btns"><button value="cancel">취소</button><button value="ok" class="go" style="padding:8px 12px">기록하기</button></div>
   </form></dialog>
 
   <dialog id="bd"><form method="dialog">
@@ -168,9 +184,11 @@ const D = {"date": "2026-12-08", "close": 32.65, "next": "2026-12-09", "holidays
   // ---- 저장 (예전 계산기 기록도 그대로 읽는다) ----
   let S;
   function load() { try { S = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { S = {}; }
-    S.ports = (S.ports || []).concat(Array(7).fill(null)).slice(0, 7).map(p => p || {}); S.hist = S.hist || [];
+    S.ports = (S.ports || []).concat(Array(7).fill(null)).slice(0, 7).map(p => p || {}); S.hist = S.hist || []; S.log = S.log || [];
     if (S.cash !== undefined && S.cash !== "" && !S.applied) S.applied = D.date; }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  // 전체 기록: 매수·매도·입금·출금 한 줄씩. 구글시트 매매일지로 옮겨진다(apps_script/app_records.gs).
+  const logAdd = e => { e.id = Date.now() + Math.floor(Math.random() * 1000); e.at = new Date().toISOString(); S.log.push(e); return e.id; };
   const cash = () => parseFloat(S.cash) || 0;
   const held = () => S.ports.map((p, i) => ({ ...p, i, price: parseFloat(p.p), qty: parseInt(p.q) || 0 })).filter(p => p.d && p.price > 0);
   const started = () => S.cash !== undefined && S.cash !== "";
@@ -232,12 +250,14 @@ const D = {"date": "2026-12-08", "close": 32.65, "next": "2026-12-09", "holidays
     let money = cash();
     pending.filter(x => x.on && (x.kind === "stop" || x.kind === "tp")).forEach(x => {
       money += x.qty * x.price * (1 - FEE);
-      S.hist.unshift({ port: x.port + 1, bd: x.bd, bp: x.bp, q: x.qty, sd: D.date, sp: x.price, pnl: (x.price - x.bp) * x.qty, pct: x.price / x.bp - 1 });
+      const lid = logAdd({ t: "매도", d: D.date, port: x.port + 1, price: x.price, qty: x.qty, fee: r2(x.qty * x.price * FEE), kind: x.kind === "stop" ? "손절" : "목표가", bp: x.bp, bd: x.bd });
+      S.hist.unshift({ port: x.port + 1, bd: x.bd, bp: x.bp, q: x.qty, sd: D.date, sp: x.price, pnl: (x.price - x.bp) * x.qty, pct: x.price / x.bp - 1, lid });
       S.ports[x.port] = {};
     });
     pending.filter(x => x.on && x.kind === "buy").forEach(x => {
       const i = S.ports.findIndex(p => !(p.d && parseFloat(p.p) > 0));
-      if (i >= 0) { S.ports[i] = { d: D.date, p: x.price.toFixed(2), q: String(x.qty) }; money -= x.qty * x.price * (1 + FEE); }
+      if (i >= 0) { S.ports[i] = { d: D.date, p: x.price.toFixed(2), q: String(x.qty) }; money -= x.qty * x.price * (1 + FEE);
+        logAdd({ t: "매수", d: D.date, port: i + 1, price: x.price, qty: x.qty, fee: r2(x.qty * x.price * FEE), kind: "v8 주문" }); }
     });
     S.cash = String(r2(money)); S.applied = D.date; save(); renderAll();
   }
@@ -260,7 +280,11 @@ const D = {"date": "2026-12-08", "close": 32.65, "next": "2026-12-09", "holidays
       : `<p class="sub">오늘 밤은 넣을 주문이 없어요.</p>`;
     const val = ports.reduce((a, p) => a + p.qty * D.close, 0);
     $("kpi").innerHTML = `<div><span>총자산 (운용 달러)</span><b>${usd(money + val)}</b></div><div><span>현금</span><b>${usd(money)}</b></div><div><span>보유</span><b>${ports.length}/7 · ${ports.reduce((a, p) => a + p.qty, 0)}주</b></div>`;
-    $("tradeBtns").hidden = $("tradeNote").hidden = !started();
+    $("tradeBtns").hidden = $("tradeNote").hidden = $("depBtn").hidden = !started();
+    const L = S.log.slice().reverse(), dep = S.log.filter(e => e.t === "입금").reduce((a, e) => a + e.usd, 0) - S.log.filter(e => e.t === "출금").reduce((a, e) => a + e.usd, 0);
+    $("logsum").textContent = S.log.length ? `${S.log.length}줄 · 넣은 달러 합계 ${usd(dep)}` : "아직 기록이 없어요. 반영하기·샀어요·팔았어요·달러 넣었어요를 누르면 여기에 쌓여요.";
+    $("logt").innerHTML = S.log.length ? "<tr><th>날짜</th><th>구분</th><th>내용</th><th></th></tr>" + L.slice(0, 60).map(e =>
+      `<tr><td class="num">${md(e.d)}</td><td>${e.t}${e.port ? " P" + e.port : ""}</td><td class="num">${e.qty ? "$" + (+e.price).toFixed(2) + " × " + e.qty + "주" + (e.kind ? `<br><span class="small">${e.kind}</span>` : "") : usd(e.usd) + (e.krw ? `<br><span class="small">₩${Math.round(e.krw).toLocaleString()}</span>` : "") + (e.memo ? `<br><span class="small">${e.memo}</span>` : "")}</td><td><button type="button" data-ldel="${e.id}" style="padding:2px 7px;font-size:12px">×</button></td></tr>`).join("") : "";
     $("buyBtn").disabled = ports.length >= 7; $("sellBtn").disabled = !ports.length;
     const free = 7 - ports.length, scale = D.sox_above ? 1 : 0.25, bud = free > 0 ? money / free * scale : 0;
     const bprice = buyPrice(D.close, V8), bq = bprice > 0 ? Math.floor(bud / bprice) : 0;
@@ -300,7 +324,7 @@ const D = {"date": "2026-12-08", "close": 32.65, "next": "2026-12-09", "holidays
   }
 
   // ---- 이벤트 ----
-  $("startBtn").onclick = () => { const v = parseFloat($("startCash").value); if (!(v > 0)) { $("startCash").focus(); return; } S.cash = String(v); S.applied = D.date; S.rule = RULE; save(); renderAll(); };
+  $("startBtn").onclick = () => { const v = parseFloat($("startCash").value); if (!(v > 0)) { $("startCash").focus(); return; } S.cash = String(v); S.applied = D.date; S.rule = RULE; logAdd({ t: "입금", d: D.next, usd: v, memo: "시작 예수금" }); save(); renderAll(); };
   $("ruleOk").onclick = () => { S.rule = RULE; S.applied = D.date; save(); renderAll(); };
   $("applyBtn").onclick = applyNow;
   $("skipBtn").onclick = () => { S.applied = D.date; save(); renderAll(); };
@@ -332,23 +356,39 @@ const D = {"date": "2026-12-08", "close": 32.65, "next": "2026-12-09", "holidays
     buySum(); $("bd").returnValue = ""; $("bd").showModal();
   };
   $("b_p").oninput = $("b_q").oninput = buySum;
+  const depSum = () => { const k = parseFloat($("d_k").value), u = parseFloat($("d_u").value);
+    $("d_sum").textContent = u > 0 ? `현금 ${usd(cash())} → ${usd(cash() + ($("d_t").value === "출금" ? -u : u))}` + (k > 0 ? ` · 환율 ${(k / u).toFixed(2)}원` : "") : ""; };
+  $("d_k").oninput = $("d_u").oninput = $("d_t").onchange = depSum;
+  $("depBtn").onclick = () => { $("d_t").value = "입금"; $("d_d").value = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); $("d_k").value = ""; $("d_u").value = ""; depSum(); $("dd").returnValue = ""; $("dd").showModal(); };
+  $("dd").addEventListener("close", () => {
+    if ($("dd").returnValue !== "ok") return;
+    const u = parseFloat($("d_u").value), k = parseFloat($("d_k").value), t = $("d_t").value;
+    if (!(u > 0)) return;
+    S.cash = String(r2(cash() + (t === "출금" ? -u : u)));
+    logAdd({ t, d: $("d_d").value, usd: u, krw: k > 0 ? k : null });
+    save(); renderAll();
+  });
   $("bd").addEventListener("close", () => {
     if ($("bd").returnValue !== "ok") return;
     const i = freeIdx(), pr = parseFloat($("b_p").value), q = parseInt($("b_q").value) || 0;
     if (i < 0 || !(pr > 0) || !(q > 0)) return;
     S.ports[i] = { d: $("b_d").value || D.date, p: pr.toFixed(2), q: String(q) };
+    logAdd({ t: "매수", d: $("b_d").value || D.date, port: i + 1, price: pr, qty: q, fee: r2(pr * q * FEE), kind: "직접 입력" });
     S.cash = String(r2(cash() - pr * q * (1 + FEE))); if (!S.applied) S.applied = D.date; save(); renderAll();
   });
   document.addEventListener("click", e => {
     const s = e.target.dataset && e.target.dataset.sell, del = e.target.dataset && e.target.dataset.del;
     if (s !== undefined) openSell(+s);
-    if (del !== undefined) { S.hist.splice(+del, 1); save(); renderAll(); }
+    if (del !== undefined) { const h = S.hist[+del]; if (h && h.lid) S.log = S.log.filter(e => e.id !== h.lid); S.hist.splice(+del, 1); save(); renderAll(); }
+    const ldel = e.target.dataset && e.target.dataset.ldel;
+    if (ldel !== undefined) { S.log = S.log.filter(x => String(x.id) !== ldel); S.hist = S.hist.filter(h => String(h.lid) !== ldel); save(); renderAll(); }
   });
   $("sd").addEventListener("close", () => {
     if ($("sd").returnValue !== "ok" || selling === null) return;
     const p = S.ports[selling], bp = parseFloat(p.p), sp = parseFloat($("s_p").value), q = parseInt($("s_q").value) || 0;
     if (sp > 0 && q > 0) {
-      S.hist.unshift({ port: selling + 1, bd: p.d, bp, q, sd: $("s_d").value || D.date, sp, pnl: (sp - bp) * q, pct: sp / bp - 1 });
+      const lid = logAdd({ t: "매도", d: $("s_d").value || D.date, port: selling + 1, price: sp, qty: q, fee: r2(sp * q * FEE), kind: "직접 입력", bp, bd: p.d });
+      S.hist.unshift({ port: selling + 1, bd: p.d, bp, q, sd: $("s_d").value || D.date, sp, pnl: (sp - bp) * q, pct: sp / bp - 1, lid });
       S.cash = String(r2(cash() + sp * q * (1 - FEE))); S.ports[selling] = {}; save(); renderAll();
     }
     selling = null;
