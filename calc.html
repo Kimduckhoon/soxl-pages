@@ -1,8 +1,9 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>SOXL 포트 계산기</title>
 <style>
-  /* v5 전용 단순 화면: 위에서부터 ① 어젯밤 결과 반영 ② 오늘 밤 넣을 주문 ③ 내 계좌. 직접 고치기·다른 공식·기록·백업은 아래 접힌 칸.
-     색은 다른 도구와 같은 밝은 바탕 + v5 자홍색. 상승 빨강·하락 파랑(국내 관례). */
+  /* v8 주 공식 화면 (2026-12-09~): 위에서부터 ① 어젯밤 결과 반영 ② 오늘 밤 넣을 주문 ③ 내 계좌(P1~P7 금액·산 값·팔 값). 직접 고치기·v5/기존 참고·기록·백업은 아래 접힌 칸.
+     v8: 7분할 · 손절 8거래일 · 매수 LOC 종가x0.99 · 매도 +16% · 반도체지수 200일선 아래면 1회 매수금 1/4 (prompts/rule_v8.md).
+     색은 다른 도구와 같은 밝은 바탕 + 자홍색. 상승 빨강·하락 파랑(국내 관례). */
   :root { --bg:#f4f2ee; --card:#fff; --ink:#1f1e1c; --sub:#6b6862; --line:#dedad2; --acc:#b8327a; --acc-soft:#f8e6f0; --hi:#fff3c4; --up:#d2343c; --dn:#1d5fcf; --ok:#1f7a4d; color-scheme:light; }
   @media (prefers-color-scheme: dark) { :root { --bg:#141312; --card:#1d1c1a; --ink:#ecebe7; --sub:#aaa69e; --line:#34322e; --acc:#ff7fb9; --acc-soft:#3a1f2e; --hi:#4a4220; --up:#ff6b70; --dn:#6ea4ff; --ok:#4cc38a; color-scheme:dark; } }
   * { box-sizing:border-box; }
@@ -39,6 +40,10 @@
   input { font:inherit; font-size:16px; border:1px solid var(--line); border-radius:8px; padding:7px 8px; background:var(--bg); color:var(--ink); min-width:0; width:100%; }
   input[type=date] { padding:7px 4px; font-size:14px; }
   .grid { display:grid; gap:6px; }
+  .pl { display:grid; grid-template-columns:30px minmax(0,1fr) auto; gap:8px; align-items:center; padding:9px 10px; border:1px solid var(--line); border-radius:12px; }
+  .pl > b { font-size:16px; text-align:center; } .pl .l1 { display:block; font-size:14px; } .pl .l2 { display:block; font-size:13px; color:var(--sub); }
+  .pl .l2 b { color:var(--ink); } .pl.empty { border-style:dashed; color:var(--sub); } .pl.next { border:1px dashed var(--up); }
+  .pl .r { text-align:right; font-size:13px; } .pl .r button { padding:3px 8px; font-size:12px; margin-top:3px; }
   .prow { display:grid; grid-template-columns:28px minmax(0,1.35fr) minmax(0,1fr) minmax(0,.7fr); gap:5px; align-items:center; }
   .prow .n { font-weight:700; text-align:center; } .head { font-size:12px; color:var(--sub); }
   table { width:100%; border-collapse:collapse; font-size:13px; }
@@ -57,7 +62,14 @@
   button:focus-visible, input:focus-visible { outline:2px solid var(--acc); outline-offset:1px; }
 </style>
 <main>
-  <header><h1>SOXL 포트 계산기 <span style="font-size:13px;color:var(--acc)">v5</span></h1><p class="base" id="base"></p></header>
+  <header><h1>SOXL 포트 계산기 <span style="font-size:13px;color:var(--acc)">v8</span></h1><p class="base" id="base"></p></header>
+
+  <section class="card main" id="ruleCard" hidden>
+    <h2>계산 공식이 v8 로 바뀌었어요</h2>
+    <p class="sub">이제 <b>손절 8거래일 · 매수는 종가 × 0.99 이하 · 매도 목표 +16%</b> 로 계산해요 (지수 약세 1/4 은 그대로). 이미 적어 둔 포트도 v8 목표가·손절일로 다시 계산돼요.</p>
+    <p class="sub">증권사 앱에 걸어 둔 주문이 v5 기준이면 오늘 밤부터 아래 v8 주문으로 바꿔 넣으세요. 어젯밤 결과는 자동 반영하지 않으니, 체결된 것이 있으면 '포트 직접 고치기'로 맞춰 주세요.</p>
+    <button class="go" id="ruleOk" type="button">확인했어요 · v8 로 계산</button>
+  </section>
 
   <section class="card todo" id="applyCard" hidden>
     <h2 id="applyTitle">어젯밤 결과 반영</h2>
@@ -83,12 +95,13 @@
   <section class="card">
     <h2>내 계좌</h2>
     <div class="kpi num" id="kpi"></div>
+    <p class="sub" id="budgetLine"></p>
+    <div id="portList" class="grid"></div>
     <div class="trade" id="tradeBtns" hidden>
       <button type="button" class="buy" id="buyBtn">＋ 샀어요<span>매수 입력</span></button>
       <button type="button" class="sell" id="sellBtn">－ 팔았어요<span>매도 입력</span></button>
     </div>
     <p class="small" id="tradeNote">증권사 앱에서 체결된 것을 그대로 적으세요. 현금과 포트가 자동으로 바뀌고, 오늘 밤 주문도 다시 계산돼요.</p>
-    <div class="tw"><table id="ports"></table></div>
   </section>
 
   <details id="editBox"><summary>포트 직접 고치기 (현금·산 포트)</summary><div>
@@ -104,9 +117,9 @@
     <p id="histsum" class="sub"></p><div class="tw"><table id="hist"></table></div>
   </div></details>
 
-  <details><summary>기존 공식으로 보면 (참고)</summary><div>
+  <details><summary>v5 · 기존 공식으로 보면 (참고)</summary><div>
     <div class="tw"><table id="others"></table></div>
-    <p class="small">같은 포트에 기존 공식(손절 30일·산 값에 매도)을 적용했을 때의 목표가·손절일이에요.</p>
+    <p class="small">같은 포트·같은 현금에 v5(손절 10일·매수 종가·매도 +10%·지수 약세 1/4)와 기존 공식(손절 30일·매수 종가·산 값에 매도)을 적용했을 때예요. 주문은 v8 로 넣으세요.</p>
   </div></details>
 
   <details><summary>백업 · 처음부터</summary><div>
@@ -148,8 +161,9 @@ const D = {"date": "2026-12-08", "close": 32.65, "next": "2026-12-09", "holidays
   const md = s => { const d = new Date(s + "T00:00:00Z"); return `${d.getUTCMonth() + 1}/${d.getUTCDate()}(${"일월화수목금토"[d.getUTCDay()]})`; };
   const r2 = x => Math.floor(x * 100 + 0.5 + 1e-9) / 100, rd2 = x => Math.floor(x * 100 + 1e-9) / 100;
   const usd = (x, dg) => (x < 0 ? "−$" : "$") + Math.abs(x).toLocaleString("en-US", { minimumFractionDigits: dg || 0, maximumFractionDigits: dg || 0 });
-  const V5 = { stop: 10, sell: 0.10 };
-  const OTHERS = [{ k: "기존", stop: 30, sell: 0 }];
+  const V8 = { stop: 8, sell: 0.16, buy: -0.01 }, RULE = "v8";
+  const OTHERS = [{ k: "v5", stop: 10, sell: 0.10, buy: 0, scaled: true }, { k: "기존", stop: 30, sell: 0, buy: 0, scaled: false }];
+  const buyPrice = (close, f) => rd2(close * (1 + f.buy) - 1e-9);
 
   // ---- 저장 (예전 계산기 기록도 그대로 읽는다) ----
   let S;
@@ -161,18 +175,18 @@ const D = {"date": "2026-12-08", "close": 32.65, "next": "2026-12-09", "holidays
   const held = () => S.ports.map((p, i) => ({ ...p, i, price: parseFloat(p.p), qty: parseInt(p.q) || 0 })).filter(p => p.d && p.price > 0);
   const started = () => S.cash !== undefined && S.cash !== "";
 
-  // ---- 오늘 밤 주문 (v5) ----
+  // ---- 오늘 밤 주문 (v8) ----
   function ordersFor(ports, money, close, upFlag, nextDay) {
     const out = [];
     ports.forEach(p => {
-      const stop = addBiz(p.d, V5.stop), tgt = r2(p.price * (1 + V5.sell));
+      const stop = addBiz(p.d, V8.stop), tgt = r2(p.price * (1 + V8.sell));
       if (stop <= nextDay) out.push({ side: "m", txt: `손절 MOC × ${p.qty}주`, n: `P${p.i + 1} (${md(p.d)} $${p.price.toFixed(2)}에 산 것) · 손절일이라 종가에 무조건 매도` });
       else out.push({ side: "s", txt: `매도 LOC $${tgt.toFixed(2)} × ${p.qty}주`, n: `P${p.i + 1} (${md(p.d)} $${p.price.toFixed(2)}에 산 것) · 손절일 ${md(stop)}` });
     });
     const free = 7 - ports.length;
     if (free > 0 && money > 0) {
-      const scale = upFlag ? 1 : 0.25, price = rd2(close - 1e-9), budget = money / free * scale, q = Math.floor(budget / price);
-      if (q > 0) out.push({ side: "b", txt: `매수 LOC $${price.toFixed(2)} × ${q}주`, n: `1회 매수금 ${usd(budget)}` + (scale < 1 ? " (반도체지수 약세라 1/4)" : "") + ` · 빈 포트 ${free}개` });
+      const scale = upFlag ? 1 : 0.25, price = buyPrice(close, V8), budget = money / free * scale, q = Math.floor(budget / price);
+      if (q > 0) out.push({ side: "b", txt: `매수 LOC $${price.toFixed(2)} × ${q}주`, n: `종가 $${close.toFixed(2)} × 0.99 이하로 마감하면 체결 · 1회 매수금 ${usd(budget)}` + (scale < 1 ? " (반도체지수 약세라 1/4)" : "") + ` · 빈 포트 ${free}개` });
     }
     return out;
   }
@@ -182,13 +196,13 @@ const D = {"date": "2026-12-08", "close": 32.65, "next": "2026-12-09", "holidays
     const ports = held(), items = [];
     ports.forEach(p => {
       if (p.d >= D.date) return;
-      const stop = addBiz(p.d, V5.stop), tgt = r2(p.price * (1 + V5.sell));
+      const stop = addBiz(p.d, V8.stop), tgt = r2(p.price * (1 + V8.sell));
       if (stop <= D.date) items.push({ kind: "stop", port: p.i, qty: p.qty, price: D.close, bp: p.price, bd: p.d, txt: `P${p.i + 1} 손절: ${p.qty}주 × $${D.close.toFixed(2)} (${md(p.d)}에 $${p.price.toFixed(2)})`, on: true });
       else if (D.close >= tgt) items.push({ kind: "tp", port: p.i, qty: p.qty, price: D.close, bp: p.price, bd: p.d, txt: `P${p.i + 1} 목표가 매도: ${p.qty}주 × $${D.close.toFixed(2)} (목표 $${tgt.toFixed(2)})`, on: true });
     });
     const free = 7 - ports.length;
     if (free > 0 && cash() > 0) {
-      const scale = D.prev_sox_above ? 1 : 0.25, price = rd2(D.prev_close - 1e-9), q = Math.floor(cash() / free * scale / price);
+      const scale = D.prev_sox_above ? 1 : 0.25, price = buyPrice(D.prev_close, V8), q = Math.floor(cash() / free * scale / price);
       if (q > 0) {
         if (D.close <= price) items.push({ kind: "buy", qty: q, price: D.close, txt: `매수 체결: ${q}주 × $${D.close.toFixed(2)} (매수가 $${price.toFixed(2)} 이하로 마감)`, on: true });
         else items.push({ kind: "none", txt: `매수 안 됨: 종가 $${D.close.toFixed(2)} 가 매수가 $${price.toFixed(2)} 보다 높았어요`, info: true });
@@ -198,7 +212,7 @@ const D = {"date": "2026-12-08", "close": 32.65, "next": "2026-12-09", "holidays
   }
   let pending = [];
   function renderApply() {
-    const card = $("applyCard"), need = started() && S.applied && S.applied < D.date;
+    const card = $("applyCard"), need = started() && S.rule === RULE && S.applied && S.applied < D.date;
     if (!need) { card.hidden = true; return; }
     card.hidden = false;
     if (S.applied !== D.prev_date) {
@@ -232,22 +246,39 @@ const D = {"date": "2026-12-08", "close": 32.65, "next": "2026-12-09", "holidays
   function renderAll() {
     $("base").textContent = `${md(D.date)} 종가 $${D.close.toFixed(2)} 기준 · 반도체지수 200일선 ${D.sox_above ? "위" : "아래"} (${(D.sox_gap * 100).toFixed(1)}%)`;
     $("startCard").hidden = started();
+    const ruleWait = started() && S.rule !== RULE;     // v5 시절 기록: 한 번 안내하고, 그날 밤 자동 반영은 건너뛴다
+    $("ruleCard").hidden = !ruleWait;
     renderApply();
     const ports = held(), money = cash();
     $("orderTitle").textContent = `오늘 밤(${md(D.next)}) 넣을 주문`;
     const ords = started() ? ordersFor(ports, money, D.close, D.sox_above, D.next) : [];
     const waiting = !$("applyCard").hidden;
-    $("tickets").innerHTML = !started() ? `<p class="sub">위에서 현금을 적고 시작하면 주문이 나와요.</p>` : waiting ? `<p class="sub"><b>먼저 위에서 어젯밤 결과를 반영하거나 건너뛰기를 누르세요.</b> 그다음 오늘 밤 주문이 나와요.</p>` : ords.length ? ords.map(o =>
+    $("tickets").innerHTML = !started() ? `<p class="sub">위에서 현금을 적고 시작하면 주문이 나와요.</p>` : ruleWait ? `<p class="sub"><b>먼저 위의 'v8 로 바뀌었어요' 안내를 확인하세요.</b></p>` : waiting ? `<p class="sub"><b>먼저 위에서 어젯밤 결과를 반영하거나 건너뛰기를 누르세요.</b> 그다음 오늘 밤 주문이 나와요.</p>` : ords.length ? ords.map(o =>
       `<div class="ticket"><span class="side ${o.side}">${o.side === "b" ? "매수" : o.side === "s" ? "매도" : "손절"}</span><div><b class="num">SOXL ${o.txt}</b><span class="n">${o.n}</span></div></div>`).join("")
       : `<p class="sub">오늘 밤은 넣을 주문이 없어요.</p>`;
     const val = ports.reduce((a, p) => a + p.qty * D.close, 0);
-    $("kpi").innerHTML = `<div><span>총자산</span><b>${usd(money + val)}</b></div><div><span>현금</span><b>${usd(money)}</b></div><div><span>보유</span><b>${ports.length}/7 · ${ports.reduce((a, p) => a + p.qty, 0)}주</b></div>`;
+    $("kpi").innerHTML = `<div><span>총자산 (운용 달러)</span><b>${usd(money + val)}</b></div><div><span>현금</span><b>${usd(money)}</b></div><div><span>보유</span><b>${ports.length}/7 · ${ports.reduce((a, p) => a + p.qty, 0)}주</b></div>`;
     $("tradeBtns").hidden = $("tradeNote").hidden = !started();
     $("buyBtn").disabled = ports.length >= 7; $("sellBtn").disabled = !ports.length;
-    $("ports").innerHTML = "<tr><th>포트</th><th>매수</th><th>목표가</th><th>손절일</th><th>손익</th><th></th></tr>" + (ports.length ? ports.map(p => {
-      const pl = D.close / p.price - 1, stop = addBiz(p.d, V5.stop), tgt = r2(p.price * 1.1);
-      return `<tr><td><b>P${p.i + 1}</b></td><td class="num">${md(p.d)}<br>$${p.price.toFixed(2)}×${p.qty}</td><td class="num">$${tgt.toFixed(2)}</td><td>${md(stop)}</td><td class="num ${pl >= 0 ? "up" : "dn"}">${pl >= 0 ? "+" : ""}${(pl * 100).toFixed(1)}%</td><td><button type="button" data-sell="${p.i}" style="padding:3px 7px;font-size:12px">팔았음</button></td></tr>`;
-    }).join("") : `<tr><td colspan="6" class="small">보유 포트 없음 (전액 현금)</td></tr>`);
+    const free = 7 - ports.length, scale = D.sox_above ? 1 : 0.25, bud = free > 0 ? money / free * scale : 0;
+    const bprice = buyPrice(D.close, V8), bq = bprice > 0 ? Math.floor(bud / bprice) : 0;
+    $("budgetLine").innerHTML = !started() ? "" : free > 0
+      ? `1회 매수금 = 현금 ${usd(money)} ÷ 빈 포트 ${free}개 = <b class="num">${usd(money / free)}</b>` + (scale < 1 ? ` → 반도체지수 약세라 <b class="num">1/4 = ${usd(bud)}</b>` : "")
+      : "7포트가 모두 찼어요. 팔기 전까지 새 매수는 없어요.";
+    const byIdx = Object.fromEntries(ports.map(p => [p.i, p]));
+    let shownNext = false;
+    $("portList").innerHTML = !started() ? "" : S.ports.map((_, i) => {
+      const p = byIdx[i];
+      if (p) {
+        const pl = D.close / p.price - 1, stop = addBiz(p.d, V8.stop), tgt = r2(p.price * (1 + V8.sell)), due = stop <= D.next;
+        return `<div class="pl"><b>P${i + 1}</b><div><span class="l1 num">산 값 $${p.price.toFixed(2)} × ${p.qty}주 = <b>${usd(p.price * p.qty)}</b></span>` +
+          `<span class="l2 num">${due ? `<b class="moc">오늘 밤 손절 (MOC 전량)</b>` : `팔 값 <b>$${tgt.toFixed(2)}</b> 이상 · 손절 ${md(stop)}`} · ${md(p.d)} 매수</span></div>` +
+          `<div class="r num"><span class="${pl >= 0 ? "up" : "dn"}">${pl >= 0 ? "+" : ""}${(pl * 100).toFixed(1)}%</span><br><button type="button" data-sell="${i}">팔았음</button></div></div>`;
+      }
+      if (!shownNext && free > 0) { shownNext = true;
+        return `<div class="pl next"><b>P${i + 1}</b><div><span class="l1">빈 포트 · 다음 차례</span><span class="l2 num">오늘 밤 <b>$${bprice.toFixed(2)}</b> 이하로 마감하면 ${bq > 0 ? `<b>${bq}주</b> (약 ${usd(bq * bprice)})` : "살 돈이 부족해요"}</span></div><div></div></div>`; }
+      return `<div class="pl empty"><b>P${i + 1}</b><div><span class="l1">빈 포트</span><span class="l2">앞 포트를 산 다음 차례</span></div><div></div></div>`;
+    }).join("");
     const editing = document.activeElement && document.activeElement.closest && document.activeElement.closest("#editBox");
     if (!editing) {
       $("cash").value = S.cash ?? "";
@@ -257,14 +288,18 @@ const D = {"date": "2026-12-08", "close": 32.65, "next": "2026-12-09", "holidays
     $("histsum").innerHTML = S.hist.length ? `실현 손익 <b class="${tot >= 0 ? "up" : "dn"}">${tot >= 0 ? "+" : "−"}${usd(Math.abs(tot))}</b> · ${S.hist.length}건 (이익 ${win} / 손실 ${S.hist.length - win}) · 수수료 제외` : "아직 판 포트가 없어요.";
     $("hist").innerHTML = S.hist.length ? "<tr><th>매도일</th><th>포트</th><th>매수→매도</th><th>손익</th><th></th></tr>" + S.hist.map((r, k) =>
       `<tr><td>${md(r.sd)}</td><td>P${r.port}</td><td class="num">${r.bp.toFixed(2)}→${r.sp.toFixed(2)} ×${r.q}</td><td class="num ${r.pnl >= 0 ? "up" : "dn"}">${r.pnl >= 0 ? "+" : "−"}${usd(Math.abs(r.pnl))}<br><span class="small">${(r.pct * 100).toFixed(1)}%</span></td><td><button type="button" data-del="${k}" style="padding:2px 7px;font-size:12px">×</button></td></tr>`).join("") : "";
-    $("others").innerHTML = "<tr><th>포트</th>" + OTHERS.map(f => `<th>${f.k}</th>`).join("") + "</tr>" + (ports.length ? ports.map(p =>
-      `<tr><td><b>P${p.i + 1}</b></td>` + OTHERS.map(f => { const st = addBiz(p.d, f.stop), tg = r2(p.price * (1 + f.sell));
-        return st <= D.next ? `<td class="moc">손절</td>` : `<td class="num">$${tg.toFixed(2)}<br><span class="small">${md(st)}</span></td>`; }).join("") + "</tr>").join("")
-      : `<tr><td colspan="2" class="small">보유 포트가 있으면 보여요.</td></tr>`);
+    const v8t = p => { const st = addBiz(p.d, V8.stop); return st <= D.next ? `<td class="moc">손절</td>` : `<td class="num">$${r2(p.price * (1 + V8.sell)).toFixed(2)}<br><span class="small">${md(st)}</span></td>`; };
+    const buyCell = f => { if (free <= 0) return `<td class="small">없음</td>`; const sc = f.scaled ? scale : 1, pr = buyPrice(D.close, f), q = Math.floor(money / free * sc / pr);
+      return `<td class="num">$${pr.toFixed(2)}<br><span class="small">${q}주${sc < 1 ? " (1/4)" : ""}</span></td>`; };
+    $("others").innerHTML = `<tr><th>포트</th><th>v8 (주)</th>` + OTHERS.map(f => `<th>${f.k}</th>`).join("") + "</tr>" + ports.map(p =>
+      `<tr><td><b>P${p.i + 1}</b></td>${v8t(p)}` + OTHERS.map(f => { const st = addBiz(p.d, f.stop), tg = r2(p.price * (1 + f.sell));
+        return st <= D.next ? `<td class="moc">손절</td>` : `<td class="num">$${tg.toFixed(2)}<br><span class="small">${md(st)}</span></td>`; }).join("") + "</tr>").join("") +
+      `<tr><td>오늘 밤 매수</td>${buyCell({ buy: V8.buy, scaled: true })}${OTHERS.map(buyCell).join("")}</tr>`;
   }
 
   // ---- 이벤트 ----
-  $("startBtn").onclick = () => { const v = parseFloat($("startCash").value); if (!(v > 0)) { $("startCash").focus(); return; } S.cash = String(v); S.applied = D.date; save(); renderAll(); };
+  $("startBtn").onclick = () => { const v = parseFloat($("startCash").value); if (!(v > 0)) { $("startCash").focus(); return; } S.cash = String(v); S.applied = D.date; S.rule = RULE; save(); renderAll(); };
+  $("ruleOk").onclick = () => { S.rule = RULE; S.applied = D.date; save(); renderAll(); };
   $("applyBtn").onclick = applyNow;
   $("skipBtn").onclick = () => { S.applied = D.date; save(); renderAll(); };
   $("editBox").addEventListener("input", e => {

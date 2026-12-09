@@ -1,11 +1,11 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>SOXL v5 실전 연습</title>
+<title>SOXL v8 실전 연습</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
 /* 레이아웃: 넓은 화면에서는 가운데 휴대폰 틀, 휴대폰에서는 틀 없이 꽉 차게. 아래 탭 4개(오늘·내 계좌·규칙서·사용법).
-   v5 강조색은 다른 도구와 같은 자홍색. 상승 빨강·하락 파랑(국내 관례). 알림 말풍선은 일반 메신저 모양(특정 앱 흉내 아님). */
+   v8 강조색은 다른 도구와 같은 자홍색. 상승 빨강·하락 파랑(국내 관례). 알림 말풍선은 일반 메신저 모양(특정 앱 흉내 아님). */
 :root {
   --page:#e7e9ee; --bg:#f4f5f8; --surface:#ffffff; --line:#dfe2e8; --ink:#161a22; --sub:#5b6272; --faint:#8d94a3;
   --accent:#b8327a; --accent-soft:#f8e6f0; --up:#d2343c; --down:#1d5fcf; --ok:#1f7a4d; --bubble:#fff6c9; --frame:#1b1d22;
@@ -38,7 +38,7 @@ select { font-size:13px; border:1px solid var(--line); background:var(--bg); col
 .datebar button { border:1px solid var(--line); background:var(--bg); color:var(--ink); border-radius:8px; padding:3px 9px; font-size:13px; cursor:pointer }
 .datebar button:disabled { opacity:.4; cursor:default }
 .screen { overflow-y:auto; padding:14px; display:grid; gap:12px; align-content:start }
-.screen[hidden] { display:none !important }
+.screen[hidden], .card[hidden] { display:none !important }
 .tabs { display:grid; grid-template-columns:repeat(4,1fr); background:var(--surface); border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom, 0px) }
 .tabs button { border:0; background:none; color:var(--faint); padding:10px 4px 12px; font-size:12px; cursor:pointer; display:grid; justify-items:center; gap:2px }
 .tabs button b { font-size:16px; line-height:1 }
@@ -52,7 +52,7 @@ p { margin:0 } .sub { color:var(--sub) } .small { font-size:12px; color:var(--fa
 .chat .who { font-size:12px; color:var(--sub); display:flex; align-items:center; gap:6px }
 .chat .who i { width:22px; height:22px; border-radius:7px; background:var(--accent); display:inline-block }
 .bubble { background:var(--bubble); border-radius:4px 14px 14px 14px; padding:10px 12px; font-size:14px; line-height:1.6; white-space:pre-line; max-width:92% }
-.bubble .t { font-weight:700 } .bubble .v5 { color:var(--accent); font-weight:700 }
+.bubble .t { font-weight:700 } .bubble .v8 { color:var(--accent); font-weight:700 }
 .bubble .link { display:block; margin-top:8px; text-align:center; background:var(--surface); border-radius:8px; padding:6px; font-size:13px; color:var(--sub) }
 /* 주문표 */
 .ticket { display:grid; grid-template-columns:auto 1fr auto; gap:10px; align-items:center; padding:10px; border:1px solid var(--line); border-radius:12px; background:var(--bg) }
@@ -91,7 +91,7 @@ ol.steps li::before { content:counter(n); width:22px; height:22px; border-radius
 ul.plain { margin:0; padding-left:18px; display:grid; gap:4px; color:var(--sub) }
 .hl { background:var(--accent-soft); color:var(--accent); border-radius:6px; padding:1px 6px; font-weight:700 }
 button:focus-visible, select:focus-visible { outline:2px solid var(--accent); outline-offset:2px }
-/* SOXL v5 앱 안에 들어가 있을 때: 앱 아래 탭과 겹치지 않게 연습 탭을 위로, 규칙서·사용법은 앱 탭에 있으니 숨김 */
+/* SOXL 앱 안에 들어가 있을 때: 앱 아래 탭과 겹치지 않게 연습 탭을 위로, 규칙서·사용법은 앱 탭에 있으니 숨김 */
 .embedded body, body.embedded { padding:0 }
 body.embedded .phone { max-width:none; height:100%; border:0; border-radius:0; box-shadow:none; grid-template-rows:auto auto 1fr }
 body.embedded .tabs { grid-row:2; grid-template-columns:repeat(2,1fr); border-top:0; border-bottom:1px solid var(--line); padding-bottom:0 }
@@ -101,9 +101,9 @@ body.embedded .screen { grid-row:3 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior:auto !important } }
 </style>
 
-<div class="phone" role="application" aria-label="v5 실전 연습">
+<div class="phone" role="application" aria-label="v8 실전 연습">
   <div class="top">
-    <div class="row"><h1>v5 실전 연습<small>모의</small></h1>
+    <div class="row"><h1>v8 실전 연습<small>모의</small></h1>
       <select id="start" aria-label="연습 시작 시점">
         <option value="2026-09-01">9월 시작 (상승 후 폭락)</option>
         <option value="2026-06-01">6월 시작</option>
@@ -129,70 +129,70 @@ body.embedded .screen { grid-row:3 }
   </section>
 
   <section class="screen" id="s-acct" aria-label="내 계좌" hidden>
-    <div class="card"><div class="label">v5 연습 계좌 · <span id="acctDate"></span></div>
+    <div class="card"><div class="label">v8 연습 계좌 · <span id="acctDate"></span></div>
       <div class="kpi" id="kpi"></div></div>
     <div class="card"><h3>보유 포트</h3><div class="tw"><table id="hold"></table></div>
       <p class="small">목표가 이상으로 마감하면 매도, 손절일에는 종가에 매도.</p></div>
     <div class="card chart"><h3>자산 변화</h3>
-      <div class="legend"><span><i style="background:var(--accent)"></i>v5</span><span><i style="background:var(--faint)"></i>그냥 보유</span></div>
+      <div class="legend"><span><i style="background:var(--accent)"></i>v8</span><span><i style="background:var(--faint)"></i>그냥 보유</span></div>
       <svg id="eq" viewBox="0 0 360 150"></svg></div>
     <div class="card"><h3>매도 기록</h3><p id="histsum" class="sub"></p><div class="tw"><table id="hist"></table></div></div>
   </section>
 
   <section class="screen" id="s-rules" aria-label="규칙서" hidden>
-    <div class="card"><div class="label">떨사오팔 · 주 공식</div><h2>SOXL v5 매매 규칙서</h2>
-      <p class="sub">기존 떨사오팔(7포트, 떨어지면 사고 오르면 판다)에서 세 가지만 바꿨습니다. 계산은 알림과 계산기가 해 주니, 나오는 숫자대로 주문만 넣으면 됩니다.</p></div>
+    <div class="card"><div class="label">떨사오팔 · 주 공식 (2026-12-09부터)</div><h2>SOXL v8 매매 규칙서</h2>
+      <p class="sub">7포트로 나눠 떨어지면 사고 오르면 파는 떨사오팔입니다. v5에서 세 가지만 바꿨습니다. 계산은 알림과 계산기가 해 주니, 나오는 숫자대로 주문만 넣으면 됩니다.</p></div>
     <div class="card"><h3>규칙</h3>
-      <div class="rule"><span class="k">사는 날<small>기존과 같음</small></span><span>오늘 종가가 어제 종가보다 낮게 마감하면 한 포트 삽니다.</span></div>
-      <div class="rule new"><span class="k">파는 날<small>기존: 산 값</small></span><span>산 값보다 <b>10%</b> 오른 값 이상으로 마감하면 그 포트를 팝니다.</span></div>
-      <div class="rule new"><span class="k">손절<small>기존: 30일</small></span><span>산 날부터 <b>10거래일</b>째 종가에 무조건 팝니다.</span></div>
-      <div class="rule new"><span class="k">약세장<small>새로 추가</small></span><span>반도체지수가 200일 평균보다 낮으면 그 포트에서 <b>1/4만</b> 삽니다.</span></div></div>
+      <div class="rule new"><span class="k">사는 날<small>v5: 종가</small></span><span>오늘 종가가 어제 종가 <b>× 0.99</b> 이하로 마감하면(1% 이상 하락) 한 포트 삽니다.</span></div>
+      <div class="rule new"><span class="k">파는 날<small>v5: +10%</small></span><span>산 값보다 <b>16%</b> 오른 값 이상으로 마감하면 그 포트를 팝니다.</span></div>
+      <div class="rule new"><span class="k">손절<small>v5: 10일</small></span><span>산 날부터 <b>8거래일</b>째 종가에 무조건 팝니다.</span></div>
+      <div class="rule"><span class="k">약세장<small>v5와 같음</small></span><span>반도체지수가 200일 평균보다 낮으면 그 포트에서 <b>1/4만</b> 삽니다.</span></div></div>
     <div class="card"><h3>"1/4만 산다"는 이런 뜻 (단위는 달러)</h3>
       <div class="money num"><div><b>$70,000</b><span>시작 돈</span></div><div><b>$10,000</b><span>한 포트 (÷7)</span></div><div class="on"><b>$2,500</b><span>약세장 실제 매수</span></div></div>
       <p class="sub">쓰지 않은 7,500달러는 현금으로 남아 다음 매수 때 다시 나눠 씁니다. 지수가 200일 평균 위로 오면 다시 한 포트를 다 삽니다. 수량은 알림이 계산해 줍니다.</p></div>
-    <div class="card"><h3>주문 계산 예시 (11/23 종가 기준)</h3>
+    <div class="card"><h3>주문 계산 예시 (12/8 종가 기준)</h3>
       <div class="tw"><table>
         <tr><td>남은 현금 ÷ 빈 포트 7개</td><td class="num">$10,000</td></tr>
         <tr><td>반도체지수 200일선 아래 → × 1/4</td><td class="num">$2,500</td></tr>
-        <tr><td>매수가 (종가 43.21 − 0.01)</td><td class="num">$43.20</td></tr>
-        <tr><td>수량 (2,500 ÷ 43.20, 버림)</td><td class="num">57주</td></tr>
-        <tr><td>체결되면 목표가 / 손절일</td><td class="num">$47.52 / 12월 9일</td></tr></table></div></div>
+        <tr><td>매수가 (종가 32.65 × 0.99, 버림)</td><td class="num">$32.32</td></tr>
+        <tr><td>수량 (2,500 ÷ 32.32, 버림)</td><td class="num">77주</td></tr>
+        <tr><td>32.32에 체결되면 목표가 / 손절일</td><td class="num">$37.49 / 12월 21일</td></tr></table></div>
+      <p class="small">목표가는 실제 체결가 × 1.16 (반올림). 종가가 32.32보다 낮게 마감하면 그 종가에 사고, 목표가도 그 값 기준입니다.</p></div>
     <div class="card"><h3>왜 이렇게 바꿨나</h3><ul class="plain">
-      <li><b>손절 10일</b>: 비싸게 산 포트를 30일씩 끌고 가다 크게 잃는 일이 기존 공식의 가장 큰 손실 원인이었습니다.</li>
-      <li><b>+10%에 팔기</b>: 손절을 짧게 한 만큼 이익은 크게 가져갑니다.</li>
-      <li><b>약세장 1/4</b>: 아예 안 사면 떨어진 뒤 반등을 놓쳤고, 조금만 사는 쪽이 결과가 가장 좋았습니다.</li>
-      <li>1994~2019년 자료로 고르고, 고를 때 보지 않은 2020~2026년으로 확인했습니다.</li></ul></div>
-    <div class="card"><h3>7만 달러로 시작했다면 (2026-11-23 기준)</h3>
+      <li><b>1% 이상 떨어진 날만 사기</b>: 조금 내린 날까지 사면 포트가 너무 빨리 찼습니다.</li>
+      <li><b>+16%에 팔기 · 손절 8일</b>: 손실은 더 빨리 끊고, 이익은 더 크게 가져갑니다.</li>
+      <li><b>약세장 1/4</b>: v5와 같습니다. 아예 안 사면 반등을 놓쳤습니다.</li>
+      <li>2016~2026년 실제 SOXL로 고르고, 고를 때 보지 않은 2011~2016년으로 확인했습니다.</li></ul></div>
+    <div class="card"><h3>연복리 / 최대 낙폭 (실제 SOXL)</h3>
       <div class="tw"><table>
-        <tr><th>시작</th><th>v5</th><th>기존 공식</th><th>그냥 보유</th></tr>
-        <tr><td>2022년 1월</td><td class="num"><b>$239,704</b></td><td class="num">$131,100</td><td class="num">$41,868</td></tr>
-        <tr><td>2020년 1월</td><td class="num"><b>$514,081</b></td><td class="num">$363,872</td><td class="num">$155,121</td></tr>
-        <tr><td>2010년 1월</td><td class="num"><b>$2,220,681</b></td><td class="num">$1,716,150</td><td class="num">$4,019,262</td></tr>
-        <tr><td>최대 낙폭 (2010~)</td><td class="num"><b>−45%</b></td><td class="num">−75%</td><td class="num">−91%</td></tr></table></div>
-      <p class="small">수수료 0.2%. 1994~2026 이어서: v5 연복리 +18.8%·최대 낙폭 −80%, 기존 +3.9%·−98%. 2010년 3월 이전은 반도체지수로 만든 합성 가격.</p></div>
+        <tr><th>기간</th><th>v8</th><th>v5</th><th>기존</th></tr>
+        <tr><td>15년 (2011-12~)</td><td class="num"><b>+31.0%</b><br><b>−37%</b></td><td class="num">+25.8%<br>−45%</td><td class="num">+20.3%<br>−75%</td></tr>
+        <tr><td>5년 (2021-12~)</td><td class="num"><b>+32.3%</b><br><b>−35%</b></td><td class="num">+28.9%<br>−45%</td><td class="num">+14.7%<br>−75%</td></tr>
+        <tr><td>안 보고 확인<br>(2011~2016)</td><td class="num"><b>+16.6%</b><br><b>−34%</b></td><td class="num">+16.5%<br>−41%</td><td class="num">+6.5%<br>−45%</td></tr></table></div>
+      <p class="small">7만 달러, 수수료 0.2%, 2026-12-04까지. v5·기존은 참고용입니다.</p></div>
     <div class="card"><h3>알고 따르세요</h3><ul class="plain">
-      <li>폭락이 시작될 때는 지수가 아직 200일 평균 위라 1/4 축소가 늦게 걸립니다. 9월 시작 연습의 10월처럼 손절이 연달아 나올 수 있습니다.</li>
-      <li>강세장이 길면 기존 공식이나 그냥 보유보다 덜 벌 때가 있습니다.</li>
-      <li>1994년부터 이어 굴리면 금융위기 때 계좌가 −80%까지 빠졌습니다. 과거 결과는 앞으로를 보장하지 않습니다.</li></ul></div>
+      <li>고를 때 보지 않은 기간에서는 수익이 v5와 거의 같았습니다. 기대할 장점은 "낙폭이 조금 작다"입니다.</li>
+      <li>폭락 때는 포트가 빨리 차서 현금이 거의 0이 됩니다. 9월 시작 연습의 10~11월처럼 손절이 연달아 나올 수 있습니다.</li>
+      <li>2022년 같은 긴 하락장에서는 손실이 났습니다. 1994년부터 이어 굴리면 닷컴 붕괴 때 계좌가 −80%까지 빠졌습니다. 과거 결과는 앞으로를 보장하지 않습니다.</li></ul></div>
   </section>
 
   <section class="screen" id="s-guide" aria-label="사용법" hidden>
     <div class="card"><h2>매일 아침 두 단계</h2><ol class="steps">
       <li><div><b style="color:var(--ok)">① 어젯밤 결과 반영</b>: 체크된 체결 내용을 확인하고 <b>반영하기</b>.</div></li>
       <li><div><b style="color:var(--accent)">② 오늘 밤 넣을 주문</b>: 나온 그대로 증권사 앱에 주문 (매수·매도 LOC, 손절 MOC).</div></li></ol>
-      <p class="small">이 연습의 "오늘" 탭, 모의투자, 실전 포트 계산기 모두 같은 순서예요. 실전은 포트 계산기로 합니다. 카톡의 v5 줄은 v5 가상 계좌 기준 안내예요.</p></div>
+      <p class="small">이 연습의 "오늘" 탭, 모의투자, 실전 포트 계산기 모두 같은 순서예요. 실전은 포트 계산기로 합니다. 카톡의 v8 줄은 v8 가상 계좌 기준 안내예요.</p></div>
     <div class="card"><h3>알림 읽는 법</h3><ul class="plain">
-      <li><b>매수 43.20 이하 마감 시 57주</b> → 앱에서 LOC 매수 43.20달러, 57주.</li>
-      <li><b>매도 47.52 이상 57주</b> → 그 포트를 LOC 매도 47.52달러에.</li>
+      <li><b>매수 32.32 이하 마감 시 77주</b> → 앱에서 LOC 매수 32.32달러, 77주.</li>
+      <li><b>매도 37.49 이상 77주</b> → 그 포트를 LOC 매도 37.49달러에.</li>
       <li><b>손절 MOC 66주</b> → 그 포트를 종가에 무조건 매도.</li>
       <li><b>금액 1/4</b> → 반도체지수가 약한 날. 수량에 이미 반영돼 있습니다.</li>
-      <li><b>매수와 손절이 같이</b> 오는 날도 있습니다(2010년 이후 거래일의 약 9%). 두 주문을 각각 넣으면 됩니다. "오늘" 탭의 <b>같은 날 매수 + 손절 예시로 이동</b>으로 확인해 보세요.</li>
+      <li><b>매수와 손절이 같이</b> 오는 날도 있습니다. 두 주문을 각각 넣으면 됩니다. "오늘" 탭의 <b>같은 날 매수 + 손절 예시로 이동</b>으로 확인해 보세요.</li>
       <li>아래 "다른 공식 매수" 줄은 참고용입니다.</li></ul></div>
     <div class="card"><h3>도구</h3><ul class="plain">
       <li><a href="https://kimduckhoon.github.io/soxl-pages/calc.html">포트 계산기</a>: 산 포트만 적으면 파는 가격·손절일·다음 매수 수량.</li>
       <li><a href="https://kimduckhoon.github.io/soxl-pages/paper.html">모의투자</a>: 연습 계좌를 공식들과 비교.</li>
       <li><a href="https://kimduckhoon.github.io/soxl-pages/simulator.html">과거 시뮬레이터</a>: 1994년부터 공식별 결과.</li>
-      <li><a href="https://kimduckhoon.github.io/soxl-pages/guide.html">사용방법</a> · <a href="https://kimduckhoon.github.io/soxl-pages/v5.html">v5 규칙서</a></li></ul></div>
+      <li><a href="https://kimduckhoon.github.io/soxl-pages/guide.html">사용방법</a> · <a href="https://kimduckhoon.github.io/soxl-pages/v8.html">v8 규칙서</a></li></ul></div>
     <div class="card"><h3>용어</h3>
       <div class="rule"><span class="k">포트</span><span>돈을 7칸으로 나눈 한 칸. 한 번 산 묶음.</span></div>
       <div class="rule"><span class="k">LOC</span><span>종가가 정한 가격 이하(매수)·이상(매도)이면 종가에 체결.</span></div>
@@ -282,7 +282,7 @@ const DATA = {"dates":["2025-12-01","2025-12-02","2025-12-03","2025-12-04","2025
   try { if (window.self !== window.top) document.body.classList.add("embedded"); } catch (e) { document.body.classList.add("embedded"); }
   const $ = id => document.getElementById(id);
   const D = DATA.dates, C = DATA.closes, UP = DATA.up, HOL = new Set(DATA.holidays);
-  const P = { capital: 70000, splits: 7, stopDays: 10, sellPct: 0.10, buyPct: 0, fee: 0.002 };
+  const P = { capital: 70000, splits: 7, stopDays: 8, sellPct: 0.16, buyPct: -0.01, fee: 0.002 };   // v8 (rules_v8.V8)
   const WD = "일월화수목금토";
   const md = s => { const d = new Date(s + "T00:00:00Z"); return (d.getUTCMonth() + 1) + "/" + d.getUTCDate() + "(" + WD[d.getUTCDay()] + ")"; };
   const usd = (x, dg) => (x < 0 ? "−$" : "$") + Math.abs(x).toLocaleString("en-US", { minimumFractionDigits: dg || 0, maximumFractionDigits: dg || 0 });
@@ -290,7 +290,7 @@ const DATA = {"dates":["2025-12-01","2025-12-02","2025-12-03","2025-12-04","2025
   const rd2 = x => Math.floor(x * 100 + 1e-9) / 100;
   let s0 = 0, cur = 0, done = {}, applied = {};
 
-  function sim(upto) {      // s0(기준일) ~ upto 까지 v5
+  function sim(upto) {      // s0(기준일) ~ upto 까지 v8
     const ds = D.slice(s0, upto + 1), cs = C.slice(s0, upto + 1), sc = UP.slice(s0, upto + 1).map(u => u ? 1 : 0.25);
     return Tteol.simulate(ds, cs, HOL, Object.assign({ scale: sc }, P));
   }
@@ -303,9 +303,9 @@ const DATA = {"dates":["2025-12-01","2025-12-02","2025-12-03","2025-12-04","2025
     });
     let buy = null;
     if (last.held < P.splits) {
-      const scale = UP[i] ? 1 : 0.25, I = rd2(last.close - 1e-9), H = last.cash / (P.splits - last.held), J = Math.floor(H * scale / I);
+      const scale = UP[i] ? 1 : 0.25, I = rd2(last.close * (1 + P.buyPct) - 1e-9), H = last.cash / (P.splits - last.held), J = Math.floor(H * scale / I);
       if (J > 0) { buy = { side: "b", kind: "LOC", txt: "매수", price: I, qty: J, scale: scale, budget: H * scale,
-        note: "1회 매수금 " + usd(H * scale) + (scale < 1 ? " (반도체지수 200일선 아래 → 1/4)" : "") }; out.push(buy); }
+        note: "종가 " + last.close.toFixed(2) + " × 0.99 · 1회 매수금 " + usd(H * scale) + (scale < 1 ? " (반도체지수 200일선 아래 → 1/4)" : "") }; out.push(buy); }
     }
     return { nd, out, buy, last };
   }
@@ -324,7 +324,7 @@ const DATA = {"dates":["2025-12-01","2025-12-02","2025-12-03","2025-12-04","2025
       r.lots.filter(l => l.sellIdx === cur - s0).forEach(l => items.push(`<li class="${l.realized >= 0 ? "up" : "down"}">${l.result === "익절" ? "목표가 매도" : "손절 매도"}: ${l.qty}주 × $${l.sellPrice.toFixed(2)} → ${l.realized >= 0 ? "+" : "−"}${usd(Math.abs(l.realized))}</li>`));
       if (!items.length) items.push("<li>체결된 주문이 없어요</li>");
       const stopped = r.lots.some(l => l.sellIdx === cur - s0 && l.result !== "익절");
-      if (bought && stopped) items.unshift('<li><span class="hl">같은 날 매수 + 손절</span> 열흘 전 산 포트는 손절로 팔리고, 새 포트는 오늘 종가에 샀어요. 두 주문이 따로 체결된 거예요.</li>');
+      if (bought && stopped) items.unshift('<li><span class="hl">같은 날 매수 + 손절</span> 8거래일 전에 산 포트는 손절로 팔리고, 새 포트는 오늘 종가에 샀어요. 두 주문이 따로 체결된 거예요.</li>');
       const ch = last.close / C[cur - 1] - 1;
       rc.hidden = false;
       if (!applied[cur]) {           // 아침: 어젯밤 결과 반영 (포트 계산기와 같은 흐름)
@@ -343,7 +343,7 @@ const DATA = {"dates":["2025-12-01","2025-12-02","2025-12-03","2025-12-04","2025
     const label = [b ? "매수" + (b.scale < 1 ? " (금액 1/4)" : "") : (last.held >= 7 ? "매수 없음 (7포트 보유)" : ""), moc.length ? "손절 " + moc.length + "포트" : "", loc.length ? "매도 대기 " + loc.length + "포트" : ""].filter(Boolean).join(" · ") || "주문 없음";
     const parts = [b ? `매수 ${b.price.toFixed(2)} 이하 마감 시 ${b.qty}주` : "", moc.length ? `손절 MOC ${moc.reduce((a, x) => a + x.qty, 0)}주` : "", loc.length ? "매도 " + loc.slice(0, 3).map(x => x.price.toFixed(2) + " 이상 " + x.qty + "주").join(", ") + (loc.length > 3 ? " 외" : "") : ""].filter(Boolean);
     const shortT = (b ? `매수 ${b.price.toFixed(2)}×${b.qty}` : "매수 없음") + (moc.length ? ` · 손절 ${moc.reduce((a, x) => a + x.qty, 0)}주` : "") + (loc.length ? ` · 매도대기 ${loc.length}` : "");
-    $("bubble").innerHTML = `<span class="t">[SOXL] ${md(o.nd)} <span class="v5">v5: ${shortT}</span></span>\n<span class="v5">v5 의견: ${label}</span>\n${parts.join("\n") || "주문 없음"}\nv5 계좌 ${usd(last.total)} (${pct(last.total / P.capital - 1)}) · ${last.held}/7포트\n<span class="small">반도체지수 200일선 ${UP[cur] ? "위 → 한 포트 다 사기" : "아래 → 1/4만 사기"}</span><span class="link">리포트 보기</span>`;
+    $("bubble").innerHTML = `<span class="t">[SOXL] ${md(o.nd)} <span class="v8">v8: ${shortT}</span></span>\n<span class="v8">v8 의견: ${label}</span>\n${parts.join("\n") || "주문 없음"}\nv8 계좌 ${usd(last.total)} (${pct(last.total / P.capital - 1)}) · ${last.held}/7포트\n<span class="small">반도체지수 200일선 ${UP[cur] ? "위 → 한 포트 다 사기" : "아래 → 1/4만 사기"}</span><span class="link">리포트 보기</span>`;
     // 같은 날 매수 + 손절 안내
     const hasMoc = o.out.some(x => x.kind === "MOC");
     $("bothNote").hidden = !(o.buy && hasMoc);
