@@ -1,37 +1,35 @@
-# 진매트릭스 아침 소식 (2026-12-12 08:20)
+# 진매트릭스 아침 소식 (2026-12-13 08:20)
 
 **주가:** 12/11 종가 1,344원 ▲12 (0.90%)  
 [네이버 증권에서 보기](https://m.stock.naver.com/domestic/stock/109820/total)
 
 ## 진매트릭스 소식 (1건)
-- [흔들리는 생물공학주속 선전…와이바이오로직스·인제니아 체크할 변수 보니](https://news.google.com/rss/articles/CBMid0FVX3lxTFBxc2kycVYweXo0X0hMTlFoZEM4eThlN19QV0R4Vkt1N05ySzI3SlU2SFVlcU9JelhqdllieUtNMEcxUDdoOGJzWU1KeVhFbW9uR1dDYjZYelBmeVAxeEtnb01QT3RDT1lZUm1JRmEyUm9nZkhzWW9B0gF3QVVfeXFMUHFzaTJxVjB5ejRfSExOUWhkQzh5OGU3X1BXRHhWS3U3TnJLMjdKVTZIVWVxT0l6WGp2WWJ5S00wRzFQN2g4YnNZTUp5WEVtb25HV0NiNlh6UGZ5UDF4S2dvTVBPdENPWVlSbUlGYTJSb2dmSHNZb0E?oc=5) — 핀포인트뉴스 · 12/11 15:15
+- [진매트릭스 주가 손익구조 개선과 백신 파이프라인의 실질적 가치 분석](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ3pXM2dTTFhubVZYTGZIQk13aWtMVDhvbGQ1UnIzNDZ1anVaYzZialdFcFdfWlQwcDgtUGN2el91ODRUdFJsYzlxSlA0c2plZ28zUm9zS0V4SnNSS2JSRGVpQTk5T21qQ0NvVTFTeFlrSWV0Rm9TaHVvaUpfSk9ORTVqQkt0cktLSHNrVWo0R1NwLS05V0tRTDVoaVJHRlE?oc=5) — 블로그차트 · 12/12 21:18
 
 ## 바이러스 확산 (3건)
-- [욕실 바이러스, 24시간 만에 집 안 곳곳으로 확산](https://news.google.com/rss/articles/CBMia0FVX3lxTFBCaXptRHJyZWk5Y1Ixc1gwTXdIT24zV19teE55WGhrWWtORnZnRG1qeHdjRU9aVHVUUi03SDJCNWZ0NlpJcTNKSUNxX3JwcVhBOUN3SXZUZ3dvZExMOG92WkJaczJRVXhWcURR?oc=5) — 애드뉴스인천 · 12/11 14:59
-- ["욕실 내부 바이러스, 24시간 내 집안 곳곳 퍼진다"](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUcE9Cc2FrLXlTQzljYjcwSDk0UW5MUUFUWGFJOGlnRlhLTmxxVGZRYWlVU25FY2dReDV2N2MyeWl5Q0RRa3NFRE1XU3VKMjdrMHAxWFFEeWFCeE0wU051VHV1TGRrMnM?oc=5) — 연합뉴스TV · 12/11 13:45
-- [[건강포커스] "욕실에 묻힌 추적용 바이러스, 24시간내 집안 곳곳 퍼져"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PTEtKb21mVFVuSXFIcWg4OVZBVmxJcnhxOGNJTWZEeHFSZEdLcDBYNkZnTF9zOXl2bnkwTDNyOXFORXRIU3V0OUxrUVJ5dzA0M2VfeXozSmtGMkXSAWBBVV95cUxQeTl6N0F4TmZ4eHl4dW82SEZab1ZqcHV6eFlRNWRXZXlrbEVYcmtibHhtRzBNaEVEbDE4ZEJwMk94M3RvQXg0bEhDRU5KOHRrbHoyY2poeWx4Q2trUEFHU0M?oc=5) — 연합뉴스 · 12/11 10:42
+- [강릉시, 겨울철 노로바이러스 감염 주의 당부](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4teGJBUlFsa2FNZ2lzMGNhM2FhcExxRzlvaE9JNkg2ci1jd3FDZGlXUGZkRUNVYVRBNkpWc1FvQjB3eXQ0OHd4SjlHdlE0bXdVTG9Kb2o5QlZ5ZkE?oc=5) — 강원일보 · 12/13 10:46
+- [욕실 바이러스, 하루면 집 안 전체로!](https://news.google.com/rss/articles/CBMiakFVX3lxTFAyeTNLSzVjYU9jVVgxeGVwTS1GSGdGZzNOWFhEVmVkUlJuR2kxdnJnZkREb1lrZTNFWmpNZE1hcks4SnZmb21zck9STFRMNDhKbE5vY3RKX2ZaVEZfUnhsMk5EWEtEcU1Db2fSAW5BVV95cUxOQm0wWlNPMjF5NmZ4b3hGS2tIaXkyV0NWUTh1UXVWTks4MFkzVkJkajZmTmJ2ZFFVTGdfY0ticC1TSktLekphR2d6b05qRTlZSFJWQzNjZlhDVUFRRWtfTU5saTIwemhYN0prYWQ2QQ?oc=5) — 마음건강 길 · 12/13 09:51
+- [캘리포니아주 독감 조기 확산…벌써 393명 사망](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QQlNrN1NrWVotd2JtR2hrU0ZuTHpKYWo0ck5IbldfVThZNWdJWFdrR2dCT3ZUWHJHV293bGhNTWo5NHZIcmUxR1JfVkdCSldabFYyOGxUdnJSaEZDZW9IaA?oc=5) — 헤럴드경제 미주판 · 12/12 21:42
 
 ## 코로나 (3건)
-- [공주의료원, 급성감염병 대비·대응 유공 충남도지사 표창 수상](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBObkFQU3J1WmdXcHpud0NzR3AtWGQ5S2swVXRycEZhS1pFd0pybHFMM3MwQzZHT1hrLTJBS0RRUnhXb3dBQml2aGtFR3lxQXpXN0dhMURvanRCNDd2bks1OERjRXpmT1hE?oc=5) — 뉴스밴드 · 12/11 17:07
-- [“자립 성공해 이웃 도와요” 제주신화월드 장애인 직원 나눔 ‘훈훈’](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1zSURreWNzNXlkdzRzQ09RNEQwQ3NlNmpRTmt2SXh2d0NpZDlaa3ZfVlczMEt3WERuYlQtNnR1bFdWaWJEVUE?oc=5) — 매일경제 · 12/11 15:20
-- [셀트릭스, 반려동물 바이러스 변이 추적해 PCR 진단 체계 고도화](https://news.google.com/rss/articles/CBMiakFVX3lxTE5YZi1pSmZhOTBEYmJ1MGlXbWEyZTdqXzNoZkViYlAxcm1zZHdza3ZVbVpGa2RDTmRHaDVIcjE2R0pwWERiZzdXdlA1VjhDcTFlWktWT0Iyd3ZtQmdsTlplNHl6U0tZYndnNFE?oc=5) — 더스탁(The Stock) · 12/11 14:33
+- [겨울철 독감·코로나 유행인데 어르신 맞을 백신 없어 발동동](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTWJPQmxHNUpXdmt0SDZ1eG94WWkwVDBDMlVOX3ZGWkhEeWtRcXhUczFuYXRfQWQ5OHZPTlhtNVlGU0hiRlV2UV9ibkNuS2lJaWFWb0w5S0xRN0xROHZtd3BhSFZjVzVOcTRmZXI2SQ?oc=5) — 기호일보 · 12/13 18:18
+- [24개국 뚫은 고변이 코로나 ‘페리조브(PJ.2.1)’ 국내서도 첫 확인…올 겨울 대유행할까?](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeXc3VUhwY1h6bkRwS3hqTTIwdUY0ZDhhaUhMUVgyRjlfOWR0N1NTc1FCUTRCVzc5ZWFPNHJNUFBybVdTeVAyTVRaNnB4ZVV3OXRzNjhhal9lR25SLVVpWFVpeGI0UjJDZkhLcWtfNnd4TWJBRXVNSkpoSng0WkRsQmRRTQ?oc=5) — 서울신문 · 12/13 11:39
+- [12월 첫 주 독감 입원환자 7년 만에 '최다'…65세 이상이 68.4%](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZZGh4U0NDOGdlNERKb3AwTDJKVkR3Slk2QmpJR1R1UDU1X0lxMGY1LVlaMkc5bGRjd0JVUm9UdTU0TXJRTXNBQ1N1aTdmcmVzZ1VQNA?oc=5) — DongA Science · 12/13 10:52
 
 ## 진단키트 (3건)
-- [식약처, 체외진단의료기기 허가자료 인정범위 확대ㆍ신속심사 근거 마련 外](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81VC1oa2RLbFhjdkRtSGtwcU1IbkYwdDZZNDctdTZsbVBwUGV2SWxQWnM5YUxZTUpxU3VFYzU3bnFnUjBGZUNQcjVLaWU4MTE1SFFlUDNQMzFIQmlyYklLQWJvdUpTN2s?oc=5) — 의약뉴스 · 12/11 19:06
-- [에스디바이오센서 예금 1235억 묶은 '검체 케이스' 특허…대법원은 상고 기각](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rQzRSM19hVlc1aEVJM2F0eUdqakp5cHE3VEk2NXZ6bVhRMmpvVmVwbklkeWx2ZGZPMXlGMVNPcHlzNDBJUzdpbWJMcEdMeHBwb0NhMUlzbmRrRUdqRm1yd3RvbWJBYU11?oc=5) — 녹색경제신문 · 12/11 17:16
-- [[특징주] 세니젠, 현대바이오와 글로벌 감염병 진단·치료 협력 소식에 10%대 강세](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR1pac0ROZVVhT3VGX1lGTkl5Z3phQjZQRW05Yy1EVzZVbUZMOUtVYXFZbm9UWEYtUm5mWFpROG1LMkZLcEE0dkdvOG9XbUszaHF5bmFzQ3pyRjgtX3FSMGhYVDdBRVRDdHp4Tw?oc=5) — 와이드경제 · 12/11 14:52
+- [성동구, 동물보호센터 5곳에 구충제·질병 진단키트 지원](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BTlhtcU1xN3IyRm1LTHZtZEJNVDJkQ0lBdmdYZ1Y4b1RpWENyTnBDaWZFWlgxcWhwMnMtM0dKVlZkWC16UDF1X184VHFWaFpYZENoVHc3dy15UExuMDNPdNIBeEFVX3lxTE9JSnl2V19tRWFGUFQ1eER3ZUJndWpZZU9vdVQ0U055YUY1R3k5SFhMbm1Kc1Z6YU5WTWhCWE1fcVYxbjc3NHFKVlpCano1WWJyZXdHQXdBal9KQzEwblE2MUUwRURoMURRUjcwVkhNajI5VGRNMHZTTA?oc=5) — 뉴시스 · 12/13 16:15
+- [성동구, 유기동물 질병 예방에 기업 두 곳과 맞손](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBVFNFSElRYjZXMHhoS2tUSDgtTHJUVVZUZkpUMnhZSTE3NUg1QTc1TE5TTnJZMG9UeVR3LVlDd3NacHdMSWVySUR0LWNQdkZrUzhDekVLRm5zRW9YeXdoVWxobjhhTlgwQkVUd1pB?oc=5) — 미디어인뉴스 · 12/13 15:05
+- ['김부장' 대박에 웃을 줄 알았는데…'100억대 주식 거래' 의혹 터진 제작사 회장](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GTE5HdlpVd3dUYndFNlcyRk4xbVM1ODNkU1pPTzFLMVc4UVZFSnZuVnp2VUs2bzJXa1VfWmg2ZEozRnl1aXZGLUlHbzdfTFZKTjRBN1U3WGdQTFBrWjczeg?oc=5) — 아시아경제 · 12/13 09:41
 
-## 지카바이러스 (3건)
-- [경북도, 모기 채집량 56.6% 감소 및 모기 매개 바이러스 6종·SFTS 미검출](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oVEV6QTFVSzZBZVNSYWNuOXRWNzNPUERBWVJ1S2JnaERWeHhfV24zQkUyWGZITzZTME0xWDBFWDltVjdoN0JoWWlpZ0NBMUxSLUhFVVF2Q25ScDZ1QUNsLVVrVlBOdw?oc=5) — 데일리대구경북뉴스 · 12/11 10:29
-- [폭염 영향에 경북 모기 채집량 56.6% 급감…감염병 바이러스 불검출](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYS2lJUTlWN1hMVEJDdi1IbnU2LVo4dUFSMHpkTkxHdWk5bXB1b1VxU1pvcFdISGk5MHowWFBxeXZEVkdMRm9MeWpIb0l5V3YtVzNPQmNHWUNFTzl2dTRfQmdSeDd5ajQ?oc=5) — Dosya Haber · 12/10 21:52
-- [경북보건환경연구원, 올해 모기 채집량 56.6% 감소…일본뇌염·SFTS 바이러스 불검출](https://news.google.com/rss/articles/CBMia0FVX3lxTE5sZHUzT214MWN2emZ3R0dpcTliT0JtcGdSaGFJVF95clhWd1pXUFZJaEpUNFU5RWFWRElaZFVVbnhhNll6bmxieS1KWVY3dXhQakJ2LWN0c0pzUFZZWE1aeU1BQXh4QmV1VzVJ?oc=5) — 미디어디펜스 · 12/10 18:42
+## 지카바이러스 (1건)
+- [말라리아 검사 음성인데 열난 이유…세네갈서 뎅기·지카·치쿤구니야 확인](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPejFFcl9qMG9mLWQ0MTlBTURtZHlnMVBpbnNkYUpiMGtQZUt2V1NPc1h2R21SbzY5VThsTF82Q0VIUjNOYm1TMXBmLS1NZFJ6WFU1MlBlQTVDWmw3OVQydUZTUnFyaDJtOEtUcQ?oc=5) — 메디컬투데이 · 12/12 17:41
 
 ## 엠폭스 (1건)
-- [화장실 바이러스, 24시간만에 침실·주방으로 퍼진다](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sYU9OODF3WC1BQWQ4MDNhWVZlR3pZTjVab0o0R2FSRWN6UWluTndrSEFoQ0pwR0I1UlpiTVFNYWlyWmkyakJPUllNLXdhZXhoaUpVaw?oc=5) — DongA Science · 12/11 15:45
+- [파라과이 엠폭스(원숭이두창) 누적 확진자 55명 돌파… 2022년 역대 기록 넘어서며 ‘비상’ : 남미동아뉴스 ; Paraguay Times](https://news.google.com/rss/articles/CBMiWkFVX3lxTE52Mm1VdGJ6bmpMSF9qOWJhWnpyVnlyLXJJU25DeTJkRDZMRkdGVl9RSkMwUkhzeUpzbVRwXzdZTV84NF9zTUtoQkllM0ZSM09kMGJkdlhVaEpCdw?oc=5) — 뉴스케이 · 12/12 13:52
 
 ## 감염병 (3건)
-- [연수구, 검역·감염병 대응 유공 질병관리청장 표창 수상](https://news.google.com/rss/articles/CBMibkFVX3lxTE5BNmdsZS11NUFxQ1REdVRnSFk1TzEzd3VaY01TMjNMVDZJeUx1bC1wX3dVSWRxbEpYOTAybVRNZmZTS2lNX2JzeDNiTGNPUFpyZGVhaTYwX3FFbXhwT2plaEItU3Q0VVlfNEhnQ0pR?oc=5) — 국제뉴스 · 12/11 23:17
-- [감염병 예방·대응 역량 강화](https://news.google.com/rss/articles/CBMia0FVX3lxTE92QV9qM1lycUZKcnV4U0VXMlZfZWhSU2lOQ1ctQlJlU3BDdjJpaV9YeEZoYVBMQVVLMmtvSzZTSE54ajVabXhrZEYtYjNiaGhkRmpoYldkZlJpUHJLSjBaamstWmpwcnVXOTI0?oc=5) — 충청메시지 · 12/11 23:09
-- [길리어드 코리아, 질병관리청과 감염병 예방·관리 업무협약](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lWkhldC1uM3RWRFhhWTl4U2ZXVGE2anRhNGZoTUc3WFYwXzExX0lkMDVndnBqdFp3LUhkZEZTWkNYT3pEVmFNNmV0b3Z4UDV4ZDZ3Qk5IRQ?oc=5) — MEDI:GATE NEWS · 12/11 21:56
+- [고등학교 3학년 학생 올바른 감염병 예방 인식 높이다!](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oTWdZRlFSb2tHcmtJY2pWcS1ValhzRTBEMy15ZTlUblRscElmT3dCcm5ISV8wRlRCbkk3QjFaSHRaVDJleWpOS2NYQy1RRVB0ZTk1VW1TQ09BMWp6RXQ0ajNwVmNXQQ?oc=5) — 데일리대구경북뉴스 · 12/13 17:29
+- [연수구, 검역 및 감염병 대응 유공 질병관리청장 표창 수상](https://news.google.com/rss/articles/CBMibkFVX3lxTE45ZXdMRWdrU1ZjV2J4QlJnYnEyaENSX1dmSGozTFd2ZGdTRGtaS3BoX282MWNPZ0Ryc2FEc0xhVkxoRUpnazV3dUVJLUp5QmF4Y3otemF6cTY5YTJzLXk5cGdNRDhnS2M4aXlGUll3?oc=5) — 전국매일신문 · 12/13 16:31
+- [단양군 보건의료원, 충북 결핵 관리 평가 기관·개인 동시 수상](https://news.google.com/rss/articles/CBMibEFVX3lxTE9Bb2ZXMUplSUd3ZXVwVW01bzhlVEZkSC15bWNnOE1IdDNMV0swYV9HZlluSFg5QnNpR3lFTUEtOGRwbC12ckVUcWpZdW5kRy0tUEhvSEhHRzZjVVE4TTh2TWQwd2oydTlaQ1R4eA?oc=5) — 충청도민일보 · 12/13 13:49
 
 최근 30시간 구글 뉴스 검색 결과입니다. 투자 권유가 아닙니다.
