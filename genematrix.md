@@ -1,25 +1,25 @@
-# 진매트릭스 아침 소식 (2026-12-21 08:20)
+# 진매트릭스 아침 소식 (2026-12-22 08:20)
 
-**주가:** 12/21 종가 1,365원 ▲13 (0.96%)  
+**주가:** 12/22 종가 1,368원 0 (0.00%)  
 [네이버 증권에서 보기](https://m.stock.naver.com/domestic/stock/109820/total)
 
-## 진매트릭스 소식 (0건)
-- 최근 기사 없음
+## 진매트릭스 소식 (1건)
+- [이비엔(EBN)뉴스센터](https://news.google.com/rss/articles/CBMidEFVX3lxTE0zRGtranA5UTR1OTdUWkgxd0VqVjFqOURkMlFxQzA2QTFVLXRmQzNoWGNSLVUzb01vby1FU1YySkYtbHp2Mk1IeXpkemw2YjlGYXdSYnBqMlAzcldOeVB5N0RtcGpEdkhUZXdVR1JUcVowRHlR?oc=5) — www.ebn.co.kr · 12/21 07:05
 
 ## 바이러스 확산 (3건)
-- [KNN 모닝와이드](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCdFVrTWQxaGFwX2ZMZkNQWHZmU2lWbkxROGJ2ZXpUZjB4Z0E2SmtQd2ZuRUxUdXRvMGVKalk2VGowM29NYmtqMEZwc1djbzA?oc=5) — 부산경남대표방송 KNN 뉴스 · 12/21 07:55
-- [겨울철 노로바이러스 확산…대전 신고 환자 60% 급증](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YUEVvTnlWa01qenJXNGRUbVQwLTZVOVVOZHRhLTBSdjlVN1FwcE9ObElTUnRoUWkzTHZkVWhPUjJQRXoxY1ZBLVlfeHpJSTIyR0xCRW5nOUN2NDZ2V19ya2gyT210bzctQ1Y2ZE5XMNIBc0FVX3lxTE1GSlp4Z2k2dmRGcFRRZ0lzMm9qWmtTbFVkeGNrNTRNMnZRaTVtOGZ1NmFtNkVmRGZ1amFPUkUwajdBQ21RY3cxcDdfeXNjQzlRRnZNQ0dqeXllUlhtREVkemxBRVRHeFBaejhYejkzRkhxeGs?oc=5) — 대전일보 · 12/20 17:31
-- [콩고민주공화국, 에볼라 바이러스 누적 사망자 6700명 넘어](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUHlRQTRVa3FSaEU2c2cwbnNmQzhDQWNRWnp5NDBvSlM4dWF0WWtnQmpFTWYzMEpqc2hKY1ZrV1NCUUI2Qy1LRFZCekRiWE9iTXFyelZ4d2JBYnN4VkNrbC1pS0wtTTg5ZTRQQnJ6VDFLSF9xT3k5RnhYQkloTmJKXzY1S2lod09j?oc=5) — Vatican News · 12/20 12:17
+- [[WHY뉴스] 갑자기 해커 공격이 전세계적으로 일상화된 이유가 뭐지?](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FUW9xN0E2UV9Yd19teTJKQTZQdTB0eExoSG1lRVFyWW5iMWlXbDdId1NySWlVM2NlYy1BVHFaQTNrVVM5UHFRUkp1V2JNc2xQaG5kU2FmdmV3a1Z4a2VZ?oc=5) — 저스트 이코노믹스 · 12/22 04:51
+- [연말 노로바이러스 확산세…손 소독제만으론 부족, 예방법은?](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZMTBPdTR2MFptb1FwTEd1T0VZSnB6RGZFTUhKbV92dkpoUVJSMUFSRFFtMlZ0cUUzNDkxUVJuemp5bWhsMTJTem9xQncxMXZtWlRSWDNjaXJfM2JzR3N4V0JDb1A?oc=5) — 라디오코리아 · 12/22 02:42
+- [고흥 오리농장 조류인플루엔자 검출…이동중지·긴급 방역](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXcjJCbTJyZW1JbEVWcjltNmM2RUlWUWFEbWg4c202elQwdnloM1Y2b2paTGFqQzhxOW1zNVRFTFkzeV9SazJpLWJfYnhsWkpZdEJtaGk0YnkxNldpd3BXd3VxX09NdmJqVjdGODlnaF9Wc1ZhenfSAWZBVV95cUxOV2FCQ3BJS0R6WnNDVUR6UFpjSXF6TUF6YWlZWE5MMzU1alRxR1hIb3NxTGd4QXlPdGY2LUZoVWhDdzVQcE93YUpJcUNKZUZacS04S1NpQjhFS19vaGpYX0Y1cDNsTnc?oc=5) — 동아일보 · 12/21 21:20
 
 ## 코로나 (3건)
-- [자영업자들 “코로나 풀리나 싶더니… 다시 3苦”](https://news.google.com/rss/articles/CBMif0FVX3lxTFBHWGgyU1N0Sk9pNTVjNTY0ZFo3TnZXX2JsMmNKWUV6R3g1YkZiVTRhX1NLVDgtUlpoRGFCZ3NMNkNwZVV4R2Z4Y1lrWWllWU9nN0swY2tzeTVyZGluUGJleHJ2SHRKaXgyQTVWdG81VEd4RlUwYXlLQlU1SFh0SDA?oc=5) — 스카이데일리 · 12/20 20:43
-- [코로나 재유행 빨라지나…"가을 아닌 여름 가능성"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tM2tMNVdscXlUX0lpYUF0cGt5d1JONGh1T01lT1FsSUlkRjJXMTdUcnFnRmwtZ25HaW5jZjV4SUNnWkthOEtIc05Xd1hLZWdCazZIRQ?oc=5) — JTBC · 12/20 17:19
-- [지난주 40명 사망…태국, 코로나 확산세 계속](https://news.google.com/rss/articles/CBMie0FVX3lxTFBaT3NyQ1lwNjMyd2c1eVgwWFVZSGFVd1c1MS1CWHBfOHZJS1VTNzVRUzFwRTYyazRxeFNsRDA3by0tTlMzVGhFWXZ0MEFlQjNBSHFDT3pzS216Vm9IalpkNk11bllDMFRoWDRnTnNXRkZjcm5yQzdySlVQbw?oc=5) — JTBC · 12/20 15:35
+- ["매주 반찬 50만원어치 주문"…유재석이 평생 은인 된 사연](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ndTk3anFlME40Z1JlOU10SDJmZHNqYUpNMm9iRTd6Mk40Z3ExeFJ0dnNhdlZoT0tKSHl3WmFwX1E0MzBRanRnZVA4TUZOWUFSQjk2R05zUEd6UQ?oc=5) — 한국경제 · 12/22 08:36
+- [감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’](https://news.google.com/rss/articles/CBMidEFVX3lxTE9vbDB5YWdJMnJvaFRsRXhKWFhoemJHY1JMalkzenlGQlRULW0tMUR0ZldBd3BncGlxb2xZVXNRb2VKYnlETklQa0hRSUUxZG1ZMGFuZ3o4UU9KbmVJRTh3Xy1wOWVqMWhlMGJ4T0o2X3A2RlFs?oc=5) — 부산일보 · 12/22 07:00
+- [다음 팬데믹엔 국산 백신·치료제 100·200일 내 확보 목표](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVRVM2ekttbDhkczdfcGNVOUdTWnp1bEZfYlYxLVFBeDJBdTNOS3lEa1pYSlRfQWVJbUNYdzMzS2dwdkdxQmlNU1ItaVB2dzhPV05n?oc=5) — 데일리안 · 12/22 06:00
 
 ## 진단키트 (3건)
-- [한국AI컨버전스협회 최재용 회장, 'AI 에이전트로 시작하는 AX' 무료 줌 특강 연다](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NVHdSdnJLYnhCSjdJZWw4RE1XdEZ5bzVZeFpWMUNkTm9zZF85eHhHeUpjZFJidkNURl8tTWotNWt5dVl5Ymt6dTFlVFR5bXhjcm0tN0xrRGtTNjRHRVVTb2w4QUtVUlFCRFBkbg?oc=5) — 파이낸스투데이 · 12/21 09:06
-- [대웅제약이 베트남에 수출하는 코로나 항원검사 키트.](https://news.google.com/rss/articles/CBMihwZBVV95cUxPeHFqQm9BaWJSSElwZWFBem5GeFVNTkhvdHVjZ21TQW1WamlzTGtBNFNXdjhqbVJaWndSQk51TmJqZUs2TW1HNnViZTJrTlpyOHZMYXBtbUJZUGVuWWp0R3A4RG5DZEtLb2FxNnBJUTgtY0d5QVBKNUUxcHgyUzZtaWJuWU12cl9RRDE1OG13WjRITDZYTGpQeV9OLVlZMDdWaGlQM2dGcExGZUJzNnN0X2RqSEk5NktWb1FGVk84T0llNnZwbmNaeHZIbHo5b3F5QU03SFhQeGR6RktLWnpUTHM3b3JjMlRZbzZ2UUZ6aHBQcUU3V0h5d3o5aV80NHppMzVPa2ZkUGVYWlJJY2psdXhHODhEdGdLRTJsVmZQaU1wNGNqaFNFMlZNUGQzZEIwRy1vVV80ZVRfbmlwZnNpVm9kUjNjeWQ0Z21QdDRpODZtWGlFRG5pcVVFTVJBdFJLV0NxcGxxZ3dpaExKXzVnTmRKYldKR1Zna3puNlNlNk9lSmVheHU4R0xzdldjSFZFVkRTTnQzZWFVdnFEcEVqYzloYk9Md3h4eGtYLXU0YmU1eE1LbWpMSVRJeDVvUDNnc1RreGlETTdfNE9TNHZzVTZ2Mk9XLUgwVlNla0FEWjFqYTh2SVppN3kyQm5udXd0V290UUlNYTRjX3JLZ0xvcFlDN3lKV2pvaU1OZ3FGXzhjZ0E1Vkx2SnRpMXJRNXJDcHZfS0JUUGVKQV9qMFYtRWFSVUVLS0VYTTNNRFNvWHBaRlpHTko4VnpXNWx4VFZzdUkxRHpxWGNXYlhhUUVhQ3JYM21tTWZxUEctMzg1U3BXQmpwTGpxa183bGIxbERQVnNGY05mRXoxcnl2akZReHRwWkZYOWFnaldrT0plTUlrRDNHSjZReDBZTkxkUnVpdWFmQnJtNnhScWZkVklLTkh2Uk5tRU16U1JZekhRa29ET2M3QjV2TzhMb0ZiLXI4TFpDbUJaYnNma1BZMDRrR3ZUZ3U2ZzJwaVpac3lOMzR5MmFwdWgw?oc=5) — 전자신문 · 12/21 07:32
-- [폰 빌레브란트 인자 검사 시장 전망: 진단 확대와 자동화로 2035년까지 성장](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSlpSX0dUREVEZFB5ZnRqN0JCWXpnOXhobzJWZFZ1MXVGWFlMV2tsbWFfMkpOd3pvTjV3b2dpWTVaSHJYRlpjWW13enJEb192Zkt5UkhGbDNhakdtZFFReGRiMU1TOG9JUDN3YVk5eHFCWHZlM2tLYnZQek5HaWZEc2VERGFiUkVWNVBXSXlkZlZxOGZBdGtEMEs4X2htVWd3ZUlfTkFHSjJoWVRaNlJaMmVGRzhsRGJ6b0VtcGl4NFUwa1dkanI2eWRVdTFtMHg5b1JYaFY1WQ?oc=5) — IndexBox · 12/21 07:06
+- [임국진 프로티아 대표 “내년 수출 110개국으로 확대...전체 매출 80% 목표”](https://news.google.com/rss/articles/CBMigAFBVV95cUxPcTZfOUhsV0wtamNTenRQZmxnVlVLN1owUllmQUZiWk56emFtQ296ZF9kV1g4akl2RXFlWlp6WFdHVkltSXhNSlRXOTZydnhFcHluUUdJcUVZbk04ZGdTdl9kbEZEbzRVSkpkSm1GT1Q2Tm9ucFRsZUtRaXp3Z0dWeQ?oc=5) — 이데일리 · 12/22 08:31
+- [“미국 진단시장 판 갈린다”···EUA 종료로 엑세스바이오 등 ‘반전 예고’](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZEE1UHNZQlBiSVNiemxyams1WDlxZzVKMWdILXJCemRucTFaUHJtdHR1eGV3d2pyZ25TS3Z5b0R1dzZrT1RaM09CTzBWMXVyc1FwbndBMjFhYy1IM3BpajRHblNCTEc4T1YzM1R3?oc=5) — 팜이데일리 · 12/22 07:00
+- [ENHYPEN [MANIFESTO : DAY 1] 위버스샵 구매자 대상 오프라인 팬사인회 초청 이벤트](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xUGNSb3BvTGo2WkFueTVlUFJKXzhtOEhITDJfdDZsZ1F5LXhieVdzMERFbWI2SmN6X0wzN281UmdXVGoycWVTbzlrN3QxMEdm?oc=5) — Weverse · 12/22 02:17
 
 ## 지카바이러스 (0건)
 - 최근 기사 없음
@@ -29,8 +29,8 @@
 - [첫 확진자 상태 양호…"원숭이두창 의심신고 대부분 수두"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VZks2V1FCekVvQkxjVHJicDIzc1NhQWUwcTdiMHRZdWdtOGp0RHM4ejRQaFJQTzZwQXp1Uk9EYXNldFFCUmR5WTB3T3ZoWUVTUTZLaw?oc=5) — JTBC · 12/21 03:33
 
 ## 감염병 (3건)
-- [의정부시, 감염병 대응체계 강화를 위한 실무자 간담회 개최](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0bWlZN21wUnRJWWYzVmNnUC00empfallRaWtzTFhpSlJuazF3UDR4b2NsYUQ2R3ZKWnFTcGQ5azRGOGlEZkdNYmJ6NlJKZkRmdEdkYlF3LUlCbEg5eXcxRmVvX1BZai14?oc=5) — 경기시사투데이 · 12/21 11:05
-- [“감염병 예방이 최선!” 강남구, 강남세브란스병원서 홍보 캠페인…내년에도 수시 진행](https://news.google.com/rss/articles/CBMidEFVX3lxTFA5QllHel84RDdiSVVjQWxMNkh0YW41M0NNbFhJQXRpT3hoSjdQTXIyaUpSMURoUXc0Ry1MTUc0NXprODRuN212UjRSZmwwX1dJclNkOXJ2WVB0dHAwd3RCZWxtUTk2ODgxRm0xZ082YXdSSF80?oc=5) — 아시아뉴스통신 · 12/21 10:37
-- [전북대 G-램프사업단, 日 홋카이도대와 백신·감염병 공동연구 추진](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrMGsxZV93Nm40Tm9LeHBSRmdnTzNvYnE0cmJsenNySWhsUm1HTnJDYjFwS1JYOV9MRFYzalo2ektmSUs0b3NwSXFOU01ZemtBcURscHFFWDZhRVNWTURuZVlZN3RsX05W?oc=5) — 투데이안 · 12/21 10:32
+- [화성특례시, 연말 해외여행객에 메르스 등 호흡기 감염병 주의 당부](https://news.google.com/rss/articles/CBMib0FVX3lxTE5HSWp3SUs1TGFjaUhHVUZkNjAybTV0QWtWRWc3LWM0Z3FOOU1ubHZ0aHFPX0RFV0FJUGNnS0R6cW9KSnkyMDR4UzBDbkxtdFNBMDgzeTVFTUxIbjQxS0x5ZHhMX0JZNUYwaVA1Ymh3VQ?oc=5) — 뉴스파노라마 · 12/22 08:35
+- [백신·치료제 국산화에서 신속개발·상용화로 정책 전환](https://news.google.com/rss/articles/CBMia0FVX3lxTE9HN1hSSDFMLU5kbGR2OFBQbzFxNk1sbk9tdTlmVm0zRXVNQnc1WmRpcmJ3UFdaa2pUcFpha19CVFd1TnhGbXVqalNtTWdtQWlLaHdCV1NhcVQwdzJkOTB1anBSVWpLM0VVWUE4?oc=5) — 히트뉴스 · 12/22 08:28
+- [질병관리청, 제4차 국가 감염병 위기대응 기술개발 추진전략(2027~2031) 수립](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wNFNXeks0SUtKcklPSllJQ0Z2SHVPTmRDVjNTSVlTUWdUUmhTUTJORW9PX2UwaGlhMzlRWHJ3akJSWFN3QnU4bXB6YlR2NmVLSVZBZnZGaUU4Z2p3T2pZ?oc=5) — 누리일보 · 12/22 08:10
 
 최근 30시간 구글 뉴스 검색 결과입니다. 투자 권유가 아닙니다.
