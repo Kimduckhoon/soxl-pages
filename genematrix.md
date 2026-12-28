@@ -1,35 +1,35 @@
-# 진매트릭스 아침 소식 (2026-12-27 08:20)
+# 진매트릭스 아침 소식 (2026-12-28 08:20)
 
-**주가:** 12/24 종가 1,367원 ▼3 (-0.22%)  
+**주가:** 12/28 종가 1,340원 ▲10 (0.75%)  
 [네이버 증권에서 보기](https://m.stock.naver.com/domestic/stock/109820/total)
 
-## 진매트릭스 소식 (0건)
-- 최근 기사 없음
+## 진매트릭스 소식 (1건)
+- [“또 시작됐다” 겨울 감염병 공포에... 리가켐바이오·SK바이오사이언스 줄줄이 들썩](https://news.google.com/rss/articles/CBMic0FVX3lxTE5JeFNHOTE2WmktQTFmSHJ5cHdkbDJjY3FEUzVtWDBqLTNkektDc2wtX1VxaWVCZDRYQVQ2bkV5dnloNWZ3ekVhYlhka0hnajQ2QU5XT1BLYkpGSXBITkppSmtfNlozOGNlMGUwdHBac2hiY1HSAXdBVV95cUxNR1pzelNBRzVsUXdjeXlZNkdVRDVtWk1xNGN6aUZFWFNMZkVGbFpFWktzNGM4QmpRb0Uxa0otT0kwQnhaS000RUNFX09mdnRpd3hUR0ZlVFMyT3RjNjdvaG4xMmFZNjgxeVhpbkxBdXgxam90X2JxNA?oc=5) — 핀포인트뉴스 · 12/28 10:28
 
 ## 바이러스 확산 (3건)
+- [독감 유행·노로바이러스 확산… 고양시, 겨울철 감염병 대응 강화](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xVGN5aG56bWtLNmk1VmFMNko1c3ppRHgzQXRyM19wdWZYQVJENkxUZ1hxTm9MMDJIMjFtWEcyT29wY2YzM29oY21vYWgxS2dXMWI3Nzd3ZjhvMms?oc=5) — 경기일보 · 12/27 15:00
+- [노로바이러스 7주째 증가…‘사람 간 전파’의 경고 - https://www.seoulilbo.co.kr/](https://news.google.com/rss/articles/CBMibkFVX3lxTFBRY1g5eHRlcUltRTZuSXhrZllFZElNenI1YlVmdU8takZpcFB4Y1F0YTQ0a2dhOEVCd1I4cEJ6eFVxd3M2eHJqZmZmc2lCT3Z6SVp2RElLcmg2Tzl2NUNxMDhVRVlkRXh3NkFGN0Jn?oc=5) — https://www.seoulilbo.co.kr/ · 12/27 13:10
 - [한국과 호주는 전염병 증가 위험에 대비해 경계 태세를 강화하고 있습니다.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnJJYlBWUGcxMnFfbk05UmE4QUgwYWMyNTZseDA3VWJxMGtHZGRQR3NyT1BqVlBhb3ZES0JNR1Q2SHVZTHEzWUpOMV9DX0tocVpNYTZOS2RqUXRNNVVSdURzQ082YU1HODg3ME1wLWJvMHU3QVVPX25JcnQzREhObU16MkIxMG0zUm81X1h0WFdEak5BNkE?oc=5) — Vietnam.vn · 12/27 08:39
-- [민주콩고 에볼라 사망자 7천명 돌파…신규 감염 90% 분쟁지 집중](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1acFN4aDNkM3djbU94WE5iS0Z3cVVtcmFMNDQtZGwyRlRDcGRPSW1LQk8yNTV4ODJPR3hna0UtWU1BSlowWlpQZFFrWFN5d3dRTTdqb2xzVTh5ckZMdjBMaHVpM3p1QWM?oc=5) — Dosya Haber · 12/26 23:40
-- [콩고민주공화국 에볼라 사망자 7천 명 넘어…무력 충돌로 방역 차질](https://news.google.com/rss/articles/CBMiUEFVX3lxTE40TnJjcllueTdNaXU4TFNEeWVSWnZ6WTltRU1nd3BHd0VZNUhqRWtjaGFDTFlHajlLdEd3eVlCY1pCTm9udVpJcng0cjVIa1NM0gFTQVVfeXFMUHJ4NnF4ZlNmVGJ3akFpMWlKQ2s3MU9zRVFEX3VyWGZuTXFnQWpQc3pHQW4zcGxrOHVEbExFdlFzcGVDTk1OdUpqcl9PQlFaWlctSFE?oc=5) — VOA 한국어 홈페이지 · 12/26 23:31
 
 ## 코로나 (3건)
-- [한국은 노로바이러스 확산에 대해 경고했고, 호주는 코로나19 재확산을 보고했습니다.](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdXhiM00xZ3YyQVRIZE80eTN1Vkt4cWRUVC04ckdYbE5kV0NMR3dOU3hudzRSX3J0QVRuakNNNU1tNHlHNjcyMUtaYkpQMVhhbVJDeUk5b19fS1QxQ0dhN1hRWERsQVhKSy1TeTl2NzVQS2xYTUh2cV8wWUs3SktDTWU5cmYwc3hGV3ZNOFNiSUtTdEZuSXdOOUdmSmRIR1NEREJZYXNR?oc=5) — Vietnam.vn · 12/26 17:30
-- [중국에서 발생한 메르스 코로나바이러스 감염 사례 3건: 국경을 넘나드는 질병 감시에 대한 새로운 과제.](https://news.google.com/rss/articles/CBMirgFBVV95cUxORDlieEJPUTlQb3ZSZGNrVVdjY0lpUnROak1uMHRpWnNaOV9FSk9fLUdOU0xiSlE4anA2NUxhS2cweFFGQ1dNeEE4QlVXSzdCQTk4dGozQklNckdRME1rVzdvVWh5Y3VlOE05eGxfU25zUkJwOWdsTDFoaHhwVkFBYmhMNURXdG40Y0dCbjVfVFoxZkhEVUt4dTVtYTJqaW1SenZPRFV1LU43UFF2NGc?oc=5) — Vietnam.vn · 12/26 15:57
-- [의사들은 메르스 코로나바이러스가 베트남에 유입될 위험이 있다고 경고했습니다.](https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmlXNXRlUlVSZlhHclJKUlBHQ0VHZ1pYeDFNcjBWeUh4a2V1M0VXN0F2VFpfWjR4SGd0Q0pDQ0k5Xzc4SGRtSDVGUmVOTzFVODQwZEUyS1JCNUpvUTVNN1pkZ3RMYldOY2R6aEx2VXdVdVo0WkRFVXJuREdHUUw1LWRR?oc=5) — Vietnam.vn · 12/26 12:30
+- [연말 전염병 대응.](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHU0NXekZpdnhsbFVFanJuMnJ3cjEyWHl2RW1ZM1NGVnI2TFVrM21QcGNScS1qWWduNW9YYU5obnJ4Zi1oSDU3Y1VPam1ScGp6WFRYSFRFRTJWMjFOYmgwVWhR?oc=5) — Vietnam.vn · 12/28 11:31
+- [남원시, 겨울철 코로나19 확산 대비 고위험군 예방접종 독려](https://news.google.com/rss/articles/CBMiakFVX3lxTFBXam02OXJoS0RJQ3F4eXpSYVJaU291SUhGVnM0WkFaRk5QMTh4aEVzS0ZEU1R0STVPdU1YUmkteHFhQks2MVRWRENzYW5UMjB5SGVSVFZ5Mnd4V1NFX2lWTVk2TFVVLVRDeEE?oc=5) — 전북제일신문 · 12/28 10:35
+- [[해외 통신원 리포트-중국]유행 따라 출렁이는 中 독감 치료제 시장 제네릭에서 단회 투여 신약·항체로 판 바뀐다](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TV1dPdF9CdDdSMlVJdGIzRGo2c1hDX05rS1VtZTNPWW5OYkhoamw2LTNady1Yb09GMHJtNW9KRTFONFpOUk5HazVDeG1IVDdPT0R4WUlYakxYZw?oc=5) — 한국경제 · 12/28 08:44
 
 ## 진단키트 (3건)
-- [분산형 검사 확산에 힘입어 2035년까지 성장하는 분자 신속 진단 키트 시장](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVnlWajFGb3JtVWlkZnJWUzZhUkk5REYwVVdDT0FmRV90alJxSnEzR1dHcDdrb0d1NVhyM2xsTExNbXRnT2F5Tjl1OGtZTDN4RFJ4eGNQaEQzdnlxR2dRZFU3Qi0zOUFhOENUdi1zbjhzRFhCTGdMcklHWEJqOGF4UVBGcXVEYmRIcF9ERnMzT0RxMURxNVpxV2ZXSkVVTmtBYXJhSVpzWWdhZkdWVlpPalNLYUtQeVkwUGtnd2N5ZVFfRXkxNy1DTndB?oc=5) — IndexBox · 12/26 22:21
-- [선별검사 수요 이어져 B형 간염 혈청학 검사 키트 시장 2035년까지 성장 전망](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdEFLVmVaZnVDb0ltNlJBWTJQNjBjQnhmY3VLQW84M1pLWTRzaDd5MHNpZmo2ZlVoNTdndTUycVBZQTNhV1g5ZDV0QVI4WUZaTjlockpnTUxQWW53d19ScGR4OFFRLTZHbGRWVzd2TlU1cGlBZERENEN0dDVPQTdLY2lPODl4WlkwOU9tdjVtZW53aHU0Y0lOVjktZ0hRYk12eC12QTdPQ2FUQkFWbzFiMnBuTy1iV1pLSDU5QzdzZjA3SnIzaV83WnRJSTFVNmE2SHZj?oc=5) — IndexBox · 12/26 16:16
-- [피부암 검진 확대·멸균 일회용 제품 도입으로 피부과 펀치 생검 키트 시장 2035년까지 성장](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWFhaOFNOQlVrXzdwT01MSk1iR25NaVQtVUxnUlFGc2kxMjlpLURtbzU5aDBZd1FfXzhNZ1h2ZTZjb0Ewblg0dmFoQUhWWS1NaGt0SE9FMk5jNzRrMlRwb3J5MDl6TjQ4cTBJRVA4NVotQWZsaUFBM3M0eHNQMHBKVk02NklCbC12a0ZrZlhmMGMzTTAycWxqWWlzRG1IRUxFYXI3SExKalUyQ1dyNkpqdWRfUEUtMG10clhhVzhfQmdCcnRiRTM5NGdR?oc=5) — IndexBox · 12/26 16:11
+- [스위트앤데이터, 러퓸 성수 팝업서 뇌파·동물 형상화 ‘AI 마음의 방’ 운영](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSkw0dC1fUXhKSHA0VEFZSE1Mb3hLVEoxUmxDemF4akMxb3JDWC1SdW5LOG9tUUwzOWdWMlpyLXZzeEpPNkJ3R0swOGUzSGZTUFJzZVVQdHJvTzhPSW9MalF4TjMtR3B1TDVId09TNmRfaGNMSy1KQ3dTTldGWW9WX2d4YVhzM2t0Q0hnNQ?oc=5) — 야호펫 · 12/28 11:26
+- [팍스젠바이오, BSI로부터 유럽 IVDR 품질경영시스템 인증 획득](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jUlRMRVBreWFhOHpheHJGem40bDljTnFxV0F2YkRLUXRJTi1nMkplMVZBVWZFcDZqS3U1Rkkwa3AwU3E5NGhUcUlLblBvSE1pc0N0VG1RRXE4R3U3UTB6dnh3NTA?oc=5) — 메디포뉴스 · 12/28 11:08
+- [반려동물 일기 앱 ‘PetPet: Pet Journal’ 한국어 지원… 1.0.11 업데이트 공개](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTk1mMDZNT0ltSUcweFdmZ0VjUWdRNVZ4bkltYThIc2g2aldyYzRjZVJ5bF9uQU9zcElDdm1ISjBuRWloMzE5RTNEZ1ZMb0Z2bWF6LUk1aV9ubklHd0tyS01HUUJFR2hMTng1Q1hSTU5CNVJ4T0hRZlRzcGc5UzN2d1BEakpYdFJqa1Rv?oc=5) — 야호펫 · 12/28 10:58
 
-## 지카바이러스 (0건)
-- 최근 기사 없음
+## 지카바이러스 (1건)
+- [현대바이오, 내년 1Q 뎅기열 임상 중간분석 전망…항바이러스 윤곽](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtYVJFN1hiekhYVEVaMGRQY1E1LVAtVGVoS2dCLVQ1dEZOb0tDNXdWMmU0dFFnYk43TjNsVVZRN2RWMjAxNHBvZ01UcE9Rb2tjNlNIaDFOTkhSb3hpSS1iTmZqdk83UQ?oc=5) — PRESS9 · 12/28 11:02
 
 ## 엠폭스 (0건)
 - 최근 기사 없음
 
 ## 감염병 (3건)
-- ['메탄 저감 벼' 개발 류충민 생명연 센터장, 정부 최초 도입 '국가과학기술자' 선정](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NZTRnVFNoRGlVOTJYV3NMSkMxWE9wdW91WkZ5bjFjaEY1VjhQdGVEQTdhYWNVYk5KMFFQdEdmZnBVTGp5R2NHaGZfV3l0UQ?oc=5) — 전자신문 · 12/27 10:48
-- [경기도, AI 부동산 권리분석 ‘전세+월세·매매도’](https://news.google.com/rss/articles/CBMibkFVX3lxTE5QUlVhLUl5SUxRMUE2dXI0R1FCQmM1S2E4Q1BfaE5fMVdKMThfUTBrQ2UtdlFDS0Z1WnlzWm0yTlJ0VkhzbEo1amtwVnozOG5FVTFBLWtoZ2loampCdzlLc1Voa1NZZ2JvVXZtV1NB?oc=5) — 아시아투데이 · 12/27 10:46
-- [인천공항 검역소, 뎅기열 예방관리 우수기관 선정…해외여행객 감염 예방 중요](https://news.google.com/rss/articles/CBMibEFVX3lxTFB1WVppVTdRTkppVkRtVWhQdGMtSHk0ZzlRd3BGNDlKWHlqMEtSNmhtdFpNUzdMcHZFMVFiS0hlU1VtZUU4QmZvenRsZUNTYVNJaEphZmdTcEI4Z0FfRzFXMG9BLU43TVhic0NRWQ?oc=5) — 영종뉴스 · 12/27 09:39
+- [트리니티항공, 객실승무원 5명 명예검역관 위촉…기내 감염병 대응 강화](https://news.google.com/rss/articles/CBMiekFVX3lxTE9LYXo5NmU3WHRpeHFMZm55b1czMkRfRDhWTnNtTllhN3hTQmdzMUcxVzVUNlRXUEpFaHV2TFhvb1BzREl5WXYzWnQ2Vy1rbDlicmNab1ZpRGgwcnZNQl9aWV9zZUdrYXhrWE41M21Dck03UEJPOGpodlFn?oc=5) — 로이슈 · 12/28 11:45
+- [함평군, 감염병 예방관리사업 우수 기관 선정](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xWUsyR0t0aVBBa0hqSkctUVp4VzlmMHBzM1ZrYjBqalJxRVhfRW1LN2swS1dkUXhyTW14ejJmcFpnRVZjaTI2Nno5MG5VNWE3Ni1sTTYxcEJOd2lPY1pn?oc=5) — 더팩트 · 12/28 11:33
+- [대전성모병원, 의료감염병 관리사업 ‘우수 병원’](https://news.google.com/rss/articles/CBMic0FVX3lxTE9RVzNpcFRwNFlsaENWcFRibU02eWJQbF9teUJKTTNEcUZVWGxzRUsyQkVydXJUc3hBTHlzaWFWeTBqM19ROW9QNWFIVnVPbFI2SG5fVnFMeUNDMEZZTUlvcHFCVDB4Tk14SlROVmt1bnNJdzg?oc=5) — 충남일보 · 12/28 11:20
 
 최근 30시간 구글 뉴스 검색 결과입니다. 투자 권유가 아닙니다.
