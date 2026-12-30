@@ -1,37 +1,38 @@
-# 진매트릭스 아침 소식 (2026-12-30 08:20)
+# 진매트릭스 아침 소식 (2026-12-31 08:20)
 
-**주가:** 12/30 종가 1,337원 0 (0.00%)  
+**주가:** 12/30 종가 1,354원 ▲17 (1.27%)  
 [네이버 증권에서 보기](https://m.stock.naver.com/domestic/stock/109820/total)
 
-## 진매트릭스 소식 (2건)
-- [잊힌 줄 알았던 코로나19株의 귀환… 펩트론 두 자릿수 뜀박질](https://news.google.com/rss/articles/CBMic0FVX3lxTE5jOFFJSmh5S3ptWDJidEVxajdPQlZkTm5sRW5aOF9CeXVGYTJ2aDdtLTVUYm8tVFFLYUk3aEF0a09WX1FqUW5OeGZRaFd0TkV5bWRYVkJJV29qNGQ2akpNQk9KZXJ0alFFSFFpZzFnVlFvU00?oc=5) — 핀포인트뉴스 · 12/29 13:19
-- [바이오니아 17% 폭등… 연말 생물공학株에 매수세 몰리는 이유](https://news.google.com/rss/articles/CBMic0FVX3lxTE9UY1VkZVhFTDl1NjRvUW9vQzk3RmgxbkMyR2pZeXNCc0YtTUxfcEpFRTZsTld1akF2WHZ3blpnLWFna1Q4TGN4aUg1d0dzLUNTYXl6RlFYWFZzZHFrRDlscm4tc1FJMTlxWEtXOHMtX0M4VzA?oc=5) — 핀포인트뉴스 · 12/29 09:09
+## 진매트릭스 소식 (4건)
+- [소마젠·씨젠만의 강세 아니다…분자진단株로 번지는 뜨거운 온기](https://news.google.com/rss/articles/CBMic0FVX3lxTE9wd2RUUnBGZzM3b1lzMG1TQmExaWo2aGZBUk1GR1NRY1hodVhuX0pTRWFvT2tuM2hKMUhXenpNZTZfdnJZdE15MWc5THFMTFRkQzFEejhGQ0Naa3ZYMmowaGdZeXBLc21peWwxQ29VdF9RMzg?oc=5) — 핀포인트뉴스 · 12/30 15:17
+- [빅파마는 간판보다 '실탄·데이터'를 본다… 연말 진단·백신주 줄 세우기](https://news.google.com/rss/articles/CBMic0FVX3lxTE1lZkRCWjVzTmpDMXdxeEVzQ0JtYVRKRm1Kak95RjlXRllrcEhHV3RMTWlEdHhxNnlwVEpDSDBhWTkxNEYzR19COHNkeDNORllPRERRU05Ud3A2eFdRelNkMEhUbmx1VE9xNjBVb1NHSjJsZnc?oc=5) — 핀포인트뉴스 · 12/30 13:58
+- [항암·세포치료제까지 코로나 바구니로…앱클론·네이처셀 묶인 기묘한 수급](https://news.google.com/rss/articles/CBMic0FVX3lxTFBzNUUzaEJlUy11b2tZY1V6TzZGSmN3SFhpSUpERlZLcGxPN3I3TGJKMUtPNnhCaDAtNmItNnd0QTVOZlFXOWcxNzRfZzdScmMtenZBcTVGZ1RlYjFpVWg1QS10NnJqYW5OYm1qcUQ4NVpXeG8?oc=5) — 핀포인트뉴스 · 12/30 12:55
+- [암 세포 잡는 기술이 돈이 된다…앱클론·지니너스 동반 질주, 바이오 2막 열렸나](https://news.google.com/rss/articles/CBMic0FVX3lxTE9xLWliSDAyT2phWmp2a0IwUmZQTktXRm1nZHZsSjZHYks5c0ZTd3lnMWJlWXI5Mm5YWUdfX0NkUjJmM1NjTU9YNmFSVnhyakpRUjltTWlFZW43ekQ0WnRRb2gzaEc5bjN4U1JpZkxRZG9YM1k?oc=5) — 핀포인트뉴스 · 12/30 09:51
 
 ## 바이러스 확산 (3건)
-- [사우디 중소기업 영업수익, 2025년 1조8,462억 리얄 기록](https://news.google.com/rss/articles/CBMingFBVV95cUxQLUQ3UDBIamZkQWwyNU5jN3pfZDllWTBBcFRrTVc1OTJuTElDOXdxcmJWSlNQY2N1Yml6cGxHNlVTbzZRZi1jMzhHMFJMX0tJR0dpdXU0azJpWXA4N1dObURreTVRa1Z5Vm5QWjV0LXo1S3dDa3J6ZERja0JoTkl3UjJFaDRFWC1rUDJqVjBkZVIzQ2pROElWZnV1c01MZw?oc=5) — IndexBox · 12/29 18:10
-- [겨울철 노로바이러스 확산세… 충북도 안심 못 해](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTUWhFU0VaQ284bWhSZUNYRFVzSHk0eXg1STdFd1VQVTlYRlpMcVlFTEF0R3lnd3p3SUtUQzNRdEt4UnVfREJQMlVwOVhuVzZ6MkN3OXgwWXl6dEdEWFpLQlpR?oc=5) — 충북일보 · 12/29 17:53
-- [스페인 산업 수출입물가: 2026년 11월](https://news.google.com/rss/articles/CBMingFBVV95cUxPTWp2ekxXQWxYNEg1ZUQyZGwxSmFrdUE1YW84REpzbnVHQ09kLVkxcnRBZEJCclRVTnlKUVgyOGh5b3RqTWRQaWNMbFhtS25GUDRTWVZES1loaDB6SDF1UHdJTktyanAtRTJQTW1OY3JBTm1vSWhDNjhoeUhLaDFBRE9PQUxFQ2VoYWVGY1JLeEZUTzBtRlVEZFlaX1pfUQ?oc=5) — IndexBox · 12/29 17:50
+- [코로나·독감 모두 음성인데 기침·발열…“신종 바이러스 유행 근거 없어”](https://news.google.com/rss/articles/CBMihwNBVV95cUxQTW9XTFAzWkZsOXVpNFAzaFRTV0hWUHVwVmFBeEVHQ2taVG1aejFaeTJhWllMVXhHLWZOX040end0ZmVpUkdZT0RFSkVsZ1drTVVrbU9ONnNLSkNUQ3hLSGxLT3FkeFVFbDU3TXBFYVpJWlpjWFZXTjlRc0Fjc1RnYlRlZngyM2czc21JbmxXRE1aeXpFSDg5QmpzWnJ3VVl5cnhpUWxvZ0wwNDZiWURYNjlMNE9FUGF1a2lhaXduWlBHWEFwbmxwTkVFc2ZXZTNVSjZsZl8zc3ZRT0ZYR2ZnOEVBdkFyb1lVVkxIN3A1SFBPZGJkNWFhZENOMnBxcGxHNWZPWkg1MVRVd2xBVng5WV9hN1ZXUXUzbHlKbzFlOUhzMG5xYkt3RVF2OXNpX2JFT29rbG0xbW5uMnNGWlE2di1mMjVUcmkzYmdNYTl5YWZNaU9IZEpqQnlsSmU4ZnAwandPSEVoQ3NxY2s2ck5fYkh1eUhMRmQwQ1FwN2Y2d3llMjJsZ0Yw?oc=5) — Korea Times Chicago · 12/31 03:03
+- [연말 모임 앞두고 미 전역 ‘4중 바이러스’ 비상 … 독감 감염 1,000만 명 육박](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UYThxNWN0bmhOOFMycnQtMXpSMmpyVS1icEtOMVRKS0xIbkpTd1BXZG1pSVdqTW9qV0trTnpRcHBNRi1KMmlhaXJPOG1IZ3BneXExcjRCMTUxbWxWQjRFMHhKTFo?oc=5) — 라디오코리아 · 12/31 02:35
+- [미국 FDA, “젖소 조류 인플루엔자 확산에도 저온 살균 우유는 안전하다”](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnNQdXZyVGl4cnhVT1lIbDlhR3N4T3hGYm1uWTdFMkxvWW5qMGZ0QmVRa2FkV05hbjAyVGJ1M2VPeV84ZHYtaUp6VEdfcWd5bUxoU0xKbVZhQ0YyWkdxaGE3MUVQLWVWUTVUdVJzYm9obTJ0bHREYUtpSUk5TnR0Mk83em9ucnZCbG1zTEYxWQ?oc=5) — 사이언스타임즈 · 12/30 16:00
 
 ## 코로나 (3건)
-- [방역의 기본은 백신주권이라는 구호가 아니라 신속한 진단이다](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Da2UwdzIwUmg1aWRVbFdScUdEYTMyMDFFcFB1WjJCd0dSMDVFLUhVdWdmWEZlV24xTW1MN0N2M2lTaDhFc2R2R3M1WHZfNEhGRUNF?oc=5) — MEDI:GATE NEWS · 12/30 08:46
-- [치명률 36.5% `이 감염병`…`中서 완전히 퍼졌다` 공포 키운 영상의 정체](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vaDZYb3VXa3JtbERfVDI0Z3I0MHd0MkplRERvZVpBaW9iWjBWQUVhMkU5TmgtNmVSRmZFRF9PaVlWV2o1V2ZiSTdJdEdIUlQxVlZTbTVHM3huLTctTUlKNjBB?oc=5) — 매일신문 · 12/30 07:39
-- [그리스, 전국 병원 마스크 다시 의무화…독감·코로나 입원 작년 대비 ‘3.5배’](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5raHgtZXNMaFRVUDdPSzdSQVlGU2RLTVJRSlpCSXkxWm1MRkJBUmRDdDRpeGwzX095bHp0SDBfQ0J2RDhyaXUtLWtPRGRXdVQ5U1V1aGNmM3JpdjZFcEplOVpNaU92bTg?oc=5) — 제민일보 · 12/29 18:15
+- [코로나 때보다 안 나간다…일본인 2명 중 1명 집콕](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zWUVQTHc1aFYwcnJaRXhEaW9zYlg1TkRBZ2sxMWFpRklHRHBZTHZ5STdXbG1Rd1A3cVRRYWo4NnFRMlhwcXBaalNBcUdrUmFGLXFRbkRGZWhhUQ?oc=5) — 한국경제 · 12/30 17:42
+- [수두 항체 없는 1~4세 아동 절반…코로나 이후 면역 공백 5~9세로 이동](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zY2JpVHNuMkhiN1hpVlFBUG5UYkZpdGRMMkxwb0ZnMXF6bGREOEVpSTZybUlZeWJIcnFLYmJQSFdqQjVaRDVvb05DRkI5ZWlHN3FtT2RsUGNVUGFidm9FZzdELW80QU94bTIyWmFB?oc=5) — 라포르시안 · 12/30 13:18
+- [코로나19 AI: Kantesti의 무료 COVID-19 체크 작동 방식](https://news.google.com/rss/articles/CBMimAFBVV95cUxNeHJPOEZUcmZ5WkxDOUc0NXZ0OU9kZjFGY190WkhNWHBZTkNSdDdWYnN5bHlUMDJOei1RMk9CVkxXWGU5SzhBSHV3bDhXYWszLW9tV3E2eXlNQzQ5X0ZZLTlvY0FaMEQzUHEyU0pteHpEbXZURDFPdjhETFU4S0MwY0J1LXNOcHh1ODBORnlGcnJiaEhyVWxHUg?oc=5) — Kantesti - AI Blood Test Analyzer · 12/30 10:32
 
 ## 진단키트 (3건)
-- [호치민시 파스퇴르 연구소는 창고에 보관된 유통기한이 지난 백신에 대해 뭐라고 말하나요?](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTVpnQVFpNnNnM3R0Q3pnRWloeHBPUmk0VG1UMi11Y2N3LW9fTVRrQV81dDdRc2dxXzVJU3JnVEd1bkVySjRWUHRpWlpiQW84NnpHbWo0STZyLWozWE9oRW5nUEhXc2ZkUWtObUlqZ3FKWEViQjZ0a2NNejRySmNhTGdrWTBEQksxYU9WX1Z0MzRDZzlkalF3?oc=5) — Vietnam.vn · 12/29 20:29
-- [DPT 백신과 홍역-풍진 백신이 보관 중 유효기간이 만료된 이유를 설명합니다.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjlpVXpGUjBkMUt1SFZOZk5yS0duV0FPSWJYLUl4VUFWUjBWWHdvUTZsR25ZX00tVFl3QWxRMnlPd3pNQVNqemJwSjlLbEpWcmdTWXNqbzNxejEtZEY5UGh0R1lHNTdoVVlUZHo5dzJWaEdaZFF0dVlfQkRRVzNsRElKV1JvY3I5S0xxNWRNWl9DeDli?oc=5) — Vietnam.vn · 12/29 20:21
-- [[구인] 케어사이드, 축산영업·마케팅 총괄 수의사 채용](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YZmkySmE2UjA0bktjbjFGSzRTZ1FCUzd1ZnBIZGpCVUN1VUxPYjhmc1RVZFJGQWhiZGw2X1p2TGNBWGZlTmpWUF9zY3J0OUUyeGtaUVhUdWZoVEpYSm9jdmVRSUM?oc=5) — 돼지와사람 · 12/29 19:18
+- [프로티아, 음식과민성 진단키트 'Food IgG 128' 식약처 허가 획득](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yZUFJWkVjcEoxNFdKYmRlLVI2X1I4WHZxMTFKM1RXbTJlVWxVeHdCWkxZSUh4dDVic243eGV0Qnpac1NUSHJOTWRwV3B0WVlOV2dTanM2UkNaTXhL?oc=5) — 뉴스핌 · 12/31 08:49
+- [아프리카 공략, 자동차·소재에서 소비재·의료로…3대 거점시장 수출 다변화해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE5WX0gxamYwWEI5THJ2UkFMWmJxa1RRdTJhS2lMdUtMdm1YSXU0RWE1NzVPNHNOU0ppOFZaejVoT3hzSW5HSV9vdEVqeGpSWHVDOFZCRjA3RjE4ZlZ4UUc1Q3FHR2U2N2p3LTU2cg?oc=5) — 뉴시안 · 12/31 06:45
+- [“요즘 자꾸 깜빡하시나요” 화성시 치매안심센터, 기억력 지키는 ‘가정용 인지교구 키트’ 무료 지원](https://news.google.com/rss/articles/CBMib0FVX3lxTE1pUUFqVnowUEYza2dSQ3FGRVRJS1RVSnE4ekJGS0dPem5HV3hqeTRUclM5OVhBSk02OVZYbXdFeDJfNDU5aHlRUEZpTzJDc1ctenJ2YnFLNWpHSVpCVkpiNVhQYW02azlWUFNGeEFPTQ?oc=5) — 뉴스파이어 · 12/31 06:14
 
-## 지카바이러스 (0건)
+## 지카바이러스 (1건)
+- [남성 독감은 정말 존재하는가?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hckQ3cHEzUmRuRjFCcjZZeEZZZEpzQ0p1bmd2TXNRODJLanZ1NkZmcUg4dDhqVzZIZDlveEdZWVMxWDZ3ZV9UVVo0WDZYMGJQR0pKX0dadUh2WXB3Wl9tcEQtWU1XczQ?oc=5) — Vietnam.vn · 12/30 18:05
+
+## 엠폭스 (0건)
 - 최근 기사 없음
 
-## 엠폭스 (2건)
-- [마다가스카르는 원숭이두창 발병 사례를 계속해서 보고하고 있습니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOamd0TEhRUFRpQ09vb2pyZW1xVzkxOWFjNjR5VzNRRHp6Y3VkOTZxTGlVa21Ld1JKcGZqZFo1Y3Q2b2NSOE5PLUFGUE14QWEta2N5Q1dES3N5Q1hKSlVEOV9zdU11X1VjcGpyVUFxTkliZ2dhS1dwa1Z2NWdjSFhZWWhPcGY2dThSdlE?oc=5) — Vietnam.vn · 12/29 19:15
-- [ITS 프로그램으로 원숭이두창 해외여행력 정보 제공 (6.29.)](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoTUpiNUo4bjM1clp3YjFsQUx5RkExMHFjd05nVWhwVE4zTnZWZVczVnl3WEpOUjZJWHpEdFBURXh6OHBFa0NNVFhOOXVWVklOOXNYcUdpbzh5VDdWZUdGLUc2eFhQZllhRmdMX2tOdEcxS2xFTG1pcTdmOA?oc=5) — 서울Pn · 12/29 15:54
-
 ## 감염병 (3건)
-- [전주시보건소, 감염병 예방·관리 평가 8개 표창 수상](https://news.google.com/rss/articles/CBMiX0FVX3lxTE11S0h5UUl4Y2c3amJhbXBmVmxUNTZTb1ExeUpwWlRET0ppcS1tdTlETmVpMzVBOXp6Z002bkcydUYwWUpHT2cyUlFlQVp3dURHcHlfaVpFT2V0NXdUWkVF?oc=5) — MTN 머니투데이방송 · 12/30 08:31
-- [감염병 예방 앞장선 전주시보건소…기관·유공자 표창 8건 수상](https://news.google.com/rss/articles/CBMiVEFVX3lxTE51TzR1cDdJeFF6X1B0dWg3bG5LWEFfdFJfUU9qWDh0bWdZdHRlcERBTTJRRngwV1ZxYlNDTF9Bb25xdU4xYUhVMlVKZFYxeWxYWlZGSQ?oc=5) — 이투데이 · 12/30 08:28
-- [안동시, 대상포진 무료접종 55세 이상 확대…2027년 감염병 예방 강화](https://news.google.com/rss/articles/CBMickFVX3lxTFA5bUFKRHMwcXhFWTBVVGUzckZxUkRJN1RYSXB2NkJidWU4aVpFbHFKX2gzWnRqUWFhWUdrdmpJTjBUZzllUENvOUZtRFRqWG1ZX0xhdm5aODhZZU4zMGliVzZBRTZaQWIwa1cwVm9WNHUwdw?oc=5) — www.reporternside.com · 12/30 07:15
+- [양평군, 감염병 비축물자 관리 우수기관 선정…질병관리청장 표창](https://news.google.com/rss/articles/CBMibkFVX3lxTFA1N0VSaHRfaVBaNk05VFJTX1g5cTBRbVpQeW1xcnU0N1ZxaThkdEFKZlhKMlhFNFMybmk5RVRtMi1MUW5mVFdpbTVlX0NReUhSaWlFTG85OVFFRWpScUlwQWVsSWZwYk9WN01yb1R3?oc=5) — 뉴스타운 · 12/31 01:48
+- [우리 동네 독감 얼마나 퍼졌나…에모리대 무료 감염병 정보 사이트 개설](https://news.google.com/rss/articles/CBMitwJBVV95cUxPTHNTVVhURjVZZVExVFAwMDlncGg4VHJDc3BfWXpLTXlrTzRtY3hyeV9hRFJEdkJHcVc1SHdZUDFESWVuWUgxV2t0M3BTQkExbWF1dnJqZFhGazhmSHNoRTBzaENxUzBGVmlOVnIxbXBvaUtLNmRpYUlYZUVmNWtuZ2t5X2R5ZVpzaHhLYllySlY5bGpKMGozdnN0M2JLSkpVeEJxRlgyNlFBVUw0OWtlSWZDR1dlelh1dzRsOE5FR1ZZX056M1VJOWlGLTA2Qm5qOFc5dzE2TFc1Z3ZwSmtzQnZWZU0wdWpJZ0tHY1VwdDE0eFMxdmQ1Tmdxb2JEb3BvcjNNcWtoTVQtTlZYTnpSU0RPNDhzNk9oQkZSb3VseE9FVlFzeWdIM1lJTHhRU0YwNVFnSVF4UQ?oc=5) — 코리안뉴스애틀랜타 · 12/31 00:57
+- [2027년, 더 건강한 안동… 달라지는 4가지 감염병 예방정책](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1COEgxX3hPYXBDM1c2d2R1UzZUV3JzcEtKV2ZPcTFiNU1XU0MzLXIzYWZTX0w0b2JHSTZLSFp0VkNfTGZKcnZWUFJXY29rZE9JY1IwaFlZZkJjdy1FZVFUTGdLOA?oc=5) — 시사뉴스 · 12/31 00:24
 
 최근 30시간 구글 뉴스 검색 결과입니다. 투자 권유가 아닙니다.
